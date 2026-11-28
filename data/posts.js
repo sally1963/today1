@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-11-29",
+    title: "새 차트를 못 받은 날, 다시 보는 광고·뉴스·스포츠 순위",
+    summary: "새 차트를 받지 못한 날, 11월 25~26일 데이터로 다시 본 광고 1위 Bio-C, 어벤져스 예고편, 한국관광공사 홍보 영상, South Korea 뉴스·스포츠 채널 순위.",
+    title_en: "A day without fresh charts: another look at ads, news and sports",
+    summary_en: "With no fresh charts today, a second look at the Nov 25–26 data: Bio-C's top ad, the Avengers trailer, Korea's tourism videos, and South Korea's news and sports channels.",
+    url: "posts/2026-11-29.html"
+  },
+  {
     date: "2026-11-28",
     title: "마크 로버 쇼츠 하루 5,544만, 축구 스타 패러디가 뜬 날",
     summary: "같은 쇼츠가 다시 하루 5천만 회를 넘긴 날, 상위 20위에 든 축구 스타 패러디 4편, K팝 채널 강세와 뉴스 차트 1위 인도 중앙은행까지.",
