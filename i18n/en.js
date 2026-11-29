@@ -70,14 +70,14 @@
 "Which channels are in the “Influencers” menu?",
 "Worldwide shows videos by <b>individual creators</b>, excluding brand and kids' channels. South Korea live is the channel-level daily ranking with news, public-agency and ad channels removed (top 10), and it includes music channels (idols, labels).",
 "Data basis and sources",
-"<b>Ranking method</b>: YouTube videos, Shorts and Instagram Reels combined and sorted by views. “Total” is the sum of all views in a list.",
+"<b>Ranking method</b>: YouTube videos, Shorts, Instagram Reels and TikTok combined and sorted by views (TikTok in all-time rankings only). “Total” is the sum of all views in a list.",
 "<b>Live</b> = views gained over one day (24 hours) (Playboard daily charts, Nov 24–25, 2026). South Korea news channel charts are as of Nov 5, 2026. South Korea music live uses kworb's worldwide 24-hour chart (Nov 25, 2026).",
 "<b>All-time</b> = total views since upload. The date is shown above each list; “+” means a milestone passed at that time.",
 "<b>Overall</b>: the top 10 videos across all categories except ads, films, dramas and public promotions. Channel-level rankings are not included.",
 "<b>Ads · Film · Drama</b>: brand ads, paid partnerships, film trailers, dramas and public-agency promotions.",
 "<b>Society</b>: a combined menu for news and current affairs on politics, the economy and society (Playboard “News & Politics” charts).",
 "Tap a video to play it in the on-page player. YouTube view counts and the Overall menu's trending list are refreshed by the server about every 30 minutes.",
-"Sources: Playboard, kworb, Wikipedia (most-viewed YouTube videos and Reels lists), aifreeforever Shorts chart, Guinness World Records, label and press announcements.",
+"Sources: Playboard, kworb, Wikipedia (most-viewed YouTube videos and Reels lists), aifreeforever Shorts chart, Dexerto (most-viewed TikTok list), Guinness World Records, label and press announcements.",
 "Site",
 "Category",
 "Region",
@@ -144,7 +144,10 @@
 "App menu",
 "Tap the Share button at the bottom of Safari, then choose “Add to Home Screen”.",
 "Tap the ⋮ menu at the top right of Chrome, then choose “Install app” or “Add to Home screen”.",
-"Tap the ≡ menu at the bottom of Samsung Internet, then choose “Add page to” → “Home screen”. If you see an install icon (↓) in the address bar, you can tap that instead."
+"Tap the ≡ menu at the bottom of Samsung Internet, then choose “Add page to” → “Home screen”. If you see an install icon (↓) in the address bar, you can tap that instead.",
+"Watch on TikTok ↗",
+"Are TikTok views included?",
+"Yes, but TikTok does not publish daily views per video, so it can't be part of the live rankings. Instead, the public all-time most-viewed list is merged into the <b>Influencers · Global all-time ranking</b>, and TikTok videos are marked “TikTok”."
 ],
 "data": [
 "Videos made by individual creators only, excluding brand and kids' channels.",
@@ -328,6 +331,9 @@
 "Dasi Boneun Gyeoktugi (fight replays)",
 "Deliciousports",
 "Control King Bae Geon-su",
-"Eorapshot"
+"Eorapshot",
+"TikTok",
+"TikTok all-time TOP 10 (as of Sep 2025 · Dexerto)",
+"TikTok has no public daily view counts, so it is included in the all-time rankings only."
 ]
 };

@@ -1,6 +1,7 @@
 /* 순위 데이터 — 매일 0시 갱신. 구조: 메뉴-지역 → {lead, daily, total} */
 window.META={"updated":"2026-11-29","dataFrom":"2026-11-25","dataTo":"2026-11-27"};
-window.RANKINGS={"inf-global":{"lead":"브랜드·키즈 채널을 빼고, 개인 크리에이터가 만든 영상만 모았습니다.","daily":{"asof":"2026.11.26 일간 · Playboard 쇼츠 차트(미국) TOP 20 중 개인 크리에이터","items":[["I NEED 1 MORE SUBSCRIBER!","Mark Rober · 차트 1위",55441808,"llSOvSdU2a8"],
+window.RANKINGS={"inf-global":{"lead":"브랜드·키즈 채널을 빼고, 개인 크리에이터가 만든 영상만 모았습니다.","daily":{"asof":"2026.11.26 일간 · Playboard 쇼츠 차트(미국) TOP 20 중 개인 크리에이터","items":[
+["I NEED 1 MORE SUBSCRIBER!","Mark Rober · 차트 1위",55441808,"llSOvSdU2a8"],
 ["Mbappé Yelled at Haaland… He Didn't Know Haaland Saved His Life! (3D Parody)","ainimal-rescue-ai · 차트 2위",43182348,"RxW3GuWah3w"],
 ["Big Brother Fell Into a GIANT Pit… Then His Twins Joined Him! 🤣😳","Excited Bro · 차트 3위",32548405,"5Cqz6GZrAzA"],
 ["They Built a Wooden Rescue Machine to Save Their Brother! 😳😱","Excited Bro · 차트 4위",28132313,"h_ji9s1awJo"],
@@ -11,16 +12,28 @@ window.RANKINGS={"inf-global":{"lead":"브랜드·키즈 채널을 빼고, 개�
 ["New James Bond Coming Soon","René Remsik · 차트 14위",12373558,"n7VBXcnxg3E"],
 ["Por favor comparte con tus amigos #pov #sketch","PupKitty Studio · 차트 16위",10306516,"36UvyU48Kmo"],
 ["😨 만두 안에서 돈을 찾을 수 있을까?","TAPPER · 차트 18위",10075082,"apmXlDGr5UM"],
-["Haaland Hid On The Wall… Then Bellingham Painted Over Him! (3D Parody)","ainimal-rescue-ai · 차트 19위",9970682,"eAp2HcI-eIo"]],"note":"이날 TOP 20 중 개인 크리에이터 영상은 12편이었습니다. 나머지는 키즈 7편, 종교 노래 1편입니다."},"total":{"asof":"2026.11.27 기준 · 1위는 기네스(2026.03.10)","items":[["BEST Duo Trick Shots","ColinAmazing",4660426915,"c:ColinAmazing"],
+["Haaland Hid On The Wall… Then Bellingham Painted Over Him! (3D Parody)","ainimal-rescue-ai · 차트 19위",9970682,"eAp2HcI-eIo"]],"note":"이날 TOP 20 중 개인 크리에이터 영상은 12편이었습니다. 나머지는 키즈 7편, 종교 노래 1편입니다."},"total":{"asof":"2026.11.27 기준 · 1위는 기네스(2026.03.10)","items":[
+["BEST Duo Trick Shots","ColinAmazing",4660426915,"c:ColinAmazing"],
+["Magic Ride (broomstick illusion)","Zach King · 틱톡 · 차트 1위",2400000000,"ts:Zach King broomstick magic ride"],
 ["Sister love 💕","Sierra & Rhia FAM",2280000000,"9FDVvWR91ww"],
 ["Giving iPhones Instead Of Candy on Halloween","MrBeast",1970000000,"YlvcFJOE-OE"],
 ["He turned out to be an angel 😭","LeoNata Family",1900000000,"uohfVBaHkXs"],
+["Sisters' Christmas party clip","James Charles · 틱톡 · 차트 2위",1700000000,"ts:James Charles sisters christmas party"],
 ["If Cleaning Was a Timed Sport. Part 2","Daniel LaBelle",1690000000,"JfbnpYLe3Ms"],
 ["I NEED 1 MORE SUBSCRIBER!","Mark Rober",1510000000,"3dH91cyjKLw"],
 ["Quem vai assustar mais meninos ou meninas?!","Gabriel Miranda",1400000000,"-ZVRaAIoIfE"],
-["Minsa ko kya ho gya 😝","Minsa Saim Omer",1230000000,"L3Ruitc7lO0"],
-["Katana Vs Bullet","MrBeast",1220000000,"L5kIXRdwGAI"],
-["Samayra ka Dance 💃","Samayra Narula",1210000000,"oLP0fgUttws"]]}},"inf-kr":{"lead":"South Korea에서 오늘 가장 많이 본 채널 TOP 10(뉴스·공공 홍보·광고 제외, 음악 포함)과 역대 최대 크리에이터 채널 기록입니다.","daily":{"asof":"2026.11.26 일간 · Playboard South Korea 채널 랭킹 TOP 20에서 뉴스·공공기관·광고 채널 제외","items":[["김프로KIMPRO","개인 크리에이터 · 차트 1위",58140845,"u:UCiVs2pnGW5mLIc1jS2nxhjg"],
+["Minsa ko kya ho gya 😝","Minsa Saim Omer",1230000000,"L3Ruitc7lO0"]],"extra":{"title":"틱톡 누적 TOP 10 (2025.09 기준 · Dexerto)","items":[
+["Magic Ride (broomstick illusion)","Zach King · 틱톡 · 차트 1위",2400000000,"ts:Zach King broomstick magic ride"],
+["Sisters' Christmas party clip","James Charles · 틱톡 · 차트 2위",1700000000,"ts:James Charles sisters christmas party"],
+["Unexpected Hiding Spots","Zach King · 틱톡 · 차트 3위",1100000000,"ts:Zach King unexpected hiding spots"],
+["Inverted filter lip sync","Leah Halton · 틱톡 · 차트 4위",1100000000,"ts:Leah Halton inverted filter"],
+["Glass cake illusion","Zach King · 틱톡 · 차트 5위",967000000,"ts:Zach King cake glass illusion"],
+["M to the B","Bella Poarch · 틱톡 · 차트 6위",879000000,"t:@bellapoarch/6862153058223197445"],
+["Wet wall illusion","Zach King · 틱톡 · 차트 7위",660000000,"ts:Zach King wet wall illusion"],
+["Beauty tutorial look","Nyadollie · 틱톡 · 차트 8위",515000000,"ts:Nyadollie"],
+["Dancing to Say It Right","Sorrel Horse · 틱톡 · 차트 9위",459000000,"ts:Sorrel Horse Say It Right"],
+["Baby laughing face squish","Daexo · 틱톡 · 차트 10위",402000000,"ts:Daexo baby"]]},"note":"틱톡은 공개된 일간 조회수 집계가 없어 누적 순위에만 넣었습니다."}},"inf-kr":{"lead":"South Korea에서 오늘 가장 많이 본 채널 TOP 10(뉴스·공공 홍보·광고 제외, 음악 포함)과 역대 최대 크리에이터 채널 기록입니다.","daily":{"asof":"2026.11.26 일간 · Playboard South Korea 채널 랭킹 TOP 20에서 뉴스·공공기관·광고 채널 제외","items":[
+["김프로KIMPRO","개인 크리에이터 · 차트 1위",58140845,"u:UCiVs2pnGW5mLIc1jS2nxhjg"],
 ["ILLIT","음악 · 아이돌 · 차트 2위",37092062,"u:UCEpFoWeCMCo5z3EvWaz6hQQ"],
 ["HYBE LABELS","음악 · 레이블 · 차트 3위",28301096,"u:UC3IZKseVpdzPSBaWxBxundA"],
 ["BIGBANG","음악 · 아이돌 · 차트 6위",23702989,"u:UCzw-C7fNfs018R1FzIKnlaA"],
@@ -29,7 +42,9 @@ window.RANKINGS={"inf-global":{"lead":"브랜드·키즈 채널을 빼고, 개�
 ["살림아리","크리에이터 · 차트 11위",17557974,"u:UCue8W0IVdMt7bZfhTsBKL2A"],
 ["계향쓰 GH'S","크리에이터 · 차트 12위",17525009,"u:UCdrBnBNLsN4_cH32HWbr9qg"],
 ["톰토미 [TOMTOMI] - 인기 동요・동화","키즈 · 차트 13위",16965603,"u:UCvNGDjkxo4H0DfbyL_djc6Q"],
-["RESCENE","음악 · 아이돌 · 차트 14위",16765416,"u:UCtKtCiaWRz-d3EZn2xd1mdA"]],"note":"뺀 채널: MBCNEWS, JTBC News, 채널A News, YTN(뉴스), VISITKOREA(공공기관 홍보). 다음 순위는 코코비 1,474만 · Memory Groove 1,437만 · 봐쓩 1,330만입니다."},"total":{"asof":"채널 전체 누적 · vidIQ / Wikipedia (2026.11)","items":[["김프로KIMPRO 채널 전체 (구독자 1억 3,540만)","김프로KIMPRO · 2025 연간 조회수 세계 1위",156450000000,"c:kimpro828"]],"note":"김프로는 2025년 한 해 약 775억 회로 전 세계 채널 연간 조회수 1위에 올랐습니다. 영상별 TOP 10은 공개 출처가 없어 채우지 않았습니다."}},"music-global":{"lead":"전세계 음악 영상 순위. 인스타그램에 가수가 직접 올린 자기 음악 릴스도 함께 담았습니다.","daily":{"asof":"2026.11.26 · kworb ‘최근 24시간 조회수’ 차트(전세계) TOP 10","items":[["Mutta Kalakki Music Video (Youth)","G.V. Prakash Kumar · 차트 1위",17724801,"jZEA2mMwL1k"],
+["RESCENE","음악 · 아이돌 · 차트 14위",16765416,"u:UCtKtCiaWRz-d3EZn2xd1mdA"]],"note":"뺀 채널: MBCNEWS, JTBC News, 채널A News, YTN(뉴스), VISITKOREA(공공기관 홍보). 다음 순위는 코코비 1,474만 · Memory Groove 1,437만 · 봐쓩 1,330만입니다."},"total":{"asof":"채널 전체 누적 · vidIQ / Wikipedia (2026.11)","items":[
+["김프로KIMPRO 채널 전체 (구독자 1억 3,540만)","김프로KIMPRO · 2025 연간 조회수 세계 1위",156450000000,"c:kimpro828"]],"note":"김프로는 2025년 한 해 약 775억 회로 전 세계 채널 연간 조회수 1위에 올랐습니다. 영상별 TOP 10은 공개 출처가 없어 채우지 않았습니다."}},"music-global":{"lead":"전세계 음악 영상 순위. 인스타그램에 가수가 직접 올린 자기 음악 릴스도 함께 담았습니다.","daily":{"asof":"2026.11.26 · kworb ‘최근 24시간 조회수’ 차트(전세계) TOP 10","items":[
+["Mutta Kalakki Music Video (Youth)","G.V. Prakash Kumar · 차트 1위",17724801,"jZEA2mMwL1k"],
 ["SUPERHÉROE","Ian Lucas x Fede Vigevani · 차트 2위",6629265,"l9Ez9rrEsVU"],
 ["Diviki Diviki - January 12 Vidudala","차트 3위",5150748,"UckZ7N_Zt28"],
 ["SE TOCO EL T*TITO CON MI GL*CK","Anuel AA · 차트 4위",5101358,"1lOvAvBlzSM"],
@@ -38,7 +53,8 @@ window.RANKINGS={"inf-global":{"lead":"브랜드·키즈 채널을 빼고, 개�
 ["GUZARISH","SATINDER SARTAAJ · 차트 7위",3184629,"CEbB9kdu8ng"],
 ["Shree Hanuman Chalisa","Gulshan Kumar, Hariharan · 종교 음악 · 차트 8위",3019908,"AETFvQonfV8"],
 ["Peshta","Xamdam Sobirov · 차트 9위",2823667,"vSA7yMrTETg"],
-["Casa Tupka Anthemo","Yo Yo Honey Singh · 차트 10위",2757877,"vRjaGgDsWSo"]]},"total":{"asof":"유튜브 Wikipedia(2026.08.30) + 인스타 릴스 Wikipedia(2026.08.11) 합산 순위","items":[["Despacito ft. Daddy Yankee","Luis Fonsi",9110000000,"kJQP7kiw5Fk"],
+["Casa Tupka Anthemo","Yo Yo Honey Singh · 차트 10위",2757877,"vRjaGgDsWSo"]]},"total":{"asof":"유튜브 Wikipedia(2026.08.30) + 인스타 릴스 Wikipedia(2026.08.11) 합산 순위","items":[
+["Despacito ft. Daddy Yankee","Luis Fonsi",9110000000,"kJQP7kiw5Fk"],
 ["See You Again ft. Charlie Puth","Wiz Khalifa",7080000000,"RgKAFK5djSk"],
 ["Shape of You","Ed Sheeran",6790000000,"JGwWNGJdvx8"],
 ["Axel F","Crazy Frog",6140000000,"k85mRPqvMbE"],
@@ -50,7 +66,8 @@ window.RANKINGS={"inf-global":{"lead":"브랜드·키즈 채널을 빼고, 개�
 ["Counting Stars","OneRepublic",4400000000,"hT_nvWreIhg"],
 ["‘Symmetry’ 홍보 릴스 (ft. Karan Aujla)","Ed Sheeran · 인스타 릴스",778000000,"r:https://www.instagram.com/reel/DQCkNLtgqEe/"],
 ["‘MAD’ 뮤직비디오 비하인드","Martin Garrix & Lauv · 인스타 릴스",632000000,"r:https://www.instagram.com/reel/DKcalTzoftf/"],
-["신곡 리허설 릴스","Karan Aujla · 인스타 릴스",615000000,"r:https://www.instagram.com/reel/DOJukicCQ2_/"]]}},"music-kr":{"lead":"South Korea 음악 순위. K팝 뮤직비디오의 하루 조회수와 역대 누적 조회수입니다.","daily":{"asof":"2026.11.26 · kworb ‘최근 24시간 조회수’ 차트(전세계 합산) 중 K팝 뮤직비디오","items":[["SANTOS BRAVOS x &TEAM - \"ORIGAMI\" MV","&TEAM · 차트 14위",2473584,"j_Z3_4aFQxQ"],
+["신곡 리허설 릴스","Karan Aujla · 인스타 릴스",615000000,"r:https://www.instagram.com/reel/DOJukicCQ2_/"]]}},"music-kr":{"lead":"South Korea 음악 순위. K팝 뮤직비디오의 하루 조회수와 역대 누적 조회수입니다.","daily":{"asof":"2026.11.26 · kworb ‘최근 24시간 조회수’ 차트(전세계 합산) 중 K팝 뮤직비디오","items":[
+["SANTOS BRAVOS x &TEAM - \"ORIGAMI\" MV","&TEAM · 차트 14위",2473584,"j_Z3_4aFQxQ"],
 ["Greedy","KISS OF LIFE · 차트 20위",2145406,"9AzCkUyVmdE"],
 ["기립 (GiiiRIP)","BIGBANG · 차트 30위",1659060,"4EFxXjiWDOM"],
 ["APT.","ROSÉ & Bruno Mars · 차트 37위",1558292,"ekr2nIex040"],
@@ -64,11 +81,13 @@ window.RANKINGS={"inf-global":{"lead":"브랜드·키즈 채널을 빼고, 개�
 ["ICONIC BY MISTAKE","LE SSERAFIM x ILLIT x KATSEYE · 차트 156위",730336,"27C4pfRsf9g"],
 ["Tarantino","LISA · 차트 177위",696993,"-5ZXrO_lYSA"],
 ["2.0","방탄소년단 · 차트 187위",687803,"_gyultVTesk"],
-["ICONIC","CL · 차트 194위",681458,"A_H1EH6p4A0"]],"note":"HYBE·게펜의 미국 그룹 KATSEYE 단독 곡과 게임 캐릭터 그룹 K/DA, 애니메이션 ‘KPop Demon Hunters’ 곡은 South Korea 가수 영상이 아니라서 뺐습니다. 1위가 바뀐 이유: &TEAM과 SANTOS BRAVOS가 함께 부른 ‘ORIGAMI’가 11월 20일 공개돼 공개 첫 주를 보내고 있습니다(출처: Billboard JAPAN, Weverse 공지).","extra":{"title":"음악 채널 하루 조회수 (2026.11.26 · 채널 전체)","items":[["ILLIT","아이돌 · 채널 차트 2위",37092062,"u:UCEpFoWeCMCo5z3EvWaz6hQQ"],
+["ICONIC","CL · 차트 194위",681458,"A_H1EH6p4A0"]],"note":"HYBE·게펜의 미국 그룹 KATSEYE 단독 곡과 게임 캐릭터 그룹 K/DA, 애니메이션 ‘KPop Demon Hunters’ 곡은 South Korea 가수 영상이 아니라서 뺐습니다. 1위가 바뀐 이유: &TEAM과 SANTOS BRAVOS가 함께 부른 ‘ORIGAMI’가 11월 20일 공개돼 공개 첫 주를 보내고 있습니다(출처: Billboard JAPAN, Weverse 공지).","extra":{"title":"음악 채널 하루 조회수 (2026.11.26 · 채널 전체)","items":[
+["ILLIT","아이돌 · 채널 차트 2위",37092062,"u:UCEpFoWeCMCo5z3EvWaz6hQQ"],
 ["HYBE LABELS","레이블 · 채널 차트 3위",28301096,"u:UC3IZKseVpdzPSBaWxBxundA"],
 ["BIGBANG","아이돌 · 채널 차트 6위",23702989,"u:UCzw-C7fNfs018R1FzIKnlaA"],
 ["CORTIS","아이돌 · 채널 차트 9위",19895803,"u:UCZMYvSPulDSUdx7bdtTFdrg"],
-["RESCENE","아이돌 · 채널 차트 14위",16765416,"u:UCtKtCiaWRz-d3EZn2xd1mdA"]]}},"total":{"asof":"South Korea 뮤직비디오 · 각 기록 시점 기준 (2023~2026)","items":[["강남스타일 (Gangnam Style)","PSY · 2026.08",6050000000,"9bZkp7q19f0"],
+["RESCENE","아이돌 · 채널 차트 14위",16765416,"u:UCtKtCiaWRz-d3EZn2xd1mdA"]]}},"total":{"asof":"South Korea 뮤직비디오 · 각 기록 시점 기준 (2023~2026)","items":[
+["강남스타일 (Gangnam Style)","PSY · 2026.08",6050000000,"9bZkp7q19f0"],
 ["뚜두뚜두 (DDU-DU DDU-DU)","BLACKPINK · 2026.07",2400000000,"IHNzOHi8sJs",1],
 ["Kill This Love","BLACKPINK · 2026.10",2200000000,"2S24-y0Ij3Y",1],
 ["Dynamite","방탄소년단 · 2026.06",2100000000,"gdZLi9oWNZg",1],
@@ -77,13 +96,15 @@ window.RANKINGS={"inf-global":{"lead":"브랜드·키즈 채널을 빼고, 개�
 ["젠틀맨 (Gentleman)","PSY · 2023",1500000000,"ASO_zypdnsQ",1],
 ["IDOL","방탄소년단 · 2026.07",1400000000,"pBuZEGYXA6E",1],
 ["How You Like That","BLACKPINK · 2026.02",1000000000,"ioNng23DkIM",1],
-["Pink Venom","BLACKPINK · 2025.08",1000000000,"gQlMMD8auMs",1]],"note":"아기상어는 동요라서 ‘키즈’ 메뉴로 옮겼습니다."}},"kids-global":{"lead":"전세계 어린이가 가장 많이 본 영상. 유튜브 역대 최다 조회수 상위권의 3분의 1이 키즈 영상입니다.","daily":{"asof":"2026.11.26 일간 · Playboard 쇼츠 차트(미국) TOP 20 중 키즈 영상","items":[["🍎 Fruit Shapes: Spot the number!","Toodly Doo · 쇼츠 · 차트 6위",20406216,"yBF_16EzCOI"],
+["Pink Venom","BLACKPINK · 2025.08",1000000000,"gQlMMD8auMs",1]],"note":"아기상어는 동요라서 ‘키즈’ 메뉴로 옮겼습니다."}},"kids-global":{"lead":"전세계 어린이가 가장 많이 본 영상. 유튜브 역대 최다 조회수 상위권의 3분의 1이 키즈 영상입니다.","daily":{"asof":"2026.11.26 일간 · Playboard 쇼츠 차트(미국) TOP 20 중 키즈 영상","items":[
+["🍎 Fruit Shapes: Spot the number!","Toodly Doo · 쇼츠 · 차트 6위",20406216,"yBF_16EzCOI"],
 ["Baby Lala is sharing his food with Farm Animals","Lalafun · 쇼츠 · 차트 7위",19231257,"CvUw-xwfC8U"],
 ["Kids Pretend Play as a Burger Shop Owner","PresentHunt · 쇼츠 · 차트 10위",13564550,"1bZdfmNW8yY"],
 ["Kids Learn How to Slide Safely","PresentHunt · 쇼츠 · 차트 12위",13331076,"OvY09tLSFUQ"],
 ["꼭 해봐야 할 휴지 마술","SmileToon Kids · 쇼츠 · 차트 13위",12561921,"Wxko7fnPUr4"],
 ["Twin Twin이 배워요: 차창 밖으로 쓰레기를 버리지 마세요!","Twin Twin · 쇼츠 · 차트 15위",10728877,"zJt5lWp3xnY"],
-["Face It! Can You Name All the Features? 😄✨","Niki's Playhouse · 쇼츠 · 차트 17위",10243863,"eSlKswcTP70"]],"note":"1위가 바뀐 이유: 공개된 이유는 찾지 못했습니다. 어제 1위였던 Lalafun 영상은 1,923만 회로 2위입니다."},"total":{"asof":"유튜브 동영상 Wikipedia(2026.08.30) + 쇼츠 aifreeforever(2026.11.27) 합산 순위","items":[["Baby Shark Dance (아기상어 체조)","Pinkfong",17280000000,"XqZsoesa55w"],
+["Face It! Can You Name All the Features? 😄✨","Niki's Playhouse · 쇼츠 · 차트 17위",10243863,"eSlKswcTP70"]],"note":"1위가 바뀐 이유: 공개된 이유는 찾지 못했습니다. 어제 1위였던 Lalafun 영상은 1,923만 회로 2위입니다."},"total":{"asof":"유튜브 동영상 Wikipedia(2026.08.30) + 쇼츠 aifreeforever(2026.11.27) 합산 순위","items":[
+["Baby Shark Dance (아기상어 체조)","Pinkfong",17280000000,"XqZsoesa55w"],
 ["Wheels on the Bus","Cocomelon",9340000000,"e_04ZrNroTo"],
 ["Bath Song","Cocomelon",7610000000,"WRVsOCh907o"],
 ["Johny Johny Yes Papa","LooLoo Kids",7240000000,"F4tHL8reNCI"],
@@ -97,9 +118,12 @@ window.RANKINGS={"inf-global":{"lead":"브랜드·키즈 채널을 빼고, 개�
 ["Baby Lala is sharing his food with Farm Animals","Lalafun · 쇼츠",2910000000,"CvUw-xwfC8U"],
 ["По полям Синий трактор едет к нам","Синий трактор · 쇼츠",2210000000,"tyiSZTP-QQs"],
 ["Diana and Roma in the Shapes House","Kids Diana Show · 쇼츠",2200000000,"JzrfO_WqZK4"],
-["핑크퐁 탕후루 먹방","Pinkfong (러시아어 채널) · 쇼츠",1950000000,"CNYeukUm31g"]]}},"kids-kr":{"lead":"South Korea 키즈 콘텐츠. 핑크퐁 아기상어는 유튜브 역사상 가장 많이 본 영상입니다.","daily":{"asof":"2026.11.26 일간 · Playboard South Korea 채널 랭킹 TOP 20 중 키즈 채널 (채널 전체 하루 조회수)","items":[["톰토미 [TOMTOMI] - 인기 동요・동화","키즈 채널 · 차트 13위",16965603,"u:UCvNGDjkxo4H0DfbyL_djc6Q"],
-["코코비 - 인기 동요・동화","키즈 채널 · 차트 15위",14742069,"u:UCCrtIh_OLOrKhD57GLOG9_g"]],"note":"1위가 바뀐 이유: 공개된 이유는 찾지 못했습니다. 톰토미는 스타원엔터테인먼트가 만든 동요·동화 채널입니다(출처: 한국콘텐츠진흥원 웰콘)."},"total":{"asof":"South Korea 제작 키즈 영상 · 2026.08 / 2026.11 기준","items":[["아기상어 체조 (Baby Shark Dance)","핑크퐁 · 역대 전세계 1위",17280000000,"XqZsoesa55w"],
-["핑크퐁 탕후루 먹방","핑크퐁 · 쇼츠 전세계 8위",1950000000,"CNYeukUm31g"]],"note":"공개 순위에서 확인된 South Korea 키즈 영상은 이 2편입니다."}},"ad-global":{"lead":"광고·영화 예고편·드라마·공공기관 홍보 영상을 모았습니다. 유튜브·쇼츠·릴스를 합쳐 조회수 순으로 정렬했습니다.","daily":{"asof":"2026.11.25 일간 · Playboard 전세계 차트 TOP 20 + 쇼츠(미국) 일간 합산","items":[["BIO-C Hockey (rus, 20 sec)","Bio-C · 광고 · 차트 1위",44227591,"iC8LrrVtu9k"],
+["핑크퐁 탕후루 먹방","Pinkfong (러시아어 채널) · 쇼츠",1950000000,"CNYeukUm31g"]]}},"kids-kr":{"lead":"South Korea 키즈 콘텐츠. 핑크퐁 아기상어는 유튜브 역사상 가장 많이 본 영상입니다.","daily":{"asof":"2026.11.26 일간 · Playboard South Korea 채널 랭킹 TOP 20 중 키즈 채널 (채널 전체 하루 조회수)","items":[
+["톰토미 [TOMTOMI] - 인기 동요・동화","키즈 채널 · 차트 13위",16965603,"u:UCvNGDjkxo4H0DfbyL_djc6Q"],
+["코코비 - 인기 동요・동화","키즈 채널 · 차트 15위",14742069,"u:UCCrtIh_OLOrKhD57GLOG9_g"]],"note":"1위가 바뀐 이유: 공개된 이유는 찾지 못했습니다. 톰토미는 스타원엔터테인먼트가 만든 동요·동화 채널입니다(출처: 한국콘텐츠진흥원 웰콘)."},"total":{"asof":"South Korea 제작 키즈 영상 · 2026.08 / 2026.11 기준","items":[
+["아기상어 체조 (Baby Shark Dance)","핑크퐁 · 역대 전세계 1위",17280000000,"XqZsoesa55w"],
+["핑크퐁 탕후루 먹방","핑크퐁 · 쇼츠 전세계 8위",1950000000,"CNYeukUm31g"]],"note":"공개 순위에서 확인된 South Korea 키즈 영상은 이 2편입니다."}},"ad-global":{"lead":"광고·영화 예고편·드라마·공공기관 홍보 영상을 모았습니다. 유튜브·쇼츠·릴스를 합쳐 조회수 순으로 정렬했습니다.","daily":{"asof":"2026.11.25 일간 · Playboard 전세계 차트 TOP 20 + 쇼츠(미국) 일간 합산","items":[
+["BIO-C Hockey (rus, 20 sec)","Bio-C · 광고 · 차트 1위",44227591,"iC8LrrVtu9k"],
 ["GET. SET. STING® | 20 Sec","Sting India · 광고 · 차트 2위",31135734,"Ug88L09NtqQ"],
 ["DECEPTIVELY SIMPLE CORE 16_9","Mutti Pomodoro · 광고 · 차트 3위",28156964,"uT54AwCEzZc"],
 ["Score gifts on everyone's list this season at DICK'S.","DICK'S · 광고 · 쇼츠",21045223,"9W5DXietdn4"],
@@ -115,7 +139,8 @@ window.RANKINGS={"inf-global":{"lead":"브랜드·키즈 채널을 빼고, 개�
 ["Pati Brahmachari | Full Episode 476","Dangal TV · 드라마 · 차트 16위",11128636,"vKy7vgmAbXg"],
 ["দুই পৃথিবীর রাজা ১৭ | Prank King | Bangla Natok 2026","Karu Heem · 드라마 · 차트 18위",10853090,"2oYbKg8YY_c"],
 ["Rimjhim - Choti Umar Bada Safar | Full Episode 405","Dangal TV · 드라마 · 차트 19위",10684713,"sOXZPNIgSDo"],
-["Acidity ke kayi naam, ENO sab par kare kaam","ENO · 광고 · 차트 20위",10352720,"QcNbPECnp4Y"]]},"total":{"asof":"유튜브: Wikipedia(2026.08.30) · 릴스: Wikipedia(2026.08.11) — 광고·유료 협찬","items":[["GetInspiredOnGroups Crafts 광고","Facebook · 유튜브",8000000000,"s:Facebook GetInspiredOnGroups Crafts"],
+["Acidity ke kayi naam, ENO sab par kare kaam","ENO · 광고 · 차트 20위",10352720,"QcNbPECnp4Y"]]},"total":{"asof":"유튜브: Wikipedia(2026.08.30) · 릴스: Wikipedia(2026.08.11) — 광고·유료 협찬","items":[
+["GetInspiredOnGroups Crafts 광고","Facebook · 유튜브",8000000000,"s:Facebook GetInspiredOnGroups Crafts"],
 ["Temu's Big Game Ad (슈퍼볼 광고)","Temu · 유튜브",4740000000,"s:Temu Big Game Ad"],
 ["힐튼 글로벌 앰배서더 프로모션","Deepika Padukone × Hilton · 릴스",1900000000,"i:deepikapadukone"],
 ["BGMI 게임 콜라보","Hardik Pandya × BGMI · 릴스",1600000000,"i:hardikpandya93"],
@@ -127,7 +152,8 @@ window.RANKINGS={"inf-global":{"lead":"브랜드·키즈 채널을 빼고, 개�
 ["‘OK Jaanu’ 영화 홍보","Netflix India · 릴스",1100000000,"r:https://www.instagram.com/reel/DMmxU4bKcsR/"],
 ["아부다비 관광 앰배서더 프로모션","Deepika & Ranveer × visitabudhabi · 공공 홍보 · 릴스",1000000000,"i:visitabudhabi"],
 ["마스터카드 유료 파트너십 (2)","Lionel Messi · 릴스",1000000000,"i:leomessi"],
-["샤룩 칸 vs 김선호 스마일 챌린지","Netflix India · 드라마 홍보 · 릴스",903000000,"r:https://www.instagram.com/reel/DIdUQ4eMLt6/"]],"note":"유튜브 광고 2편과 인스타 릴스 협찬·홍보 11편을 합쳐 조회수 순으로 정렬했습니다."}},"ad-kr":{"lead":"South Korea 광고·영화 예고편·공공기관 홍보 영상입니다.","daily":{"asof":"2026.11.26 일간 · Playboard South Korea 차트 TOP 20 중 광고·예고편·공공 홍보","note":"이날 South Korea 일간 TOP 20 중 11편이 광고·게임 홍보·공공기관 홍보였습니다. 1위가 바뀐 이유: 공개된 이유는 찾지 못했습니다. 박보검이 나온 이 영상은 한국관광공사가 7월 15일 공개한 2026 해외 홍보 캠페인 ‘Begin to Hear Korea’ 영상입니다(출처: 이데일리, 뉴시스).","items":[["Begin to Hear Korea with Park Bo Gum – TRAILER","VISITKOREA · 공공 홍보 · 차트 1위",6143872,"alYfBwgPbLo"],
+["샤룩 칸 vs 김선호 스마일 챌린지","Netflix India · 드라마 홍보 · 릴스",903000000,"r:https://www.instagram.com/reel/DIdUQ4eMLt6/"]],"note":"유튜브 광고 2편과 인스타 릴스 협찬·홍보 11편을 합쳐 조회수 순으로 정렬했습니다."}},"ad-kr":{"lead":"South Korea 광고·영화 예고편·공공기관 홍보 영상입니다.","daily":{"asof":"2026.11.26 일간 · Playboard South Korea 차트 TOP 20 중 광고·예고편·공공 홍보","note":"이날 South Korea 일간 TOP 20 중 11편이 광고·게임 홍보·공공기관 홍보였습니다. 1위가 바뀐 이유: 공개된 이유는 찾지 못했습니다. 박보검이 나온 이 영상은 한국관광공사가 7월 15일 공개한 2026 해외 홍보 캠페인 ‘Begin to Hear Korea’ 영상입니다(출처: 이데일리, 뉴시스).","items":[
+["Begin to Hear Korea with Park Bo Gum – TRAILER","VISITKOREA · 공공 홍보 · 차트 1위",6143872,"alYfBwgPbLo"],
 ["Let's say 'DAEBAK' in Korea","VISITKOREA · 공공 홍보 · 차트 3위",4377732,"jIudqTDut_Y"],
 ["Let's say 'JINJJA' in Korea","VISITKOREA · 공공 홍보 · 차트 4위",4363653,"2bOVs2HyTwQ"],
 ["Korea B&B Rules! - Be Playful & Be Unleashed","VISITKOREA · 공공 홍보 · 차트 5위",3878104,"vzaE0QQPtOA"],
@@ -137,8 +163,11 @@ window.RANKINGS={"inf-global":{"lead":"브랜드·키즈 채널을 빼고, 개�
 ["쿠키 라이브 - 인피니트 피자 월드!","Cookie World · 게임 홍보 · 차트 9위",3166745,"9OywXaYbxrg"],
 ["WRC | Race Beyond Limits – All-Over (30s)","한국타이어 · 차트 10위",2938853,"2jFdIIM0tm0"],
 ["Buick Electra E7 (45초)","Buick Korea · 차트 16위",1905138,"mwokMWTQO_U"],
-["기프트카 PLAY ON, 아이들은 스포츠에서 배웁니다","현대자동차그룹 · 차트 18위",1855262,"EMAfgzvm8Yg"]],"extra":{"title":"공공기관 채널 하루 조회수 (채널 전체)","items":[["VISITKOREA","한국관광공사 · 2026.11.26 채널 차트 4위",27402996,"u:UChhOtjq-3QyyLmP2jv9amrg"],
-["인구전략위원회","정부 위원회 · 2026.11.25 뉴스 채널 차트 16위",2919539,"u:UCc3W74AbXYHjVUhxEhtVbAw"]]}},"total":{"asof":"Wikipedia ‘가장 많이 본 릴스’ 전세계 13위 (2026.08.11)","items":[["샤룩 칸 vs 김선호 스마일 챌린지","Netflix India · 릴스 · 김선호 출연",903000000,"r:https://www.instagram.com/reel/DIdUQ4eMLt6/"]],"note":"공개 순위에서 확인된 South Korea 관련 광고·홍보 영상은 이 1편입니다."}},"society-global":{"lead":"사회 영상 순위. 정치·경제·사회 뉴스와 시사를 모두 담았습니다.","daily":{"asof":"2026.11.26 일간 · Playboard 전세계 ‘뉴스·정치’ 채널 차트에서 공공기관 1곳 제외한 TOP 10 (채널 전체 하루 조회수, 정치·경제·사회 구분 없음)","items":[["ABP NEWS","인도 · 차트 2위",35009771,"u:UCRWFSbif-RFENbBrSiez1DA"],
+["기프트카 PLAY ON, 아이들은 스포츠에서 배웁니다","현대자동차그룹 · 차트 18위",1855262,"EMAfgzvm8Yg"]],"extra":{"title":"공공기관 채널 하루 조회수 (채널 전체)","items":[
+["VISITKOREA","한국관광공사 · 2026.11.26 채널 차트 4위",27402996,"u:UChhOtjq-3QyyLmP2jv9amrg"],
+["인구전략위원회","정부 위원회 · 2026.11.25 뉴스 채널 차트 16위",2919539,"u:UCc3W74AbXYHjVUhxEhtVbAw"]]}},"total":{"asof":"Wikipedia ‘가장 많이 본 릴스’ 전세계 13위 (2026.08.11)","items":[
+["샤룩 칸 vs 김선호 스마일 챌린지","Netflix India · 릴스 · 김선호 출연",903000000,"r:https://www.instagram.com/reel/DIdUQ4eMLt6/"]],"note":"공개 순위에서 확인된 South Korea 관련 광고·홍보 영상은 이 1편입니다."}},"society-global":{"lead":"사회 영상 순위. 정치·경제·사회 뉴스와 시사를 모두 담았습니다.","daily":{"asof":"2026.11.26 일간 · Playboard 전세계 ‘뉴스·정치’ 채널 차트에서 공공기관 1곳 제외한 TOP 10 (채널 전체 하루 조회수, 정치·경제·사회 구분 없음)","items":[
+["ABP NEWS","인도 · 차트 2위",35009771,"u:UCRWFSbif-RFENbBrSiez1DA"],
 ["CVR News Telugu","인도 · 차트 3위",30489337,"u:UCixD-KrpjXtMupkzkdFFlFg"],
 ["PuthiyathalaimuraiTV","인도 · 차트 4위",26590360,"u:UCmyKnNRH0wH-r8I-ceP-dsg"],
 ["Thanthi TV","인도 · 차트 5위",25310048,"u:UC-JFyL0zDFOsPMpuWu39rPA"],
@@ -147,10 +176,13 @@ window.RANKINGS={"inf-global":{"lead":"브랜드·키즈 채널을 빼고, 개�
 ["JTBC News","South Korea · 차트 8위",20641022,"u:UCsU-I-vHLiaMfV_ceaYz5rQ"],
 ["채널A News","South Korea · 차트 9위",19532557,"u:UCfq4V1DAuaojnr2ryvWNysw"],
 ["Alofokeradioshow","도미니카공화국 · 차트 10위",18824075,"u:UCvDvBAOuJIHKWK59duvM0JQ"],
-["Prime9 News","인도 · 차트 11위",17910989,"u:UCLTZ5y21NnklrxpU5AfWd8w"]],"note":"1위 Reserve Bank of India(인도 중앙은행 · 4,097만)는 공공기관 홍보 채널이라 뺐습니다. TOP 10 중 5곳이 인도, 3곳이 South Korea 채널입니다. 1위가 바뀐 이유: 어제 1위 YTN의 하루 조회수가 4,166만 회에서 1,471만 회로 줄었고, 그 이유는 찾지 못했습니다."},"total":{"asof":"Wikipedia ‘가장 많이 본 릴스’ (2026.08.11)","items":[["반타라(Vantara) 방문","Narendra Modi 인도 총리 · 인스타 릴스",1000000000,"r:https://www.instagram.com/reel/DGyFM8jq-va/"]],"note":"정치·경제·사회 분야만 모은 공개 역대 순위는 없습니다. 유튜브 역대 상위 30편에도 이 분야 영상은 없어, 공개 기록에서 확인된 정치인 릴스 1편만 담았습니다."}},"society-kr":{"lead":"South Korea 정치·경제·사회 뉴스 영상과 뉴스·시사 채널 순위입니다.","daily":{"asof":"2026.11.26 일간 · Playboard South Korea 동영상 차트 TOP 20 중 사회 뉴스","items":[["[와글와글] 다리 흔들거리더니‥'뚝' 한쪽 끊어져","MBCNEWS · 차트 12위",2149103,"6ZBWqkycIzo"],
+["Prime9 News","인도 · 차트 11위",17910989,"u:UCLTZ5y21NnklrxpU5AfWd8w"]],"note":"1위 Reserve Bank of India(인도 중앙은행 · 4,097만)는 공공기관 홍보 채널이라 뺐습니다. TOP 10 중 5곳이 인도, 3곳이 South Korea 채널입니다. 1위가 바뀐 이유: 어제 1위 YTN의 하루 조회수가 4,166만 회에서 1,471만 회로 줄었고, 그 이유는 찾지 못했습니다."},"total":{"asof":"Wikipedia ‘가장 많이 본 릴스’ (2026.08.11)","items":[
+["반타라(Vantara) 방문","Narendra Modi 인도 총리 · 인스타 릴스",1000000000,"r:https://www.instagram.com/reel/DGyFM8jq-va/"]],"note":"정치·경제·사회 분야만 모은 공개 역대 순위는 없습니다. 유튜브 역대 상위 30편에도 이 분야 영상은 없어, 공개 기록에서 확인된 정치인 릴스 1편만 담았습니다."}},"society-kr":{"lead":"South Korea 정치·경제·사회 뉴스 영상과 뉴스·시사 채널 순위입니다.","daily":{"asof":"2026.11.26 일간 · Playboard South Korea 동영상 차트 TOP 20 중 사회 뉴스","items":[
+["[와글와글] 다리 흔들거리더니‥'뚝' 한쪽 끊어져","MBCNEWS · 차트 12위",2149103,"6ZBWqkycIzo"],
 ["\"학폭 때문에 대학 6곳 탈락\" 아버지 호소에 '싸늘'","SBS 뉴스 · 차트 14위",1962324,"JQHT1q_rCos"],
 ["[단독] 불량인데 \"그냥 사용\"…중국산 쏘나타 국내 4만 대","KBS News · 차트 15위",1940149,"nMY6LS61cxI"],
-["[뉴스 '꾹'] \"와 진짜 큰일 난 듯 격차가..\", 'V15' 본 현대차 '블라인드'","MBCNEWS · 차트 19위",1835909,"jn1Lp0NonG4"]],"extra":{"title":"뉴스·시사 채널 하루 조회수 (2026.11.25 · Playboard 뉴스·정치 채널 차트 TOP 20, 공공기관 1곳 제외)","items":[["YTN","보도 전문 채널 · 차트 1위",41658668,"u:UChlgI3UHCOnwUGzWzbJ3H5w"],
+["[뉴스 '꾹'] \"와 진짜 큰일 난 듯 격차가..\", 'V15' 본 현대차 '블라인드'","MBCNEWS · 차트 19위",1835909,"jn1Lp0NonG4"]],"extra":{"title":"뉴스·시사 채널 하루 조회수 (2026.11.25 · Playboard 뉴스·정치 채널 차트 TOP 20, 공공기관 1곳 제외)","items":[
+["YTN","보도 전문 채널 · 차트 1위",41658668,"u:UChlgI3UHCOnwUGzWzbJ3H5w"],
 ["MBCNEWS","방송사 뉴스 · 차트 2위",21989148,"u:UCF4Wxdo3inmxP-Y59wXDsFw"],
 ["JTBC News","방송사 뉴스 · 차트 3위",19427667,"u:UCsU-I-vHLiaMfV_ceaYz5rQ"],
 ["KBS News","방송사 뉴스 · 차트 4위",14011865,"u:UCcQTRi69dsVYHN3exePtZ1A"],
@@ -168,12 +200,14 @@ window.RANKINGS={"inf-global":{"lead":"브랜드·키즈 채널을 빼고, 개�
 ["장르만 여의도","시사·증시 토크 · 차트 17위",2834008,"u:UCsqWTNmoaNPvsfeCgaD7BpQ"],
 ["김어준의 겸손은힘들다 뉴스공장","시사 채널 · 차트 18위",2547097,"u:UCAAvO0ehWox1bbym3rXKBZw"],
 ["성창경TV","시사 채널 · 차트 19위",2536270,"u:UCFWIofVBqseX6Bmd9Dn7kgg"],
-["매일신문","신문사 · 차트 20위",2435683,"u:UCGrraKQiTF-ml0KqPQ8mrUA"]]},"note":"1위가 바뀐 이유: 공개된 이유는 찾지 못했습니다."},"total":{"asof":"","items":[],"empty":["South Korea 정치·경제·사회 영상 역대 순위는 공개 자료가 없어요","이 분야만 모은 공개 역대 순위가 없습니다.","https://playboard.co/en/youtube-ranking/most-viewed-news-channels-in-south-korea-daily","Playboard 뉴스·정치 채널 순위"]}},"sports-global":{"lead":"스포츠 영상 순위. 경기 하이라이트와 트릭샷·축구 쇼츠를 플랫폼 구분 없이 합쳤습니다.","daily":{"asof":"Playboard 전세계 동영상 차트(2026.11.25) + 쇼츠(미국, 2026.11.26) 일간 중 스포츠","items":[["Mbappé Yelled at Haaland… He Didn’t Know Haaland Saved His Life! (3D Parody)","ainimal-rescue-ai · 축구 패러디 · 쇼츠 · 차트 2위",43182348,"RxW3GuWah3w"],
+["매일신문","신문사 · 차트 20위",2435683,"u:UCGrraKQiTF-ml0KqPQ8mrUA"]]},"note":"1위가 바뀐 이유: 공개된 이유는 찾지 못했습니다."},"total":{"asof":"","items":[],"empty":["South Korea 정치·경제·사회 영상 역대 순위는 공개 자료가 없어요","이 분야만 모은 공개 역대 순위가 없습니다.","https://playboard.co/en/youtube-ranking/most-viewed-news-channels-in-south-korea-daily","Playboard 뉴스·정치 채널 순위"]}},"sports-global":{"lead":"스포츠 영상 순위. 경기 하이라이트와 트릭샷·축구 쇼츠를 플랫폼 구분 없이 합쳤습니다.","daily":{"asof":"Playboard 전세계 동영상 차트(2026.11.25) + 쇼츠(미국, 2026.11.26) 일간 중 스포츠","items":[
+["Mbappé Yelled at Haaland… He Didn’t Know Haaland Saved His Life! (3D Parody)","ainimal-rescue-ai · 축구 패러디 · 쇼츠 · 차트 2위",43182348,"RxW3GuWah3w"],
 ["Yamal & Olise Laughed Too Early... Haaland’s Surprise 🍓😂","GOATZVERSE · 축구 패러디 · 쇼츠 · 차트 5위",27442362,"wJ-A54rpHr0"],
 ["Highlights | India 'A' v UAE | Asia Cup Rising Stars 2026","Asian Cricket Council · 크리켓 · 차트 7위",14586609,"hJj3OmYBIRE"],
 ["COMPACTO: É O DIA DA FINAL! ISA GAMES 2026","CazéTV · 서핑 · 차트 8위",14232950,"jUd5TAB29NQ"],
 ["The big bed #neymar #yamal #respect","Haaland - KPOP · 축구 패러디 · 쇼츠 · 차트 11위",13522921,"R-WEfmvgRVg"],
-["Haaland Hid On The Wall… Then Bellingham Painted Over Him! (3D Parody)","ainimal-rescue-ai · 축구 패러디 · 쇼츠 · 차트 19위",9970682,"eAp2HcI-eIo"]],"extra":{"title":"스포츠 채널 하루 조회수 TOP 10 (2026.11.25 · 채널 전체, 광고 브랜드 DICK'S 제외)","items":[["CazéTV","브라질 스포츠 중계",30406618,"u:UCZiYbVptd3PVPf4f6eR6UaQ"],
+["Haaland Hid On The Wall… Then Bellingham Painted Over Him! (3D Parody)","ainimal-rescue-ai · 축구 패러디 · 쇼츠 · 차트 19위",9970682,"eAp2HcI-eIo"]],"extra":{"title":"스포츠 채널 하루 조회수 TOP 10 (2026.11.25 · 채널 전체, 광고 브랜드 DICK'S 제외)","items":[
+["CazéTV","브라질 스포츠 중계",30406618,"u:UCZiYbVptd3PVPf4f6eR6UaQ"],
 ["WWE","프로레슬링",29768209,"u:UCJ5v_MCY6GNUBTO8-D3XoAg"],
 ["Fit Arshia","피트니스",29160413,"u:UC5j0i8xOklk-3WrUOFjlleg"],
 ["Celine Dept","피트니스",21422932,"u:UC1a2ZCw7tugRZYRMnecNj3A"],
@@ -182,8 +216,10 @@ window.RANKINGS={"inf-global":{"lead":"브랜드·키즈 채널을 빼고, 개�
 ["Futcrunch","축구",17618366,"u:UCop6604O_QwmEum6e0Riz2w"],
 ["GD's Highlights","하이라이트",17259269,"u:UCd_EkHbEutirFl_XSrg95kA"],
 ["Playmakerz","축구",17018909,"u:UCmg5HHr6_EjB8gvcrCT9W6Q"],
-["NBA","농구",16632898,"u:UCWJ2lWNubArHWmf3FIHbfcQ"]]},"note":"1위가 바뀐 이유: 축구 스타를 AI로 만든 패러디 영상은 2026 월드컵 때부터 크게 유행했습니다(출처: Complex, Euronews). 이 영상이 이날 특히 많이 재생된 이유는 따로 찾지 못했습니다."},"total":{"asof":"유튜브 쇼츠 기네스(2026.03.10) + 인스타 릴스 Wikipedia(2026.08.11)","items":[["BEST Duo Trick Shots","ColinAmazing · 트릭샷 · 쇼츠",4660426915,"c:ColinAmazing"],
-["폭포 앞 프리스타일 축구","Muhammed Riswan · 인스타 릴스",619000000,"i:riswan_freestyle"]],"note":"스포츠만 모은 공개 역대 순위가 없어, 공개 기록에서 확인된 스포츠 영상 2편만 담았습니다. 유튜브 쇼츠 역대 최다 조회수 영상이 스포츠 트릭샷입니다."}},"sports-kr":{"lead":"South Korea 스포츠 채널의 하루 조회수 순위입니다.","daily":{"asof":"2026.11.26 일간 · Playboard South Korea 스포츠 채널 차트 TOP 10 (채널 전체 하루 조회수)","items":[["숏포츠","스포츠 쇼츠 · 차트 1위",13175000,"u:UC8UKFMg1ZeoMqLDDqmDfTSw"],
+["NBA","농구",16632898,"u:UCWJ2lWNubArHWmf3FIHbfcQ"]]},"note":"1위가 바뀐 이유: 축구 스타를 AI로 만든 패러디 영상은 2026 월드컵 때부터 크게 유행했습니다(출처: Complex, Euronews). 이 영상이 이날 특히 많이 재생된 이유는 따로 찾지 못했습니다."},"total":{"asof":"유튜브 쇼츠 기네스(2026.03.10) + 인스타 릴스 Wikipedia(2026.08.11)","items":[
+["BEST Duo Trick Shots","ColinAmazing · 트릭샷 · 쇼츠",4660426915,"c:ColinAmazing"],
+["폭포 앞 프리스타일 축구","Muhammed Riswan · 인스타 릴스",619000000,"i:riswan_freestyle"]],"note":"스포츠만 모은 공개 역대 순위가 없어, 공개 기록에서 확인된 스포츠 영상 2편만 담았습니다. 유튜브 쇼츠 역대 최다 조회수 영상이 스포츠 트릭샷입니다."}},"sports-kr":{"lead":"South Korea 스포츠 채널의 하루 조회수 순위입니다.","daily":{"asof":"2026.11.26 일간 · Playboard South Korea 스포츠 채널 차트 TOP 10 (채널 전체 하루 조회수)","items":[
+["숏포츠","스포츠 쇼츠 · 차트 1위",13175000,"u:UC8UKFMg1ZeoMqLDDqmDfTSw"],
 ["박광필","스포츠 크리에이터 · 차트 2위",6790435,"u:UCqnbAnSDiLYynzME9lgNvfg"],
 ["팀일루션 노성율","운동·피트니스 · 차트 3위",6399921,"u:UCtctOXlHYeQyuXSgW861nMA"],
 ["esports KBS","e스포츠 · 차트 4위",4306834,"u:UC9_093tAK3bXyZfT84efbvg"],

@@ -70,14 +70,14 @@
 "¿Qué canales aparecen en el menú «Influencers»?",
 "En Mundial aparecen videos de <b>creadores individuales</b>, sin canales de marcas ni infantiles. En South Korea, el ranking en vivo es el top 10 diario por canal sin canales de noticias, organismos públicos ni anuncios, e incluye canales de música (ídolos y sellos).",
 "Base de datos y fuentes",
-"<b>Método</b>: videos de YouTube, Shorts y Reels de Instagram unidos y ordenados por visualizaciones. «Total» es la suma de visualizaciones de una lista.",
+"<b>Método</b>: videos de YouTube, Shorts, Reels de Instagram y TikTok unidos y ordenados por visualizaciones (TikTok solo en el ranking histórico). «Total» es la suma de visualizaciones de una lista.",
 "<b>En vivo</b> = visualizaciones ganadas en un día (24 horas) (listas diarias de Playboard, 24–25/11/2026). Las listas de canales de noticias de South Korea son del 05/11/2026. La música en vivo de South Korea usa la lista mundial de 24 horas de kworb (25/11/2026).",
 "<b>Acumuladas</b> = visualizaciones totales desde la publicación. La fecha aparece sobre cada lista; «+» indica un hito superado en ese momento.",
 "<b>General</b>: los 10 mejores videos de todas las categorías excepto anuncios, cine, series y campañas públicas. No incluye rankings por canal.",
 "<b>Anuncios · Cine · Series</b>: anuncios de marcas, colaboraciones pagadas, tráilers, series y campañas de organismos públicos.",
 "<b>Sociedad</b>: menú que une noticias y actualidad de política, economía y sociedad (listas «Noticias y política» de Playboard).",
 "Toca un video para verlo en el reproductor de la página. Las visualizaciones de YouTube y la lista de tendencias del menú General se actualizan en el servidor cada 30 minutos aprox.",
-"Fuentes: Playboard, kworb, Wikipedia (listas de los videos de YouTube y Reels más vistos), lista de Shorts de aifreeforever, Guinness World Records, comunicados de agencias y prensa.",
+"Fuentes: Playboard, kworb, Wikipedia (listas de los videos de YouTube y Reels más vistos), lista de Shorts de aifreeforever, Dexerto (TikTok más vistos), Guinness World Records, comunicados de agencias y prensa.",
 "Sitio",
 "Categoría",
 "Región",
@@ -144,7 +144,10 @@
 "Menú de la app",
 "Toca el botón Compartir en la parte inferior de Safari y elige «Añadir a pantalla de inicio».",
 "Toca el menú ⋮ arriba a la derecha de Chrome y elige «Instalar aplicación» o «Añadir a pantalla de inicio».",
-"Toca el menú ≡ en la parte inferior de Samsung Internet y elige «Añadir página a» → «Pantalla de inicio». Si ves un icono de instalación (↓) en la barra de direcciones, también puedes tocarlo."
+"Toca el menú ≡ en la parte inferior de Samsung Internet y elige «Añadir página a» → «Pantalla de inicio». Si ves un icono de instalación (↓) en la barra de direcciones, también puedes tocarlo.",
+"Ver en TikTok ↗",
+"¿Se incluyen las visualizaciones de TikTok?",
+"Sí, pero TikTok no publica las visualizaciones diarias de cada video, así que no puede entrar en el ranking en vivo. En su lugar, la lista pública de los más vistos de todos los tiempos se suma al <b>ranking histórico de Influencers · Mundial</b>, y los videos de TikTok llevan la etiqueta «TikTok»."
 ],
 "data": [
 "Solo videos de creadores individuales, sin canales de marcas ni infantiles.",
@@ -328,6 +331,9 @@
 "",
 "",
 "",
-""
+"",
+"TikTok",
+"TikTok: TOP 10 histórico (a sept. 2025 · Dexerto)",
+"TikTok no publica vistas diarias, por eso solo se incluye en el ranking histórico."
 ]
 };

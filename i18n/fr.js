@@ -70,14 +70,14 @@
 "Quelles chaînes figurent dans le menu « Influenceurs » ?",
 "Le volet Monde présente des vidéos de <b>créateurs individuels</b>, sans chaînes de marques ni pour enfants. Le direct South Korea est le top 10 quotidien par chaîne, sans chaînes d'info, d'organismes publics ni de publicité, et il inclut les chaînes musicales (idols, labels).",
 "Base des données et sources",
-"<b>Méthode</b> : vidéos YouTube, Shorts et Reels Instagram réunis et triés par vues. « Total » est la somme des vues d'une liste.",
+"<b>Méthode</b> : vidéos YouTube, Shorts, Reels Instagram et TikTok réunis et triés par vues (TikTok uniquement dans le classement cumulé). « Total » est la somme des vues d'une liste.",
 "<b>En direct</b> = vues gagnées en une journée (24 heures) (classements quotidiens Playboard, 24–25/11/2026). Les classements des chaînes d'info South Korea datent du 05/11/2026. La musique en direct South Korea utilise le classement mondial 24 h de kworb (25/11/2026).",
 "<b>Cumulées</b> = vues totales depuis la mise en ligne. La date figure au-dessus de chaque liste ; « + » indique un palier franchi à cette date.",
 "<b>Général</b> : les 10 meilleures vidéos de toutes les catégories, hors pub, cinéma, séries et campagnes publiques. Les classements par chaîne n'y figurent pas.",
 "<b>Pub · Cinéma · Séries</b> : publicités de marques, partenariats rémunérés, bandes-annonces, séries et campagnes d'organismes publics.",
 "<b>Société</b> : menu réunissant l'actualité politique, économique et sociale (classements « Actualités et politique » de Playboard).",
 "Touchez une vidéo pour la lire dans le lecteur de la page. Les vues YouTube et la liste des tendances du menu Général sont mises à jour par le serveur environ toutes les 30 minutes.",
-"Sources : Playboard, kworb, Wikipédia (listes des vidéos YouTube et Reels les plus vus), classement Shorts d'aifreeforever, Guinness World Records, communiqués des agences et de la presse.",
+"Sources : Playboard, kworb, Wikipédia (listes des vidéos YouTube et Reels les plus vus), classement Shorts d'aifreeforever, Dexerto (TikTok les plus vus), Guinness World Records, communiqués des agences et de la presse.",
 "Site",
 "Catégorie",
 "Région",
@@ -144,7 +144,10 @@
 "Menu de l'app",
 "Touchez le bouton Partager en bas de Safari, puis choisissez « Sur l'écran d'accueil ».",
 "Touchez le menu ⋮ en haut à droite de Chrome, puis choisissez « Installer l'application » ou « Ajouter à l'écran d'accueil ».",
-"Touchez le menu ≡ en bas de Samsung Internet, puis choisissez « Ajouter la page à » → « Écran d'accueil ». Si une icône d'installation (↓) apparaît dans la barre d'adresse, vous pouvez aussi la toucher."
+"Touchez le menu ≡ en bas de Samsung Internet, puis choisissez « Ajouter la page à » → « Écran d'accueil ». Si une icône d'installation (↓) apparaît dans la barre d'adresse, vous pouvez aussi la toucher.",
+"Voir sur TikTok ↗",
+"Les vues TikTok sont-elles incluses ?",
+"Oui, mais TikTok ne publie pas les vues quotidiennes par vidéo : il ne peut donc pas figurer dans le classement en direct. La liste publique des vidéos les plus vues de tous les temps est intégrée au <b>classement cumulé Influenceurs · Monde</b>, et les vidéos TikTok portent la mention « TikTok »."
 ],
 "data": [
 "Uniquement des vidéos de créateurs individuels, sans chaînes de marques ni pour enfants.",
@@ -328,6 +331,9 @@
 "",
 "",
 "",
-""
+"",
+"TikTok",
+"TikTok : TOP 10 de tous les temps (sept. 2025 · Dexerto)",
+"TikTok ne publie pas de vues quotidiennes : il n'est donc inclus que dans le classement cumulé."
 ]
 };

@@ -1,7 +1,7 @@
 /* 오늘의 1위 — 서비스 워커 (앱 설치·오프라인 보기)
    인터넷이 되면 항상 최신 화면·데이터를 먼저 받고, 끊기면 저장본으로 엽니다.
    화면 코드를 바꿔 올릴 때는 아래 VERSION 숫자를 올려 주세요. */
-const VERSION = "v8-2026-11-28";
+const VERSION = "v9-2026-11-29";
 const SHELL = "shell-" + VERSION;
 const DATA = "data-" + VERSION;
 const FONT = "fonts";
