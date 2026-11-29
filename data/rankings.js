@@ -1,5 +1,5 @@
 /* 순위 데이터 — 매일 0시 갱신. 구조: 메뉴-지역 → {lead, daily, total} */
-window.META={"updated":"2026-11-29","dataFrom":"2026-11-25","dataTo":"2026-11-27"};
+window.META={"updated":"2026-11-30","dataFrom":"2026-11-25","dataTo":"2026-11-27"};
 window.RANKINGS={"inf-global":{"lead":"브랜드·키즈 채널을 빼고, 개인 크리에이터가 만든 영상만 모았습니다.","daily":{"asof":"2026.11.26 일간 · Playboard 쇼츠 차트(미국) TOP 20 중 개인 크리에이터","items":[
 ["I NEED 1 MORE SUBSCRIBER!","Mark Rober · 차트 1위",55441808,"llSOvSdU2a8"],
 ["Mbappé Yelled at Haaland… He Didn't Know Haaland Saved His Life! (3D Parody)","ainimal-rescue-ai · 차트 2위",43182348,"RxW3GuWah3w"],
