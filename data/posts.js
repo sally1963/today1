@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-01",
+    title: "새 차트를 못 받은 날, 누적 기록으로 보는 역대 1위",
+    summary: "새 차트를 받지 못한 날, 메뉴별 누적 1위를 정리했습니다: 아기상어 172.8억 회, Despacito 91.1억 회, 강남스타일 60.5억 회, ColinAmazing 쇼츠 46.6억 회, 김프로 채널.",
+    title_en: "No fresh charts again: the all-time records behind each No. 1",
+    summary_en: "With no fresh charts, a look at each menu's all-time No. 1: Baby Shark (17.28B), Despacito (9.11B), Gangnam Style (6.05B), ColinAmazing's Short (4.66B) and the KIMPRO channel.",
+    url: "posts/2026-12-01.html"
+  },
+  {
     date: "2026-11-30",
     title: "새 차트를 못 받은 날, 다시 보는 음악·키즈·틱톡 순위",
     summary: "새 차트를 받지 못한 날, 기존 데이터로 다시 본 24시간 음악 1위 ‘Mutta Kalakki’, K팝 1위 &TEAM, 키즈 쇼츠 1위, 틱톡 누적 TOP 10의 Zach King.",
