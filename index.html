@@ -5,8 +5,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>오늘의 1위</title>
-<meta name="description" content="유튜브·쇼츠·인스타 릴스 조회수 순위를 분야별(종합·인플루언서·음악·키즈·광고·사회·스포츠)로 전세계와 South Korea로 나눠 실시간·누적으로 한눈에 보는 사이트">
-<meta property="og:title" content="오늘의 1위 — 전세계·South Korea 조회수 순위">
+<meta name="description" content="유튜브·쇼츠·인스타 릴스 조회수 순위를 분야별(종합·인플루언서·음악·키즈·광고·사회·스포츠)로 전세계와 대한민국으로 나눠 실시간·누적으로 한눈에 보는 사이트">
+<meta property="og:title" content="오늘의 1위 — 전세계·대한민국 조회수 순위">
 <meta property="og:description" content="유튜브·쇼츠·릴스 조회수 실시간·누적 순위를 분야별로 한눈에">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ff1f3d">
@@ -296,7 +296,7 @@ html{scroll-padding-top:80px}:root.app{scroll-padding-top:170px}
       <button class="tab" tabindex="-1" data-p="society">사회 (정치·경제 포함)</button>
       <button class="tab" tabindex="-1" data-p="sports">스포츠</button></div>
     <label class="lang mini-lang">🌐<select class="langsel" id="langsel2" aria-label="Language"></select></label>
-    <div class="mini-seg"><button data-r="global" tabindex="-1">🌍 전세계</button><button data-r="kr" tabindex="-1">🇰🇷 South Korea</button></div>
+    <div class="mini-seg"><button data-r="global" tabindex="-1">🌍 전세계</button><button data-r="kr" tabindex="-1" class="krname">🇰🇷 South Korea</button></div>
   </div>
 </div>
 <header class="hero band">
@@ -317,7 +317,7 @@ html{scroll-padding-top:80px}:root.app{scroll-padding-top:170px}
     </nav>
     <div class="seg" id="seg" role="group" aria-label="지역">
       <button data-r="global">🌍 전세계</button>
-      <button data-r="kr">🇰🇷 South Korea</button>
+      <button data-r="kr" class="krname">🇰🇷 South Korea</button>
     </div>
     <div class="stage">
       <div>
@@ -467,7 +467,9 @@ const HANGUL=/[가-힣]/;
 const T1=s=>{if(TM.has(s))return TM.get(s);if(TE.has(s))return TE.get(s);
  const nums=[];const q=s.replace(/\d+(?:[.,:]\d+)*/g,m=>{nums.push(m);return "{#}"});
  const v=TM.get(q)??TE.get(q);if(v!=null){let i=0;return v.replace(/\{#\}/g,()=>nums[i++]??"")}return null};
-const T=s=>{if(LANG==="ko"||s==null||!HANGUL.test(s))return s;
+/* 한국어 화면에서는 국가 이름을 "대한민국"으로 표시 (데이터·번역 원문은 그대로) */
+const KO=s=>s==null?s:String(s).replace(/South Korea/g,"대한민국");
+const T=s=>{if(s==null)return s;if(LANG==="ko")return KO(s);if(!HANGUL.test(s))return s;
  const w=T1(s);if(w!=null)return w;
  const m=s.match(/^([^()]*[가-힣][^()]*?)\s*\(([^()]*[A-Za-z][^()]*)\)$/);if(m&&!HANGUL.test(m[2]))return m[2];
  const m2=s.match(/^([^()]*[A-Za-z][^()]*?)\s*\(([^()]*[가-힣][^()]*)\)$/);if(m2&&!HANGUL.test(m2[1]))return m2[1];
@@ -657,11 +659,12 @@ const dateChip=()=>{const M=window.META||{};const el=document.getElementById("to
  const f=x=>new Date(x+"T00:00:00+09:00").toLocaleDateString(LC(),{month:"numeric",day:"numeric",timeZone:"Asia/Seoul"});
  el.innerHTML=esc(day)+' <span class="dsub">'+esc(TF("· 데이터 {a}~{b} 기준",{a:f(M.dataFrom||M.updated),b:f(M.dataTo||M.updated)}))+"</span>"};
 const applyLang=()=>{document.documentElement.lang=LANG==="zh"?"zh-CN":LANG;setMaps();loadFont(LANG);
- for(const s of STAT)s.el.innerHTML=LANG==="ko"?s.ko:(T1(s.ko)??s.ko);
- for(const s of ATTR)s.el.setAttribute(s.a,LANG==="ko"?s.ko:(T1(s.ko)??s.ko));
- document.title=LANG==="ko"?META0.title:(T1(META0.title)??META0.title);
- const md=document.querySelector('meta[name=description]');if(md)md.content=LANG==="ko"?META0.desc:(T1(META0.desc)??META0.desc);
+ for(const s of STAT)s.el.innerHTML=LANG==="ko"?KO(s.ko):(T1(s.ko)??s.ko);
+ for(const s of ATTR)s.el.setAttribute(s.a,LANG==="ko"?KO(s.ko):(T1(s.ko)??s.ko));
+ document.title=LANG==="ko"?KO(META0.title):(T1(META0.title)??META0.title);
+ const md=document.querySelector('meta[name=description]');if(md)md.content=LANG==="ko"?KO(META0.desc):(T1(META0.desc)??META0.desc);
  document.querySelectorAll(".langsel").forEach(s=>s.value=LANG);
+ document.querySelectorAll(".krname").forEach(b=>b.textContent="🇰🇷 "+(LANG==="ko"?"대한민국":"South Korea"));
  document.querySelectorAll('a[data-keep-lang]').forEach(a=>{const base=a.getAttribute("href").split("?")[0];a.setAttribute("href",base+(LANG!=="ko"?"?lang="+LANG:""))});
  dateChip()};
 document.querySelectorAll(".langsel").forEach(s=>{s.innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}">${v}</option>`).join("");
@@ -710,7 +713,7 @@ fromHash();
 
 /* ---- 오늘의 해설 · 운영자 정보 · 광고 ---- */
 {const P0=(window.POSTS||[])[0],box=document.getElementById("postbox");
- window.__post=()=>{if(P0)box.innerHTML=`<a class="postcard" href="${esc(P0.url)}${LANG!=="ko"?"?lang="+LANG:""}"><span><small>${esc(P0.date)}</small><strong>${esc(LANG!=="ko"&&P0.title_en?P0.title_en:P0.title)}</strong><p>${esc(LANG!=="ko"&&P0.summary_en?P0.summary_en:P0.summary)}</p></span><span class="go">${T("해설 읽기 →")}</span></a><p class="postmore"><a href="posts/${LANG!=="ko"?"?lang="+LANG:""}">${T("지난 해설 모두 보기 →")}</a></p>`};
+ window.__post=()=>{if(P0)box.innerHTML=`<a class="postcard" href="${esc(P0.url)}${LANG!=="ko"?"?lang="+LANG:""}"><span><small>${esc(P0.date)}</small><strong>${esc(LANG!=="ko"&&P0.title_en?P0.title_en:KO(P0.title))}</strong><p>${esc(LANG!=="ko"&&P0.summary_en?P0.summary_en:KO(P0.summary))}</p></span><span class="go">${T("해설 읽기 →")}</span></a><p class="postmore"><a href="posts/${LANG!=="ko"?"?lang="+LANG:""}">${T("지난 해설 모두 보기 →")}</a></p>`};
  if(P0)window.__post();else document.getElementById("postsec").remove();
  const fop=document.getElementById("fop");
  fop.textContent=`© ${new Date().getFullYear()} ${T(SITE.name||"오늘의 1위")}`+(SITE.operator?` · ${T("운영:")} ${SITE.operator}`:"")+(SITE.email?` · ${T("문의:")} ${SITE.email}`:"");

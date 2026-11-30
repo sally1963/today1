@@ -35,7 +35,7 @@
   var L = window.POSTS || [];
   document.getElementById("list").innerHTML = L.length ? L.map(function (p) {
     var en = (window.DOCLANG || "ko") !== "ko";
-    return '<li><a href="../' + esc(p.url) + (en ? "?lang=" + window.DOCLANG : "") + '"><small>' + esc(p.date) + '</small><strong>' + esc(en && p.title_en ? p.title_en : p.title) + '</strong><p>' + esc(en && p.summary_en ? p.summary_en : p.summary) + '</p></a></li>';
+    return '<li><a href="../' + esc(p.url) + (en ? "?lang=" + window.DOCLANG : "") + '"><small>' + esc(p.date) + '</small><strong>' + esc(en && p.title_en ? p.title_en : (window.KO ? window.KO(p.title) : p.title)) + '</strong><p>' + esc(en && p.summary_en ? p.summary_en : (window.KO ? window.KO(p.summary) : p.summary)) + '</p></a></li>';
   }).join("") : "<li>아직 해설이 없습니다.</li>";
 })();
 </script>

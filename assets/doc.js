@@ -24,6 +24,8 @@
   var t = function (k) { return (L[lang] && L[lang][k]) || L.en[k] || L.ko[k] || ""; };
   var FONTS = { zh: "Noto+Sans+SC:wght@400;700;900", ja: "Noto+Sans+JP:wght@400;700;900", en: "Noto+Sans:wght@400;700;900", es: "Noto+Sans:wght@400;700;900", fr: "Noto+Sans:wght@400;700;900", ru: "Noto+Sans:wght@400;700;900" };
 
+  var KO = function (x) { return String(x).replace(/South Korea/g, "대한민국"); };
+  window.KO = KO;
   function apply() {
     document.documentElement.lang = lang === "zh" ? "zh-CN" : lang;
     if (FONTS[lang] && !document.getElementById("font-" + lang)) { var k = document.createElement("link"); k.id = "font-" + lang; k.rel = "stylesheet"; k.href = "https://fonts.googleapis.com/css2?family=" + FONTS[lang] + "&display=swap"; document.head.appendChild(k); }
@@ -32,6 +34,11 @@
     document.querySelectorAll("[data-lang]").forEach(function (el) { el.hidden = el.dataset.lang !== show; });
     if (!document.body.dataset.titleKo) document.body.dataset.titleKo = document.title;
     document.title = lang === "ko" ? document.body.dataset.titleKo : (document.body.dataset.titleEn || document.title);
+    if (lang === "ko") {  // 한국어 화면에서는 국가 이름을 "대한민국"으로 표시
+      document.title = KO(document.title);
+      var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null), n;
+      while ((n = w.nextNode())) { if (n.nodeValue.indexOf("South Korea") >= 0 && !(n.parentNode.closest && n.parentNode.closest("[data-lang=en],script,style"))) n.nodeValue = KO(n.nodeValue); }
+    }
     var note = document.getElementById("tnote");
     if (note) {
       if (GT[lang] && document.querySelector("[data-lang=en]")) {
