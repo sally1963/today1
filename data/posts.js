@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-02",
+    title: "South Korea 채널 하루 조회수, 김프로가 2위의 1.8배",
+    summary: "새 차트를 받지 못한 날, 기존 데이터로 본 South Korea 채널 하루 조회수: 김프로 5,728만 회, 늘새로움 3,195만 회, 관광공사 2,695만 회, 세계 뉴스 TOP 10의 MBCNEWS·JTBC·채널A.",
+    title_en: "South Korea's daily channel views: KIMPRO at 1.8 times No. 2",
+    summary_en: "With no fresh charts, a look at South Korean channels' daily views: KIMPRO 57.28M, Neulsaeroum 31.95M, the tourism board 26.95M, and MBCNEWS, JTBC and Channel A in the world's news top 10.",
+    url: "posts/2026-12-02.html"
+  },
+  {
     date: "2026-12-01",
     title: "새 차트를 못 받은 날, 누적 기록으로 보는 역대 1위",
     summary: "새 차트를 받지 못한 날, 메뉴별 누적 1위를 정리했습니다: 아기상어 172.8억 회, Despacito 91.1억 회, 강남스타일 60.5억 회, ColinAmazing 쇼츠 46.6억 회, 김프로 채널.",
