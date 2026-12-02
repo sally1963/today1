@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-03",
+    title: "K팝 신인 유닛 EXO-KASE, 데뷔 하루 만에 K팝 2위",
+    summary: "음악 순위를 12월 2일 kworb 차트로 새로 갱신: 전세계 1위 Dil Ke Theatre Meinn 562만 회, K팝 1위 ORIGAMI 274만 회, EXO-KASE 데뷔곡 204만 회로 2위, 캐럴 시즌 시작.",
+    title_en: "New K-pop unit EXO-KASE hits No. 2 among K-pop a day after debut",
+    summary_en: "Music charts refreshed to December 2 (kworb): worldwide No. 1 Dil Ke Theatre Meinn at 5.62M, K-pop No. 1 ORIGAMI at 2.74M, EXO-KASE's debut at 2.04M (No. 2), and Christmas songs return.",
+    url: "posts/2026-12-03.html"
+  },
+  {
     date: "2026-12-02",
     title: "South Korea 채널 하루 조회수, 김프로가 2위의 1.8배",
     summary: "새 차트를 받지 못한 날, 기존 데이터로 본 South Korea 채널 하루 조회수: 김프로 5,728만 회, 늘새로움 3,195만 회, 관광공사 2,695만 회, 세계 뉴스 TOP 10의 MBCNEWS·JTBC·채널A.",

@@ -361,6 +361,11 @@
 "Vues quotidiennes des chaînes musicales (28/11/2026 · top 20 des chaînes Playboard South Korea)",
 "Ce jour-là, deux vidéos d'info figuraient dans le top 20 de South Korea.",
 "Ce jour-là, 12 des 20 premières vidéos de South Korea étaient des pubs, promos de jeux ou campagnes publiques. La vidéo « Begin to Hear Korea » de l'Office du tourisme coréen avec Park Bo-gum reste n° 1.",
-"Cookie Live - Monde de pizza infini !"
+"Cookie Live - Monde de pizza infini !",
+"{#} · Classement kworb « Les plus vus des {#} dernières heures » (monde) TOP {#}",
+"{#} · Clips K-pop du classement kworb « Les plus vus des {#} dernières heures » (total mondial)",
+"La chanson indienne « Dil Ke Theatre Meinn » prend la 1re place avec 5,62 millions de vues en une journée, et Mutta Kalakki, n° 1 jusqu’ici, passe 2e avec 4,8 millions. Raison du changement de n° 1 : aucune raison publique trouvée.",
+"Chant de Noël",
+"Les titres solo de KATSEYE (groupe américain de HYBE et Geffen), les chansons du film d’animation « KPop Demon Hunters » et celles du groupe japonais NiziU sont exclus, car ce ne sont pas des vidéos d’artistes sud-coréens. « ORIGAMI » reste n° 1, et « Waking Up The City » d’EXO-KASE (Kai et Sehun), sous-groupe d’EXO lancé le 1er décembre, entre à la 2e place (source : Korea Times)."
 ]
 };

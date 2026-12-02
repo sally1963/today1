@@ -361,6 +361,11 @@ window.I18N_SRC={
 "음악 채널 하루 조회수 (2026.11.28 · Playboard South Korea 전체 채널 차트 TOP 20 중 음악)",
 "이날 South Korea 동영상 TOP 20에 든 뉴스는 2편이었습니다.",
 "이날 South Korea 일간 TOP 20 중 12편이 광고·게임 홍보·공공기관 홍보였습니다. 박보검이 나온 한국관광공사 ‘Begin to Hear Korea’ 영상이 1위를 지켰습니다.",
-"쿠키 라이브 - 무한 피자 월드!"
+"쿠키 라이브 - 무한 피자 월드!",
+"{#} · kworb ‘최근 {#}시간 조회수’ 차트(전세계) TOP {#}",
+"{#} · kworb ‘최근 {#}시간 조회수’ 차트(전세계 합산) 중 K팝 뮤직비디오",
+"인도 노래 ‘Dil Ke Theatre Meinn’이 하루 562만 회로 새 1위에 올랐고, 그동안 1위였던 Mutta Kalakki는 480만 회로 2위가 됐습니다. 1위가 바뀐 이유: 공개된 이유는 찾지 못했습니다.",
+"캐럴",
+"HYBE·게펜의 미국 그룹 KATSEYE 단독 곡, 애니메이션 ‘KPop Demon Hunters’ 곡, 일본 그룹 NiziU 곡은 South Korea 가수 영상이 아니라서 뺐습니다. ‘ORIGAMI’가 1위를 지켰고, 12월 1일 데뷔한 EXO 유닛 EXO-KASE(카이·세훈)의 ‘Waking Up The City’가 2위로 새로 들어왔습니다(출처: Korea Times)."
 ]
 };
