@@ -366,6 +366,7 @@
 "{#} · kworb「過去{#}時間の再生回数」チャート(世界合計)のK-POPミュージックビデオ",
 "インドの楽曲「Dil Ke Theatre Meinn」が1日562万回で新たに1位となり、これまで1位だったMutta Kalakkiは480万回で2位になりました。1位が変わった理由:公開された理由は見つかりませんでした。",
 "クリスマスソング",
-"HYBE・Geffenの米国グループKATSEYEの単独曲、アニメ「KPop Demon Hunters」の楽曲、日本のグループNiziUの楽曲は韓国の歌手の映像ではないため除外しました。「ORIGAMI」が1位を守り、12月1日にデビューしたEXOのユニットEXO-KASE(カイ・セフン)の「Waking Up The City」が2位に初登場しました(出典:Korea Times)。"
+"HYBE・Geffenの米国グループKATSEYEの単独曲、アニメ「KPop Demon Hunters」の楽曲、日本のグループNiziUの楽曲は韓国の歌手の映像ではないため除外しました。「ORIGAMI」が1位を守り、12月1日にデビューしたEXOのユニットEXO-KASE(カイ・セフン)の「Waking Up The City」が2位に初登場しました(出典:Korea Times)。",
+"HYBE・Geffenの米国グループKATSEYEの単独曲、アニメ「KPop Demon Hunters」の楽曲、日本のグループNiziUの楽曲、ダンス・パフォーマンス映像は韓国の歌手のミュージックビデオではないため除外しました。"
 ]
 };

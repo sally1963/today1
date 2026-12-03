@@ -366,6 +366,7 @@
 "{#} · kworb「过去{#}小时观看次数」榜(全球合计)中的K-pop音乐视频",
 "印度歌曲《Dil Ke Theatre Meinn》以单日562万次播放登上新的第1名,此前排名第1的Mutta Kalakki以480万次降至第2名。第1名变化原因:未找到公开原因。",
 "圣诞歌曲",
-"HYBE与Geffen的美国组合KATSEYE的单独歌曲、动画《KPop Demon Hunters》的歌曲以及日本组合NiziU的歌曲不是韩国歌手的视频,因此已排除。《ORIGAMI》保持第1名,12月1日出道的EXO小分队EXO-KASE(KAI·世勋)的《Waking Up The City》新进第2名(来源:Korea Times)。"
+"HYBE与Geffen的美国组合KATSEYE的单独歌曲、动画《KPop Demon Hunters》的歌曲以及日本组合NiziU的歌曲不是韩国歌手的视频,因此已排除。《ORIGAMI》保持第1名,12月1日出道的EXO小分队EXO-KASE(KAI·世勋)的《Waking Up The City》新进第2名(来源:Korea Times)。",
+"HYBE与Geffen的美国组合KATSEYE的单独歌曲、动画《KPop Demon Hunters》的歌曲、日本组合NiziU的歌曲以及舞蹈·表演视频不是韩国歌手的音乐视频,因此已排除。"
 ]
 };

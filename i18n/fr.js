@@ -366,6 +366,7 @@
 "{#} · Clips K-pop du classement kworb « Les plus vus des {#} dernières heures » (total mondial)",
 "La chanson indienne « Dil Ke Theatre Meinn » prend la 1re place avec 5,62 millions de vues en une journée, et Mutta Kalakki, n° 1 jusqu’ici, passe 2e avec 4,8 millions. Raison du changement de n° 1 : aucune raison publique trouvée.",
 "Chant de Noël",
-"Les titres solo de KATSEYE (groupe américain de HYBE et Geffen), les chansons du film d’animation « KPop Demon Hunters » et celles du groupe japonais NiziU sont exclus, car ce ne sont pas des vidéos d’artistes sud-coréens. « ORIGAMI » reste n° 1, et « Waking Up The City » d’EXO-KASE (Kai et Sehun), sous-groupe d’EXO lancé le 1er décembre, entre à la 2e place (source : Korea Times)."
+"Les titres solo de KATSEYE (groupe américain de HYBE et Geffen), les chansons du film d’animation « KPop Demon Hunters » et celles du groupe japonais NiziU sont exclus, car ce ne sont pas des vidéos d’artistes sud-coréens. « ORIGAMI » reste n° 1, et « Waking Up The City » d’EXO-KASE (Kai et Sehun), sous-groupe d’EXO lancé le 1er décembre, entre à la 2e place (source : Korea Times).",
+"Les titres solo de KATSEYE (groupe américain de HYBE et Geffen), les chansons du film d’animation « KPop Demon Hunters », celles du groupe japonais NiziU et les vidéos de danse ou de performance sont exclus, car ce ne sont pas des clips d’artistes sud-coréens."
 ]
 };

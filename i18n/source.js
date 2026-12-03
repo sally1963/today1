@@ -366,6 +366,7 @@ window.I18N_SRC={
 "{#} · kworb ‘최근 {#}시간 조회수’ 차트(전세계 합산) 중 K팝 뮤직비디오",
 "인도 노래 ‘Dil Ke Theatre Meinn’이 하루 562만 회로 새 1위에 올랐고, 그동안 1위였던 Mutta Kalakki는 480만 회로 2위가 됐습니다. 1위가 바뀐 이유: 공개된 이유는 찾지 못했습니다.",
 "캐럴",
-"HYBE·게펜의 미국 그룹 KATSEYE 단독 곡, 애니메이션 ‘KPop Demon Hunters’ 곡, 일본 그룹 NiziU 곡은 South Korea 가수 영상이 아니라서 뺐습니다. ‘ORIGAMI’가 1위를 지켰고, 12월 1일 데뷔한 EXO 유닛 EXO-KASE(카이·세훈)의 ‘Waking Up The City’가 2위로 새로 들어왔습니다(출처: Korea Times)."
+"HYBE·게펜의 미국 그룹 KATSEYE 단독 곡, 애니메이션 ‘KPop Demon Hunters’ 곡, 일본 그룹 NiziU 곡은 South Korea 가수 영상이 아니라서 뺐습니다. ‘ORIGAMI’가 1위를 지켰고, 12월 1일 데뷔한 EXO 유닛 EXO-KASE(카이·세훈)의 ‘Waking Up The City’가 2위로 새로 들어왔습니다(출처: Korea Times).",
+"HYBE·게펜의 미국 그룹 KATSEYE 단독 곡, 애니메이션 ‘KPop Demon Hunters’ 곡, 일본 그룹 NiziU 곡과 안무·공연 영상은 South Korea 가수 뮤직비디오가 아니라서 뺐습니다."
 ]
 };

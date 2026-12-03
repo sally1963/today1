@@ -366,6 +366,7 @@
 "{#} · K-pop music videos on kworb’s ‘Most viewed in the past {#} hours’ chart (worldwide total)",
 "The Indian song ‘Dil Ke Theatre Meinn’ took the new No. 1 with 5.62 million views in a day, and Mutta Kalakki, No. 1 until now, fell to No. 2 with 4.8 million. Why No. 1 changed: no public reason was found.",
 "Christmas song",
-"Solo songs by KATSEYE (the US group from HYBE and Geffen), songs from the animated film ‘KPop Demon Hunters’ and songs by the Japanese group NiziU are excluded because they are not videos by South Korean artists. ‘ORIGAMI’ stayed at No. 1, and ‘Waking Up The City’ by EXO-KASE (Kai and Sehun), an EXO unit that debuted on December 1, entered at No. 2 (source: Korea Times)."
+"Solo songs by KATSEYE (the US group from HYBE and Geffen), songs from the animated film ‘KPop Demon Hunters’ and songs by the Japanese group NiziU are excluded because they are not videos by South Korean artists. ‘ORIGAMI’ stayed at No. 1, and ‘Waking Up The City’ by EXO-KASE (Kai and Sehun), an EXO unit that debuted on December 1, entered at No. 2 (source: Korea Times).",
+"Solo songs by KATSEYE (the US group from HYBE and Geffen), songs from the animated film ‘KPop Demon Hunters’, songs by the Japanese group NiziU, and dance or performance videos are excluded because they are not music videos by South Korean artists."
 ]
 };

@@ -366,6 +366,7 @@
 "{#} · Videos musicales de K-pop en la lista de kworb «Más vistos en las últimas {#} horas» (total mundial)",
 "La canción india «Dil Ke Theatre Meinn» llegó al n.º 1 con 5,62 millones de vistas en un día, y Mutta Kalakki, n.º 1 hasta ahora, bajó al n.º 2 con 4,8 millones. Por qué cambió el n.º 1: no se encontró un motivo público.",
 "Villancico",
-"Se excluyen las canciones en solitario de KATSEYE (grupo estadounidense de HYBE y Geffen), las de la película animada «KPop Demon Hunters» y las del grupo japonés NiziU, porque no son videos de artistas surcoreanos. «ORIGAMI» se mantuvo en el n.º 1 y «Waking Up The City» de EXO-KASE (Kai y Sehun), subunidad de EXO que debutó el 1 de diciembre, entró en el n.º 2 (fuente: Korea Times)."
+"Se excluyen las canciones en solitario de KATSEYE (grupo estadounidense de HYBE y Geffen), las de la película animada «KPop Demon Hunters» y las del grupo japonés NiziU, porque no son videos de artistas surcoreanos. «ORIGAMI» se mantuvo en el n.º 1 y «Waking Up The City» de EXO-KASE (Kai y Sehun), subunidad de EXO que debutó el 1 de diciembre, entró en el n.º 2 (fuente: Korea Times).",
+"Se excluyen las canciones en solitario de KATSEYE (grupo estadounidense de HYBE y Geffen), las de la película animada «KPop Demon Hunters», las del grupo japonés NiziU y los videos de baile o actuación, porque no son videos musicales de artistas surcoreanos."
 ]
 };

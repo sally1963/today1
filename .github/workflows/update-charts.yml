@@ -1,0 +1,39 @@
+name: 음악 차트 자동 갱신
+
+on:
+  schedule:
+    - cron: "20 15 * * *"   # 한국 시간 0시 20분 (Claude 0시 갱신 뒤)
+    - cron: "20 22 * * *"   # 한국 시간 7시 20분 (아침 보충)
+  workflow_dispatch:          # Actions 탭에서 수동 실행 가능
+  push:
+    branches: [main]
+    paths: [scripts/update-charts.mjs, .github/workflows/update-charts.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-charts
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: 차트 받기 (kworb → 음악 메뉴, 데이터 기간 다시 계산)
+        id: run
+        run: node scripts/update-charts.mjs
+      - name: 바뀐 내용 저장
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/rankings.js data/update-status.json
+          git diff --cached --quiet && exit 0
+          git commit -m "음악 차트 자동 갱신"
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 10; done
+          exit 1
