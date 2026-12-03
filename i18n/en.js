@@ -377,6 +377,15 @@
 "South Korea sports videos ranked by views in the last {#} hours.",
 "Worldwide sports videos: match highlights and other sports videos ranked by views in the last {#} hours.",
 "South Korea's political, economic and social news videos.",
-"whole channel"
+"whole channel",
+"Why No. 1 changed: Pawan Singh's new Bhojpuri song ‘Mor Kareja Ho’ has just been released (source: Prabhat Khabar).",
+"Solo songs by KATSEYE (the US group from HYBE and Geffen), songs from the animated film ‘KPop Demon Hunters’, songs by the Japanese group NiziU, and dance or performance videos are excluded because they are not music videos by South Korean artists. Why No. 1 changed: after EXO unit EXO-KASE released its first mini album on December 1, views of the title track's music video kept climbing for a second day (source: Korea Times).",
+"Covers only videos on YouTube's official Trending lists. We measure views every 2 hours and rank by the increase over the last 24 hours. Instagram Reels and TikTok are not included. Why No. 1 changed: the first teaser for Netflix's ‘The Take’, starring Denzel Washington and Robert Pattinson, was released (source: TheWrap).",
+"Covers only videos on YouTube's official Trending lists. We measure views every 2 hours and rank by the increase over the last 24 hours. Instagram Reels and TikTok are not included. Why No. 1 changed: new trailers keep coming for ‘Avengers: Doomsday’, which opens on December 18 (source: Notebookcheck).",
+"Covers only videos on YouTube's official Trending lists. We measure views every 2 hours and rank by the increase over the last 24 hours. Instagram Reels and TikTok are not included. Why No. 1 changed: news reports covered a couple in their 80s who drove 4 km the wrong way on a highway to retrieve a wallet left at a rest stop and collided with a bus (sources: Financial News, Korea Economic Daily).",
+"Covers only videos on YouTube's official Trending lists. We measure views every 2 hours and rank by the increase over the last 24 hours. Instagram Reels and TikTok are not included. Why No. 1 changed: on December 3 it was announced that Koo Ja-wook left Samsung and signed with SSG for 30.8 billion won over 8 years (sources: Sports Kyunghyang, SPOTV News).",
+"Covers only videos on YouTube's official Trending lists. We measure views every 2 hours and rank by the increase over the last 24 hours. Instagram Reels and TikTok are not included. Why No. 1 changed: Santos played Botafogo in Brazil's league on December 3, and the full match video was posted (source: Flashscore).",
+"Covers only videos on YouTube's official Trending lists. We measure views every 2 hours and rank by the increase over the last 24 hours. Instagram Reels and TikTok are not included. Why No. 1 changed: since December 3 the ranking has been based on 24-hour views of YouTube Trending videos; we found no public reason why this video drew so many views.",
+"Kids videos rarely make Trending, so we rank major kids channels by how much their total channel views grew over the last 24 hours. Why No. 1 changed: since December 3 the ranking has been based on the growth in total channel views of major kids channels; we found no public reason for this channel's increase."
 ]
 };

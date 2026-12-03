@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-04",
+    title: "새 집계 첫날의 1위들: 구자욱 이적 소식과 EXO-KASE",
+    summary: "유튜브 자동 집계 첫날 11개 목록 1위 변경: 음악 1위 Mor Kareja Ho 814만 회, EXO-KASE K팝 1위 404만 회, 구자욱 SSG 이적 영상 144만 회로 스포츠 1위, 고속도로 역주행 사고 보도 사회 1위.",
+    title_en: "No. 1s on day one of the new ranking: Koo Ja-wook's move and EXO-KASE",
+    summary_en: "First day of automatic YouTube rankings, with new No. 1s in 11 lists: Mor Kareja Ho leads music at 8.14M, EXO-KASE tops K-pop at 4.04M, Koo Ja-wook's SSG move leads sports at 1.44M, and a wrong-way highway crash report leads society.",
+    url: "posts/2026-12-04.html"
+  },
+  {
     date: "2026-12-03",
     title: "K팝 신인 유닛 EXO-KASE, 데뷔 하루 만에 K팝 2위",
     summary: "음악 순위를 12월 2일 kworb 차트로 새로 갱신: 전세계 1위 Dil Ke Theatre Meinn 562만 회, K팝 1위 ORIGAMI 274만 회, EXO-KASE 데뷔곡 204만 회로 2위, 캐럴 시즌 시작.",
