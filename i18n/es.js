@@ -367,6 +367,16 @@
 "La canción india «Dil Ke Theatre Meinn» llegó al n.º 1 con 5,62 millones de vistas en un día, y Mutta Kalakki, n.º 1 hasta ahora, bajó al n.º 2 con 4,8 millones. Por qué cambió el n.º 1: no se encontró un motivo público.",
 "Villancico",
 "Se excluyen las canciones en solitario de KATSEYE (grupo estadounidense de HYBE y Geffen), las de la película animada «KPop Demon Hunters» y las del grupo japonés NiziU, porque no son videos de artistas surcoreanos. «ORIGAMI» se mantuvo en el n.º 1 y «Waking Up The City» de EXO-KASE (Kai y Sehun), subunidad de EXO que debutó el 1 de diciembre, entró en el n.º 2 (fuente: Korea Times).",
-"Se excluyen las canciones en solitario de KATSEYE (grupo estadounidense de HYBE y Geffen), las de la película animada «KPop Demon Hunters», las del grupo japonés NiziU y los videos de baile o actuación, porque no son videos musicales de artistas surcoreanos."
+"Se excluyen las canciones en solitario de KATSEYE (grupo estadounidense de HYBE y Geffen), las de la película animada «KPop Demon Hunters», las del grupo japonés NiziU y los videos de baile o actuación, porque no son videos musicales de artistas surcoreanos.",
+"{#} {#}:00 (hora de Corea) · vistas en las últimas {#} horas de videos en Tendencias de YouTube (Corea del Sur)",
+"{#} {#}:00 (hora de Corea) · vistas en las últimas {#} horas de videos en Tendencias de YouTube (EE. UU., India, Brasil, Reino Unido)",
+"{#} {#}:00 (hora de Corea) · vistas en las últimas {#} horas de los principales canales infantiles (canal completo)",
+"Solo incluye videos de las listas oficiales de Tendencias de YouTube. Medimos las vistas cada {#} horas y ordenamos por el aumento de las últimas {#} horas. No incluye Shorts ni Reels de Instagram.",
+"Los videos infantiles casi nunca entran en Tendencias, así que ordenamos los principales canales infantiles por cuánto crecieron sus vistas totales en las últimas {#} horas.",
+"Videos de creadores individuales en Tendencias de YouTube en Corea del Sur, ordenados por vistas de las últimas {#} horas.",
+"Ranking de videos deportivos de Corea del Sur por vistas de las últimas {#} horas.",
+"Ranking mundial de videos deportivos: resúmenes de partidos y otros videos ordenados por vistas de las últimas {#} horas.",
+"Ranking de videos de noticias políticas, económicas y sociales de Corea del Sur.",
+"canal completo"
 ]
 };

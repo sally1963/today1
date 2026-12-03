@@ -367,6 +367,16 @@
 "La chanson indienne « Dil Ke Theatre Meinn » prend la 1re place avec 5,62 millions de vues en une journée, et Mutta Kalakki, n° 1 jusqu’ici, passe 2e avec 4,8 millions. Raison du changement de n° 1 : aucune raison publique trouvée.",
 "Chant de Noël",
 "Les titres solo de KATSEYE (groupe américain de HYBE et Geffen), les chansons du film d’animation « KPop Demon Hunters » et celles du groupe japonais NiziU sont exclus, car ce ne sont pas des vidéos d’artistes sud-coréens. « ORIGAMI » reste n° 1, et « Waking Up The City » d’EXO-KASE (Kai et Sehun), sous-groupe d’EXO lancé le 1er décembre, entre à la 2e place (source : Korea Times).",
-"Les titres solo de KATSEYE (groupe américain de HYBE et Geffen), les chansons du film d’animation « KPop Demon Hunters », celles du groupe japonais NiziU et les vidéos de danse ou de performance sont exclus, car ce ne sont pas des clips d’artistes sud-coréens."
+"Les titres solo de KATSEYE (groupe américain de HYBE et Geffen), les chansons du film d’animation « KPop Demon Hunters », celles du groupe japonais NiziU et les vidéos de danse ou de performance sont exclus, car ce ne sont pas des clips d’artistes sud-coréens.",
+"{#} {#} h (heure coréenne) · vues des {#} dernières heures des vidéos en Tendances YouTube (Corée du Sud)",
+"{#} {#} h (heure coréenne) · vues des {#} dernières heures des vidéos en Tendances YouTube (États-Unis, Inde, Brésil, Royaume-Uni)",
+"{#} {#} h (heure coréenne) · vues des {#} dernières heures des grandes chaînes pour enfants (chaîne entière)",
+"Seules les vidéos des listes officielles Tendances de YouTube sont prises en compte. Les vues sont mesurées toutes les {#} heures et le classement suit la hausse des {#} dernières heures. Shorts et Reels Instagram non inclus.",
+"Les vidéos pour enfants entrent rarement dans les Tendances : les grandes chaînes pour enfants sont classées selon la hausse de leurs vues totales sur les {#} dernières heures.",
+"Vidéos de créateurs individuels en Tendances YouTube en Corée du Sud, classées par vues des {#} dernières heures.",
+"Classement des vidéos de sport sud-coréennes par vues des {#} dernières heures.",
+"Classement mondial des vidéos de sport : résumés de matchs et autres vidéos classés par vues des {#} dernières heures.",
+"Classement des vidéos d’actualité politique, économique et sociale en Corée du Sud.",
+"chaîne entière"
 ]
 };

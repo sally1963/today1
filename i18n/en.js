@@ -367,6 +367,16 @@
 "The Indian song ‘Dil Ke Theatre Meinn’ took the new No. 1 with 5.62 million views in a day, and Mutta Kalakki, No. 1 until now, fell to No. 2 with 4.8 million. Why No. 1 changed: no public reason was found.",
 "Christmas song",
 "Solo songs by KATSEYE (the US group from HYBE and Geffen), songs from the animated film ‘KPop Demon Hunters’ and songs by the Japanese group NiziU are excluded because they are not videos by South Korean artists. ‘ORIGAMI’ stayed at No. 1, and ‘Waking Up The City’ by EXO-KASE (Kai and Sehun), an EXO unit that debuted on December 1, entered at No. 2 (source: Korea Times).",
-"Solo songs by KATSEYE (the US group from HYBE and Geffen), songs from the animated film ‘KPop Demon Hunters’, songs by the Japanese group NiziU, and dance or performance videos are excluded because they are not music videos by South Korean artists."
+"Solo songs by KATSEYE (the US group from HYBE and Geffen), songs from the animated film ‘KPop Demon Hunters’, songs by the Japanese group NiziU, and dance or performance videos are excluded because they are not music videos by South Korean artists.",
+"{#} {#}:00 KST · views in the last {#} hours of videos on YouTube Trending (South Korea)",
+"{#} {#}:00 KST · views in the last {#} hours of videos on YouTube Trending (US, India, Brazil, UK)",
+"{#} {#}:00 KST · views in the last {#} hours of major kids channels (whole channel)",
+"Covers only videos on YouTube's official Trending lists. We measure views every {#} hours and rank by the increase over the last {#} hours. Shorts and Instagram Reels are not included.",
+"Kids videos rarely make Trending, so we rank major kids channels by how much their total channel views grew over the last {#} hours.",
+"Videos by individual creators on YouTube Trending in South Korea, ranked by views in the last {#} hours.",
+"South Korea sports videos ranked by views in the last {#} hours.",
+"Worldwide sports videos: match highlights and other sports videos ranked by views in the last {#} hours.",
+"South Korea's political, economic and social news videos.",
+"whole channel"
 ]
 };

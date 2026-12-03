@@ -1,0 +1,55 @@
+name: 유튜브 분야별 순위 자동 갱신
+
+on:
+  schedule:
+    - cron: "40 */2 * * *"   # 2시간마다 (GitHub 사정으로 몇 분 늦어질 수 있음)
+  workflow_dispatch:          # Actions 탭에서 수동 실행 가능
+  push:
+    branches: [main]
+    paths: [scripts/update-youtube.mjs, .github/workflows/update-youtube.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rankings-write
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: 조회수 기록 불러오기
+        uses: actions/cache/restore@v4
+        with:
+          path: /tmp/yt-state.json
+          key: yt-state-${{ github.run_id }}
+          restore-keys: yt-state-
+      - name: 순위 계산하고 저장소에 올리기
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            [ -f /tmp/yt-state.bak ] && cp /tmp/yt-state.bak /tmp/yt-state.json
+            [ -f /tmp/yt-state.json ] && cp /tmp/yt-state.json /tmp/yt-state.bak
+            node scripts/update-youtube.mjs /tmp/yt-state.json
+            git add data/rankings.js data/youtube-status.json
+            git diff --cached --quiet && exit 0
+            git commit -q -m "유튜브 분야별 순위 자동 갱신"
+            git push && exit 0
+            sleep 15
+          done
+          exit 1
+      - name: 조회수 기록 저장
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: /tmp/yt-state.json
+          key: yt-state-${{ github.run_id }}

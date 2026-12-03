@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: update-charts
+  group: rankings-write
   cancel-in-progress: false
 
 jobs:
