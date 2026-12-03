@@ -31,25 +31,31 @@ async function kworb() {
   const r = await fetch("https://kworb.net/youtube/", { headers: UA });
   if (!r.ok) throw new Error(`kworb HTTP ${r.status}`);
   const html = await r.text();
-  if (process.env.DEBUG_SAVE) { const { mkdir } = await import("node:fs/promises"); await mkdir(path.join(root, "_debug"), { recursive: true }); await writeFile(path.join(root, "_debug", "kworb.html"), html.slice(0, 60000)); }
   // 기준 시각: "Last updated: 2026-12-02 18:15 EDT" 같은 문구 (미국 동부 시간 → 차트 날짜로 사용)
   const lu = html.match(/updated[^0-9]{0,60}(20\d\d)[-/.](\d\d)[-/.](\d\d)/i) || html.match(/(20\d\d)[-/.](\d\d)[-/.](\d\d)/);
   const chartDate = lu ? `${lu[1]}-${lu[2]}-${lu[3]}` : null;
   const rows = [];
   for (const tr of html.split(/<tr[\s>]/i).slice(1)) {
-    const a = tr.match(/href="[^"]*?video\/([A-Za-z0-9_-]{11})\.html"[^>]*>([\s\S]*?)<\/a>/i);
+    const a = tr.match(/href="[^"]*?(?:video\/|watch\?v=)([A-Za-z0-9_-]{11})(?:\.html)?"[^>]*>([\s\S]*?)<\/a>/i);
     if (!a) continue;
     const text = decode(a[2].replace(/<[^>]+>/g, ""));
     const cells = [...tr.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/gi)].map(m => m[1].replace(/<[^>]+>/g, "").trim());
-    const nums = cells.map(c => c.replace(/,/g, "")).filter(c => /^\d{4,}$/.test(c)).map(Number);
+    const rank = /^\d+$/.test(cells[0] || "") ? Number(cells[0]) : rows.length + 1;
+    const nums = cells.slice(1).map(c => c.replace(/,/g, "")).filter(c => /^\d{4,}$/.test(c)).map(Number);
     if (!nums.length) continue;
-    rows.push({ rank: rows.length + 1, id: a[1], text, views: nums[0] });
+    rows.push({ rank, id: a[1], text, views: nums[0] });
   }
   if (rows.length < 50) throw new Error(`kworb 표를 읽지 못함 (행 ${rows.length}개)`);
   return { chartDate, rows };
 }
 
-const split = text => { const i = text.indexOf(" - "); return i > 0 ? [text.slice(0, i).trim(), text.slice(i + 3).trim()] : ["", text]; };
+// kworb 제목은 유튜브 원제목 그대로입니다. "제목 | 가수 | …" 꼴이면 첫 칸을 제목, 둘째 칸을 가수로 씁니다.
+const split = text => {
+  const p = text.split("|").map(x => x.trim()).filter(Boolean);
+  if (p.length < 2) return ["", text.trim()];
+  const ar = p[1].replace(/^@/, "");
+  return [ar.length <= 40 && !/official|video|lyric|audio|full/i.test(ar) ? ar : "", p[0]];
+};
 
 // K팝 판별: 한국 가수 이름 목록 또는 제목에 한글. 사용자 결정에 따른 제외 규칙 포함.
 const KPOP = ["&TEAM","ROSÉ","ROSE","PSY","ILLIT","LISA","NAYEON","TWICE","KISS OF LIFE","LE SSERAFIM","BIGBANG","BTS","Stray Kids","JENNIE","JISOO","BLACKPINK","CL","aespa","IVE","NewJeans","NJZ","SEVENTEEN","ENHYPEN","TOMORROW X TOGETHER","TXT","ATEEZ","BABYMONSTER","Hearts2Hearts","CORTIS","ALLDAY PROJECT","ZEROBASEONE","RIIZE","NMIXX","ITZY","j-hope","Jimin","Jung Kook","Jungkook","RM","SUGA","Agust D","G-DRAGON","TAEYANG","EXO","Red Velvet","NCT","WayV","SUNMI","IU","LE SSERAFIM","fromis_9","STAYC","(G)I-DLE","i-dle","TREASURE","MONSTA X","THE BOYZ","P1Harmony","xikers","KickFlip","izna","MEOVV","UNIS","QWER","BOYNEXTDOOR","TWS","PLAVE","DAY6","ZICO","Hwasa","MAMAMOO","Jackson Wang","HYOLYN","BIBI","Jessi","TAEYEON","Girls' Generation","SHINee","KEY","Kep1er","WOOAH","tripleS","ARTMS","YOUNG POSSE","SANTOS BRAVOS"];
