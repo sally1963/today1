@@ -1,24 +1,24 @@
 {
- "ran": "2026-12-03T00:16:50.199Z",
+ "ran": "2026-12-03T17:21:53.873Z",
  "music": {
-  "chartDate": "2026-12-02",
+  "chartDate": "2026-12-03",
   "rows": 500,
   "prev": "2026-12-02",
   "top": [
-   "1. Dil Ke Theatre Meinn | Gunmaaster G9 | Emraan |Avneet | Himesh | Sunidhi | Keshav | Deepak | Aditya 5620316 PKZV_laVc2o",
-   "2. Mutta Kalakki Music Video | Youth | Ken Karunaas | Suraj Venjaramoodu | GV Prakash Kumar 4799936 jZEA2mMwL1k",
-   "3. @SaiAbhyankkar - Pavazha Malli (Music Video) | Kayadu | Shruti Haasan | Vivek | Thejo | Think Indie 4212913 b68HETiNO98"
+   "1. मोर करेजा हो | Power Star #Pawan Singh  | Mor Kareja Ho | Ft. Priya Raghuwanshi | New Bhojpuri Song 8140860 YeFkmNoCztM",
+   "2. Mutta Kalakki Music Video | Youth | Ken Karunaas | Suraj Venjaramoodu | GV Prakash Kumar 6130107 jZEA2mMwL1k",
+   "3. EXO-KASE 엑소-카이세훈 'Waking Up The City' MV 4036544 wWvcqdz_jgE"
   ],
-  "result": "기존보다 새 데이터 아님(그대로 둠)"
+  "result": "갱신: 전세계 1위 मोर करेजा हो / K팝 15곡"
  },
  "playboard": {
-  "kr-videos": "453 294691B",
-  "kr-channels": "453 294703B"
+  "kr-videos": "453 294629B",
+  "kr-channels": "453 294641B"
  },
  "meta": {
-  "updated": "2026-12-03",
-  "dataFrom": "2026-11-25",
-  "dataTo": "2026-12-02"
+  "updated": "2026-12-04",
+  "dataFrom": "2026-11-26",
+  "dataTo": "2026-12-04"
  },
  "errors": []
 }
