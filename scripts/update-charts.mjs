@@ -31,6 +31,7 @@ async function kworb() {
   const r = await fetch("https://kworb.net/youtube/", { headers: UA });
   if (!r.ok) throw new Error(`kworb HTTP ${r.status}`);
   const html = await r.text();
+  if (process.env.DEBUG_SAVE) { const { mkdir } = await import("node:fs/promises"); await mkdir(path.join(root, "_debug"), { recursive: true }); await writeFile(path.join(root, "_debug", "kworb.html"), html.slice(0, 60000)); }
   // 기준 시각: "Last updated: 2026-12-02 18:15 EDT" 같은 문구 (미국 동부 시간 → 차트 날짜로 사용)
   const lu = html.match(/updated[^0-9]{0,60}(20\d\d)[-/.](\d\d)[-/.](\d\d)/i) || html.match(/(20\d\d)[-/.](\d\d)[-/.](\d\d)/);
   const chartDate = lu ? `${lu[1]}-${lu[2]}-${lu[3]}` : null;
@@ -93,8 +94,7 @@ for (const [name, u] of [
   ["kr-videos", "https://playboard.co/en/chart/video/most-viewed-all-videos-in-south-korea-daily"],
   ["kr-channels", "https://playboard.co/en/youtube-ranking/most-viewed-all-channels-in-south-korea-daily"],
 ]) {
-  try { const r = await fetch(u, { headers: UA }); const t = await r.text(); status.playboard[name] = `${r.status} ${t.length}B`;
-    if (process.env.DEBUG_SAVE) { const { mkdir } = await import("node:fs/promises"); await mkdir(path.join(root, "_debug"), { recursive: true }); await writeFile(path.join(root, "_debug", name + ".html"), t); } }
+  try { const r = await fetch(u, { headers: UA }); const t = await r.text(); status.playboard[name] = `${r.status} ${t.length}B`; }
   catch (e) { status.playboard[name] = "error " + e.message; }
 }
 
