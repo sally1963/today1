@@ -1,19 +1,19 @@
 {
- "ran": "2026-12-03T00:06:45.992Z",
+ "ran": "2026-12-03T00:08:47.830Z",
  "music": {
   "chartDate": "2026-12-02",
-  "rows": 489,
+  "rows": 500,
   "prev": "2026-12-02",
   "top": [
-   "1. Mutta Kalakki Music Video | Youth | Ken Karunaas | Suraj Venjaramoodu | GV Prakash Kumar 4799936 jZEA2mMwL1k",
-   "2. @SaiAbhyankkar - Pavazha Malli (Music Video) | Kayadu | Shruti Haasan | Vivek | Thejo | Think Indie 4212913 b68HETiNO98",
-   "3. DILRUBA DILNASHEEN - Dilfek - Rito Riba | Siddhant Kaushal | Arjun & Zahabiya | Anshul Garg 4042848 Ddm7VUgw5Vw"
+   "1. Dil Ke Theatre Meinn | Gunmaaster G9 | Emraan |Avneet | Himesh | Sunidhi | Keshav | Deepak | Aditya 5620316 PKZV_laVc2o",
+   "2. Mutta Kalakki Music Video | Youth | Ken Karunaas | Suraj Venjaramoodu | GV Prakash Kumar 4799936 jZEA2mMwL1k",
+   "3. @SaiAbhyankkar - Pavazha Malli (Music Video) | Kayadu | Shruti Haasan | Vivek | Thejo | Think Indie 4212913 b68HETiNO98"
   ],
   "result": "기존보다 새 데이터 아님(그대로 둠)"
  },
  "playboard": {
-  "kr-videos": "453 294659B",
-  "kr-channels": "453 294671B"
+  "kr-videos": "453 294658B",
+  "kr-channels": "453 294670B"
  },
  "meta": {
   "updated": "2026-12-03",
