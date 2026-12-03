@@ -371,7 +371,7 @@
 "{#} {#}:00 KST · views in the last {#} hours of videos on YouTube Trending (South Korea)",
 "{#} {#}:00 KST · views in the last {#} hours of videos on YouTube Trending (US, India, Brazil, UK)",
 "{#} {#}:00 KST · views in the last {#} hours of major kids channels (whole channel)",
-"Covers only videos on YouTube's official Trending lists. We measure views every {#} hours and rank by the increase over the last {#} hours. Shorts and Instagram Reels are not included.",
+"Covers only videos on YouTube's official Trending lists. We measure views every {#} hours and rank by the increase over the last {#} hours. Instagram Reels and TikTok are not included.",
 "Kids videos rarely make Trending, so we rank major kids channels by how much their total channel views grew over the last {#} hours.",
 "Videos by individual creators on YouTube Trending in South Korea, ranked by views in the last {#} hours.",
 "South Korea sports videos ranked by views in the last {#} hours.",

@@ -371,7 +371,7 @@
 "{#} {#} h (heure coréenne) · vues des {#} dernières heures des vidéos en Tendances YouTube (Corée du Sud)",
 "{#} {#} h (heure coréenne) · vues des {#} dernières heures des vidéos en Tendances YouTube (États-Unis, Inde, Brésil, Royaume-Uni)",
 "{#} {#} h (heure coréenne) · vues des {#} dernières heures des grandes chaînes pour enfants (chaîne entière)",
-"Seules les vidéos des listes officielles Tendances de YouTube sont prises en compte. Les vues sont mesurées toutes les {#} heures et le classement suit la hausse des {#} dernières heures. Shorts et Reels Instagram non inclus.",
+"Seules les vidéos des listes officielles Tendances de YouTube sont prises en compte. Les vues sont mesurées toutes les {#} heures et le classement suit la hausse des {#} dernières heures. Reels Instagram et TikTok non inclus.",
 "Les vidéos pour enfants entrent rarement dans les Tendances : les grandes chaînes pour enfants sont classées selon la hausse de leurs vues totales sur les {#} dernières heures.",
 "Vidéos de créateurs individuels en Tendances YouTube en Corée du Sud, classées par vues des {#} dernières heures.",
 "Classement des vidéos de sport sud-coréennes par vues des {#} dernières heures.",
