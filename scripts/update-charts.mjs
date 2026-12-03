@@ -67,7 +67,7 @@ const isKpop = (t) => {
 try {
   const { chartDate, rows } = await kworb();
   const prevG = asofDate(R["music-global"].daily.asof), prevK = asofDate(R["music-kr"].daily.asof);
-  status.music = { chartDate, rows: rows.length, prev: prevG };
+  status.music = { chartDate, rows: rows.length, prev: prevG, top: rows.slice(0, 3).map(r => `${r.rank}. ${r.text} ${r.views} ${r.id}`) };
   if (!chartDate) throw new Error("kworb 기준일을 찾지 못함");
   if (prevG && chartDate <= prevG) { status.music.result = "기존보다 새 데이터 아님(그대로 둠)"; }
   else {
@@ -93,7 +93,8 @@ for (const [name, u] of [
   ["kr-videos", "https://playboard.co/en/chart/video/most-viewed-all-videos-in-south-korea-daily"],
   ["kr-channels", "https://playboard.co/en/youtube-ranking/most-viewed-all-channels-in-south-korea-daily"],
 ]) {
-  try { const r = await fetch(u, { headers: UA }); const t = await r.text(); status.playboard[name] = `${r.status} ${t.length}B`; }
+  try { const r = await fetch(u, { headers: UA }); const t = await r.text(); status.playboard[name] = `${r.status} ${t.length}B`;
+    if (process.env.DEBUG_SAVE) { const { mkdir } = await import("node:fs/promises"); await mkdir(path.join(root, "_debug"), { recursive: true }); await writeFile(path.join(root, "_debug", name + ".html"), t); } }
   catch (e) { status.playboard[name] = "error " + e.message; }
 }
 
