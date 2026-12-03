@@ -1,27 +1,27 @@
 {
- "ran": "2026-12-03T11:08:44.306Z",
- "units": 43,
+ "ran": "2026-12-03T15:01:39.562Z",
+ "units": 45,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 밥 한 끼 못 먹고 휴가 복귀하던 이등병 (2,453,933)",
-  "inf-global": "갱신 10개 · 1위 Little girl uses her savings to rescue a mouse trapped in an arcade game (35,402,310)",
-  "ad-kr": "그대로 둠 (계산된 항목 1개)",
-  "ad-global": "갱신 10개 · 1위 THE ONE PIECE | Official Trailer | Netflix (2,897,470)",
-  "society-kr": "갱신 6개 · 1위 [희포신문] 유시민의 유쾌한 반란! 대한민국은 유시민 보유국이다 (ft. 민동기, 장인수, 이혜연) (387,427)",
-  "society-global": "갱신 10개 · 1위 Rubio: This is getting WORSE (1,785,466)",
-  "sports-kr": "그대로 둠 (계산된 항목 2개)",
-  "sports-global": "갱신 10개 · 1위 JOGO COMPLETO: SANTOS X BOTAFOGO | BRASILEIRÃO 2026 | ge tv (16,028,030)",
+  "inf-kr": "갱신 10개 · 1위 밥 한 끼 못 먹고 휴가 복귀하던 이등병 (2,887,198)",
+  "inf-global": "갱신 10개 · 1위 Little girl uses her savings to rescue a mouse trapped in an arcade game (41,932,544)",
+  "ad-kr": "그대로 둠 (계산된 항목 2개)",
+  "ad-global": "갱신 10개 · 1위 Marvel's Iron Man - Official Reveal Teaser Trailer (1,689,734)",
+  "society-kr": "갱신 8개 · 1위 이 대통령 직격! \"극단적 광인 행태!\"│2026.12.3 Ep.791 다시보기 (486,751)",
+  "society-global": "갱신 10개 · 1위 गद्दारों की List आ गई | कौन-कौन गद्दार? 'संसद का काला सच'! Delimitation Bill (1,512,145)",
+  "sports-kr": "그대로 둠 (계산된 항목 1개)",
+  "sports-global": "갱신 10개 · 1위 JOGO COMPLETO: SANTOS X BOTAFOGO | BRASILEIRÃO 2026 | ge tv (16,043,741)",
   "kids-kr": "그대로 둠 (계산된 항목 0개)",
   "kids-global": "그대로 둠 (계산된 항목 0개)"
  },
  "errors": [],
  "meta": {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "dataFrom": "2026-11-26",
-  "dataTo": "2026-12-03"
+  "dataTo": "2026-12-04"
  },
  "tracked": {
-  "videos": 1570,
-  "withDaily": 373,
+  "videos": 1670,
+  "withDaily": 336,
   "kidsChannels": 69
  }
 }
