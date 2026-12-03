@@ -1,14 +1,19 @@
 {
- "ran": "2026-12-03T00:03:00.953Z",
+ "ran": "2026-12-03T00:04:46.547Z",
  "music": {
   "chartDate": "2026-12-02",
   "rows": 489,
   "prev": "2026-12-02",
+  "top": [
+   "1. Mutta Kalakki Music Video | Youth | Ken Karunaas | Suraj Venjaramoodu | GV Prakash Kumar 4799936 jZEA2mMwL1k",
+   "2. @SaiAbhyankkar - Pavazha Malli (Music Video) | Kayadu | Shruti Haasan | Vivek | Thejo | Think Indie 4212913 b68HETiNO98",
+   "3. DILRUBA DILNASHEEN - Dilfek - Rito Riba | Siddhant Kaushal | Arjun & Zahabiya | Anshul Garg 4042848 Ddm7VUgw5Vw"
+  ],
   "result": "기존보다 새 데이터 아님(그대로 둠)"
  },
  "playboard": {
-  "kr-videos": "200 422897B",
-  "kr-channels": "200 443778B"
+  "kr-videos": "453 294344B",
+  "kr-channels": "453 294672B"
  },
  "meta": {
   "updated": "2026-12-03",
