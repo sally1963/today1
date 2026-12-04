@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-04T18:16:28.546Z",
- "units": 54,
+ "ran": "2026-12-04T19:34:01.797Z",
+ "units": 55,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 전국 체대 입시생 기선제압 해버린 고2ㄷㄷ (3,009,286)",
-  "inf-global": "갱신 10개 · 1위 How to Eat Ice Cream 🍦😋 (31,334,472)",
-  "ad-kr": "갱신 10개 · 1위 'Spectre 35' Update Trailer / War Thunder (1,087,810)",
-  "ad-global": "갱신 10개 · 1위 Marvel’s Iron Man | Official Reveal Trailer (14,096,147)",
-  "society-kr": "갱신 10개 · 1위 일본 관광지에 울려 퍼진 한국말...한국 아저씨들 뭉치자 벌어진 일 [자막뉴스] / YTN (1,594,623)",
-  "society-global": "갱신 10개 · 1위 BREAKING NEWS: Laughter Breaks Out As John Kennedy Mercilessly Grills Jensen Huang Over Affair (1,929,812)",
-  "sports-kr": "갱신 10개 · 1위 마라톤 우승 못한 이유.. (2,586,175)",
-  "sports-global": "갱신 10개 · 1위 Verstappen Changed The Rules Forever 😭 (12,095,854)",
-  "kids-kr": "갱신 3개 · 1위 코코비 - 인기 동요・동화 (18,738,348)",
-  "kids-global": "갱신 10개 · 1위 Ahmad.s. Alhaj (102,882,525)"
+  "inf-kr": "갱신 10개 · 1위 전국 체대 입시생 기선제압 해버린 고2ㄷㄷ (2,934,460)",
+  "inf-global": "갱신 10개 · 1위 How to Eat Ice Cream 🍦😋 (29,897,074)",
+  "ad-kr": "갱신 10개 · 1위 'Spectre 35' Update Trailer / War Thunder (1,144,760)",
+  "ad-global": "갱신 10개 · 1위 Marvel’s Iron Man | Official Reveal Trailer (13,863,374)",
+  "society-kr": "갱신 10개 · 1위 일본 관광지에 울려 퍼진 한국말...한국 아저씨들 뭉치자 벌어진 일 [자막뉴스] / YTN (1,628,362)",
+  "society-global": "갱신 10개 · 1위 BREAKING NEWS: Laughter Breaks Out As John Kennedy Mercilessly Grills Jensen Huang Over Affair (1,897,037)",
+  "sports-kr": "갱신 10개 · 1위 마라톤 우승 못한 이유.. (2,592,135)",
+  "sports-global": "갱신 10개 · 1위 Verstappen Changed The Rules Forever 😭 (12,792,698)",
+  "kids-kr": "갱신 3개 · 1위 코코비 - 인기 동요・동화 (17,767,866)",
+  "kids-global": "갱신 10개 · 1위 Ahmad.s. Alhaj (97,554,112)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-05"
  },
  "tracked": {
-  "videos": 2109,
-  "withDaily": 1862,
+  "videos": 2179,
+  "withDaily": 1907,
   "kidsChannels": 97
  }
 }
