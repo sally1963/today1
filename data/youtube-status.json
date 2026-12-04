@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-04T00:51:32.952Z",
- "units": 53,
+ "ran": "2026-12-04T03:09:14.711Z",
+ "units": 54,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 밥 한 끼 못 먹고 휴가 복귀하던 이등병 (3,153,650)",
-  "inf-global": "갱신 10개 · 1위 How to Eat Ice Cream 🍦😋 (31,595,414)",
-  "ad-kr": "갱신 10개 · 1위 AVENGERS: DOOMSDAY \"Doctor Strange\" Trailer (NEW 2026) (1,370,632)",
-  "ad-global": "갱신 10개 · 1위 Marvel’s Iron Man | Official Reveal Trailer (8,114,583)",
-  "society-kr": "갱신 10개 · 1위 고속도로 4km 역주행, 버스와 충돌…\"휴게소에 지갑 두고 와\" [MBN 뉴스7] (1,409,163)",
-  "society-global": "갱신 10개 · 1위 রাজ্যসভায় বিলের বিপক্ষে ৬৫ টি ভোট #shorts #abpananda | Delimitation Bill 2026 (811,959)",
-  "sports-kr": "갱신 10개 · 1위 마라톤 우승 못한 이유.. (5,145,514)",
-  "sports-global": "갱신 10개 · 1위 JOGO COMPLETO: SANTOS X BOTAFOGO | BRASILEIRÃO 2026 | ge tv (16,041,316)",
-  "kids-kr": "갱신 3개 · 1위 코코비 - 인기 동요・동화 (10,276,755)",
-  "kids-global": "갱신 10개 · 1위 Ahmad.s. Alhaj (71,336,489)"
+  "inf-kr": "갱신 10개 · 1위 밥 한 끼 못 먹고 휴가 복귀하던 이등병 (2,804,359)",
+  "inf-global": "갱신 10개 · 1위 Little girl uses her savings to rescue a mouse trapped in an arcade game (54,611,954)",
+  "ad-kr": "갱신 10개 · 1위 AVENGERS: DOOMSDAY \"Doctor Strange\" Trailer (NEW 2026) (1,239,099)",
+  "ad-global": "갱신 10개 · 1위 Marvel’s Iron Man | Official Reveal Trailer (9,809,182)",
+  "society-kr": "갱신 10개 · 1위 고속도로 4km 역주행, 버스와 충돌…\"휴게소에 지갑 두고 와\" [MBN 뉴스7] (1,308,696)",
+  "society-global": "갱신 10개 · 1위 BREAKING NEWS: Laughter Breaks Out As John Kennedy Mercilessly Grills Jensen Huang Over Affair (989,442)",
+  "sports-kr": "갱신 10개 · 1위 마라톤 우승 못한 이유.. (4,910,916)",
+  "sports-global": "갱신 10개 · 1위 What Max Verstappen Was Joking About Gave Fear Even To His Rivals in Formula 1 (5,996,198)",
+  "kids-kr": "갱신 3개 · 1위 코코비 - 인기 동요・동화 (17,865,562)",
+  "kids-global": "갱신 10개 · 1위 Ahmad.s. Alhaj (73,333,681)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-04"
  },
  "tracked": {
-  "videos": 2051,
-  "withDaily": 1769,
+  "videos": 2118,
+  "withDaily": 1845,
   "kidsChannels": 96
  }
 }
