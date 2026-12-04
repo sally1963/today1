@@ -2,7 +2,7 @@ name: 유튜브 분야별 순위 자동 갱신
 
 on:
   schedule:
-    - cron: "40 */2 * * *"   # 2시간마다 (GitHub 사정으로 몇 분 늦어질 수 있음)
+    - cron: "17 * * * *"     # 1시간마다 (GitHub가 예약 실행을 자주 건너뛰어 촘촘히 설정)
   workflow_dispatch:          # Actions 탭에서 수동 실행 가능
   push:
     branches: [main]

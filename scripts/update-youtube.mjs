@@ -122,14 +122,14 @@ for (const m of ["kids-kr", "kids-global"]) for (const it of R[m]?.daily?.items 
   if (id.startsWith("u:")) (S.ch[id.slice(2)] ||= {}).kid = true;
 }
 // 하루 한 번 검색으로 키즈 채널 후보를 더 찾습니다. '어린이용' 채널로 확인된 것만 남깁니다.
-if (NOW - (S.disc || 0) > 22 * H) {
-  for (const [region, q, lang] of [[KR, "동요 키즈 어린이", "ko"], ["US", "nursery rhymes kids songs", "en"], ["IN", "kids rhymes cartoon", "en"]]) {
+if (NOW - (S.disc || 0) > 22 * H || S.discV !== 2) {
+  for (const [region, q, lang] of [[KR, "동요 키즈 어린이", "ko"], [KR, "핑크퐁 아기상어 동요", "ko"], [KR, "뽀로로 타요 애니메이션", "ko"], [KR, "베베핀 콩순이 캐리 키즈", "ko"], ["US", "nursery rhymes kids songs", "en"], ["IN", "kids rhymes cartoon", "en"]]) {
     try {
       const j = await get("search", { part: "snippet", type: "channel", regionCode: region, relevanceLanguage: lang, q, maxResults: 25, order: "viewCount" });
       for (const it of j.items || []) { const id = it.snippet?.channelId || it.id?.channelId; if (id && !S.ch[id]) S.ch[id] = { kid: true, disc: true }; }
     } catch (e) { status.errors.push(e.message); }
   }
-  S.disc = NOW;
+  S.disc = NOW; S.discV = 2;
 }
 for (const c of chunk(Object.keys(S.ch), 50)) {
   try {
@@ -174,9 +174,9 @@ const LEADS = {
   "society-kr": "South Korea 정치·경제·사회 뉴스 영상 순위입니다.",
 };
 
-const setList = (key, items, asof, note) => {
+const setList = (key, items, asof, note, min = 5) => {
   const D = R[key]?.daily; if (!D) return;
-  if (items.length < 5) { status.lists[key] = `그대로 둠 (계산된 항목 ${items.length}개)`; return; }
+  if (items.length < min) { status.lists[key] = `그대로 둠 (계산된 항목 ${items.length}개)`; return; }
   const keepWhy = D.why && D.whyId && items[0][3] === D.whyId;
   D.asof = asof; D.items = items;
   D.note = note + (keepWhy ? " " + D.why : "");
@@ -189,15 +189,17 @@ const vItem = x => [x.t, x.c, x.d, x.id];
 for (const m of ["inf", "ad", "society", "sports"]) {
   const pool = vids.filter(x => kind(x) === m);
   const krList = pool.filter(x => x.r?.includes(KR)).sort((a, b) => b.d - a.d).slice(0, 10).map(vItem);
-  const glList = pool.sort((a, b) => b.d - a.d).slice(0, 10).map(vItem);
+  // 전세계 목록은 미국·인도·브라질·영국 인기 급상승에 오른 영상만 (한국에만 오른 영상 제외)
+  const glList = pool.filter(x => x.r?.some(r => GLOBAL.includes(r))).sort((a, b) => b.d - a.d).slice(0, 10).map(vItem);
   setList(`${m}-kr`, krList, ASOF.kr, NOTE_V);
   setList(`${m}-global`, glList, ASOF.global, NOTE_V);
 }
 const kidsCh = Object.entries(S.ch).filter(([, o]) => o.kid && o.s?.length)
   .map(([id, o]) => ({ id, t: o.t, co: o.co, d: daily(o, o.s[o.s.length - 1][1], 0) }))
-  .filter(x => x.d != null && x.d > 0).sort((a, b) => b.d - a.d);
+  // 채널 전체 조회수는 유튜브가 가끔씩만 갱신해 하루 증가분이 1, 45처럼 엉터리로 나올 수 있어 1만 회 미만은 뺍니다.
+  .filter(x => x.d != null && x.d >= 10000).sort((a, b) => b.d - a.d);
 const kItem = x => [x.t, "키즈 채널 · 채널 전체", x.d, "u:" + x.id];
-setList("kids-kr", kidsCh.filter(x => x.co === "KR").slice(0, 10).map(kItem), ASOF.kids, NOTE_K);
+setList("kids-kr", kidsCh.filter(x => x.co === "KR").slice(0, 10).map(kItem), ASOF.kids, NOTE_K, 3);
 setList("kids-global", kidsCh.slice(0, 10).map(kItem), ASOF.kids, NOTE_K);
 
 // ---------- 5. META ----------
