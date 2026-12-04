@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-04T04:39:01.527Z",
- "units": 54,
+ "ran": "2026-12-04T06:21:17.361Z",
+ "units": 53,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 베스티가 진짜 이걸 말아오네? #유퀴즈온더블럭 (2,875,082)",
-  "inf-global": "갱신 10개 · 1위 Little girl uses her savings to rescue a mouse trapped in an arcade game (52,097,995)",
-  "ad-kr": "갱신 10개 · 1위 AVENGERS: DOOMSDAY \"Doctor Strange\" Trailer (NEW 2026) (1,166,132)",
-  "ad-global": "갱신 10개 · 1위 Marvel’s Iron Man | Official Reveal Trailer (10,613,477)",
-  "society-kr": "갱신 10개 · 1위 고속도로 4km 역주행, 버스와 충돌…\"휴게소에 지갑 두고 와\" [MBN 뉴스7] (1,247,690)",
-  "society-global": "갱신 10개 · 1위 BREAKING NEWS: Laughter Breaks Out As John Kennedy Mercilessly Grills Jensen Huang Over Affair (1,142,358)",
-  "sports-kr": "갱신 10개 · 1위 마라톤 우승 못한 이유.. (4,833,498)",
-  "sports-global": "갱신 10개 · 1위 What Max Verstappen Was Joking About Gave Fear Even To His Rivals in Formula 1 (6,239,034)",
-  "kids-kr": "갱신 3개 · 1위 코코비 - 인기 동요・동화 (16,813,517)",
-  "kids-global": "갱신 10개 · 1위 Ahmad.s. Alhaj (108,990,873)"
+  "inf-kr": "갱신 10개 · 1위 베스티가 진짜 이걸 말아오네? #유퀴즈온더블럭 (2,960,663)",
+  "inf-global": "갱신 10개 · 1위 Little girl uses her savings to rescue a mouse trapped in an arcade game (50,034,131)",
+  "ad-kr": "갱신 10개 · 1위 AVENGERS: DOOMSDAY \"Doctor Strange\" Trailer (NEW 2026) (863,754)",
+  "ad-global": "갱신 10개 · 1위 Marvel’s Iron Man | Official Reveal Trailer (11,303,736)",
+  "society-kr": "갱신 10개 · 1위 고속도로 4km 역주행, 버스와 충돌…\"휴게소에 지갑 두고 와\" [MBN 뉴스7] (1,141,412)",
+  "society-global": "갱신 10개 · 1위 Manusmriti पर Mallikarjun Kharge को घेरा, रजाकारों का जिक्र कर क्या बोले Radha Mohan Das Agarwal? (1,328,942)",
+  "sports-kr": "갱신 10개 · 1위 마라톤 우승 못한 이유.. (4,747,960)",
+  "sports-global": "갱신 10개 · 1위 What Max Verstappen Was Joking About Gave Fear Even To His Rivals in Formula 1 (7,378,014)",
+  "kids-kr": "갱신 3개 · 1위 코코비 - 인기 동요・동화 (12,396,103)",
+  "kids-global": "갱신 10개 · 1위 Cocomelon - Nursery Rhymes (91,640,677)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-04"
  },
  "tracked": {
-  "videos": 2146,
-  "withDaily": 1849,
+  "videos": 2075,
+  "withDaily": 1756,
   "kidsChannels": 96
  }
 }
