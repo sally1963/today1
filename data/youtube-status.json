@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-04T08:42:13.743Z",
- "units": 54,
+ "ran": "2026-12-04T10:25:38.066Z",
+ "units": 53,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 밥 한 끼 못 먹고 휴가 복귀하던 이등병 (2,373,372)",
-  "inf-global": "갱신 10개 · 1위 Little girl uses her savings to rescue a mouse trapped in an arcade game (47,495,597)",
-  "ad-kr": "갱신 10개 · 1위 예단 천만 원이 적다며 신부 부케를 바닥에 던지고 결혼식 파토낸 시어머니 #쇼츠 #일상공감 #반전스토리 #시니어드라마 (818,500)",
-  "ad-global": "갱신 10개 · 1위 Marvel’s Iron Man | Official Reveal Trailer (12,643,097)",
-  "society-kr": "갱신 10개 · 1위 고속도로 4km 역주행, 버스와 충돌…\"휴게소에 지갑 두고 와\" [MBN 뉴스7] (1,085,001)",
-  "society-global": "갱신 10개 · 1위 Delimitation Bill पर Imran Pratapgarhi का भाषण - MK Stalin, Asaduddin Owaisi, Sharad Pawar पर भी.... (1,639,904)",
-  "sports-kr": "갱신 10개 · 1위 마라톤 우승 못한 이유.. (4,538,074)",
-  "sports-global": "갱신 10개 · 1위 What Max Verstappen Was Joking About Gave Fear Even To His Rivals in Formula 1 (7,713,744)",
-  "kids-kr": "갱신 3개 · 1위 코코비 - 인기 동요・동화 (11,258,605)",
-  "kids-global": "갱신 10개 · 1위 Cocomelon - Nursery Rhymes (83,231,497)"
+  "inf-kr": "갱신 10개 · 1위 전국 체대 입시생 기선제압 해버린 고2ㄷㄷ (2,296,493)",
+  "inf-global": "갱신 10개 · 1위 Little girl uses her savings to rescue a mouse trapped in an arcade game (41,756,835)",
+  "ad-kr": "갱신 10개 · 1위 예단 천만 원이 적다며 신부 부케를 바닥에 던지고 결혼식 파토낸 시어머니 #쇼츠 #일상공감 #반전스토리 #시니어드라마 (955,998)",
+  "ad-global": "갱신 10개 · 1위 Marvel’s Iron Man | Official Reveal Trailer (13,363,975)",
+  "society-kr": "갱신 10개 · 1위 [단독] 회장님의 '기막힌' 주차법? \"갑질 논란\" 직접 묻자‥ #Shorts (MBC뉴스) (984,185)",
+  "society-global": "갱신 10개 · 1위 BREAKING NEWS: Laughter Breaks Out As John Kennedy Mercilessly Grills Jensen Huang Over Affair (1,557,297)",
+  "sports-kr": "갱신 10개 · 1위 마라톤 우승 못한 이유.. (3,630,223)",
+  "sports-global": "갱신 10개 · 1위 What Max Verstappen Was Joking About Gave Fear Even To His Rivals in Formula 1 (8,543,165)",
+  "kids-kr": "갱신 3개 · 1위 코코비 - 인기 동요・동화 (12,379,083)",
+  "kids-global": "갱신 10개 · 1위 Cocomelon - Nursery Rhymes (91,514,858)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-04"
  },
  "tracked": {
-  "videos": 2129,
-  "withDaily": 1846,
+  "videos": 2070,
+  "withDaily": 1746,
   "kidsChannels": 96
  }
 }
