@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-04T00:25:11.502Z",
- "units": 60,
+ "ran": "2026-12-04T00:51:32.952Z",
+ "units": 53,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 밥 한 끼 못 먹고 휴가 복귀하던 이등병 (3,190,302)",
-  "inf-global": "갱신 10개 · 1위 How to Eat Ice Cream 🍦😋 (31,421,721)",
-  "ad-kr": "갱신 10개 · 1위 AVENGERS: DOOMSDAY \"Doctor Strange\" Trailer (NEW 2026) (1,399,060)",
-  "ad-global": "갱신 10개 · 1위 Marvel’s Iron Man | Official Reveal Trailer (7,877,037)",
-  "society-kr": "갱신 10개 · 1위 고속도로 4km 역주행, 버스와 충돌…\"휴게소에 지갑 두고 와\" [MBN 뉴스7] (1,434,802)",
-  "society-global": "갱신 10개 · 1위 রাজ্যসভায় বিলের বিপক্ষে ৬৫ টি ভোট #shorts #abpananda | Delimitation Bill 2026 (808,179)",
-  "sports-kr": "갱신 10개 · 1위 마라톤 우승 못한 이유.. (5,217,098)",
-  "sports-global": "갱신 10개 · 1위 JOGO COMPLETO: SANTOS X BOTAFOGO | BRASILEIRÃO 2026 | ge tv (16,039,516)",
-  "kids-kr": "갱신 3개 · 1위 코코비 - 인기 동요・동화 (10,463,735)",
-  "kids-global": "갱신 10개 · 1위 Ahmad.s. Alhaj (72,634,414)"
+  "inf-kr": "갱신 10개 · 1위 밥 한 끼 못 먹고 휴가 복귀하던 이등병 (3,153,650)",
+  "inf-global": "갱신 10개 · 1위 How to Eat Ice Cream 🍦😋 (31,595,414)",
+  "ad-kr": "갱신 10개 · 1위 AVENGERS: DOOMSDAY \"Doctor Strange\" Trailer (NEW 2026) (1,370,632)",
+  "ad-global": "갱신 10개 · 1위 Marvel’s Iron Man | Official Reveal Trailer (8,114,583)",
+  "society-kr": "갱신 10개 · 1위 고속도로 4km 역주행, 버스와 충돌…\"휴게소에 지갑 두고 와\" [MBN 뉴스7] (1,409,163)",
+  "society-global": "갱신 10개 · 1위 রাজ্যসভায় বিলের বিপক্ষে ৬৫ টি ভোট #shorts #abpananda | Delimitation Bill 2026 (811,959)",
+  "sports-kr": "갱신 10개 · 1위 마라톤 우승 못한 이유.. (5,145,514)",
+  "sports-global": "갱신 10개 · 1위 JOGO COMPLETO: SANTOS X BOTAFOGO | BRASILEIRÃO 2026 | ge tv (16,041,316)",
+  "kids-kr": "갱신 3개 · 1위 코코비 - 인기 동요・동화 (10,276,755)",
+  "kids-global": "갱신 10개 · 1위 Ahmad.s. Alhaj (71,336,489)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-04"
  },
  "tracked": {
-  "videos": 2040,
-  "withDaily": 1774,
+  "videos": 2051,
+  "withDaily": 1769,
   "kidsChannels": 96
  }
 }
