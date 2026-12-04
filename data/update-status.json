@@ -1,24 +1,24 @@
 {
- "ran": "2026-12-04T16:21:27.355Z",
+ "ran": "2026-12-04T23:16:34.928Z",
  "music": {
   "chartDate": "2026-12-04",
   "rows": 500,
-  "prev": "2026-12-03",
+  "prev": "2026-12-04",
   "top": [
-   "1. मोर करेजा हो | Power Star #Pawan Singh  | Mor Kareja Ho | Ft. Priya Raghuwanshi | New Bhojpuri Song 11835524 YeFkmNoCztM",
-   "2. EXO-KASE 엑소-카이세훈 'Waking Up The City' MV 4147339 wWvcqdz_jgE",
-   "3. DILRUBA DILNASHEEN - Dilfek - Rito Riba | Siddhant Kaushal | Arjun & Zahabiya | Anshul Garg 4094332 Ddm7VUgw5Vw"
+   "1. मोर करेजा हो | Power Star #Pawan Singh  | Mor Kareja Ho | Ft. Priya Raghuwanshi | New Bhojpuri Song 5540342 YeFkmNoCztM",
+   "2. Shakira, Burna Boy - Dai Dai (Official Video) 4633734 fcnDmrtj6Sk",
+   "3. DILRUBA DILNASHEEN - Dilfek - Rito Riba | Siddhant Kaushal | Arjun & Zahabiya | Anshul Garg 4356525 Ddm7VUgw5Vw"
   ],
-  "result": "갱신: 전세계 1위 मोर करेजा हो / K팝 15곡"
+  "result": "기존보다 새 데이터 아님(그대로 둠)"
  },
  "playboard": {
-  "kr-videos": "200 424049B",
-  "kr-channels": "200 445783B"
+  "kr-videos": "453 294659B",
+  "kr-channels": "453 294671B"
  },
  "meta": {
   "updated": "2026-12-05",
   "dataFrom": "2026-12-04",
-  "dataTo": "2026-12-04"
+  "dataTo": "2026-12-05"
  },
  "errors": []
 }
