@@ -1,23 +1,23 @@
 {
- "ran": "2026-12-04T00:03:49.920Z",
+ "ran": "2026-12-04T16:21:27.355Z",
  "music": {
-  "chartDate": "2026-12-03",
+  "chartDate": "2026-12-04",
   "rows": 500,
   "prev": "2026-12-03",
   "top": [
-   "1. मोर करेजा हो | Power Star #Pawan Singh  | Mor Kareja Ho | Ft. Priya Raghuwanshi | New Bhojpuri Song 14053588 YeFkmNoCztM",
-   "2. Mutta Kalakki Music Video | Youth | Ken Karunaas | Suraj Venjaramoodu | GV Prakash Kumar 4330866 jZEA2mMwL1k",
-   "3. DILRUBA DILNASHEEN - Dilfek - Rito Riba | Siddhant Kaushal | Arjun & Zahabiya | Anshul Garg 4135826 Ddm7VUgw5Vw"
+   "1. मोर करेजा हो | Power Star #Pawan Singh  | Mor Kareja Ho | Ft. Priya Raghuwanshi | New Bhojpuri Song 11835524 YeFkmNoCztM",
+   "2. EXO-KASE 엑소-카이세훈 'Waking Up The City' MV 4147339 wWvcqdz_jgE",
+   "3. DILRUBA DILNASHEEN - Dilfek - Rito Riba | Siddhant Kaushal | Arjun & Zahabiya | Anshul Garg 4094332 Ddm7VUgw5Vw"
   ],
-  "result": "기존보다 새 데이터 아님(그대로 둠)"
+  "result": "갱신: 전세계 1위 मोर करेजा हो / K팝 15곡"
  },
  "playboard": {
-  "kr-videos": "453 294628B",
-  "kr-channels": "453 294482B"
+  "kr-videos": "200 424049B",
+  "kr-channels": "200 445783B"
  },
  "meta": {
-  "updated": "2026-12-04",
-  "dataFrom": "2026-12-03",
+  "updated": "2026-12-05",
+  "dataFrom": "2026-12-04",
   "dataTo": "2026-12-04"
  },
  "errors": []
