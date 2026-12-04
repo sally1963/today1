@@ -1,27 +1,27 @@
 {
- "ran": "2026-12-04T14:36:00.915Z",
+ "ran": "2026-12-04T16:22:59.880Z",
  "units": 53,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 베스티가 진짜 이걸 말아오네? #유퀴즈온더블럭 (3,179,037)",
-  "inf-global": "갱신 10개 · 1위 Little girl uses her savings to rescue a mouse trapped in an arcade game (36,712,166)",
-  "ad-kr": "갱신 10개 · 1위 'Spectre 35' Update Trailer / War Thunder (840,962)",
-  "ad-global": "갱신 10개 · 1위 Marvel’s Iron Man | Official Reveal Trailer (14,587,091)",
-  "society-kr": "갱신 10개 · 1위 일본 관광지에 울려 퍼진 한국말...한국 아저씨들 뭉치자 벌어진 일 [자막뉴스] / YTN (1,426,016)",
-  "society-global": "갱신 10개 · 1위 BREAKING NEWS: Laughter Breaks Out As John Kennedy Mercilessly Grills Jensen Huang Over Affair (1,735,352)",
-  "sports-kr": "갱신 10개 · 1위 마라톤 우승 못한 이유.. (3,240,733)",
-  "sports-global": "갱신 10개 · 1위 What Max Verstappen Was Joking About Gave Fear Even To His Rivals in Formula 1 (9,432,931)",
-  "kids-kr": "갱신 3개 · 1위 코코비 - 인기 동요・동화 (12,226,266)",
-  "kids-global": "갱신 10개 · 1위 Cocomelon - Nursery Rhymes (90,385,129)"
+  "inf-kr": "갱신 10개 · 1위 전국 체대 입시생 기선제압 해버린 고2ㄷㄷ (3,133,640)",
+  "inf-global": "갱신 10개 · 1위 Little girl uses her savings to rescue a mouse trapped in an arcade game (35,075,302)",
+  "ad-kr": "갱신 10개 · 1위 'Spectre 35' Update Trailer / War Thunder (976,307)",
+  "ad-global": "갱신 10개 · 1위 Marvel’s Iron Man | Official Reveal Trailer (14,817,119)",
+  "society-kr": "갱신 10개 · 1위 일본 관광지에 울려 퍼진 한국말...한국 아저씨들 뭉치자 벌어진 일 [자막뉴스] / YTN (1,543,502)",
+  "society-global": "갱신 10개 · 1위 BREAKING NEWS: Laughter Breaks Out As John Kennedy Mercilessly Grills Jensen Huang Over Affair (1,787,225)",
+  "sports-kr": "갱신 10개 · 1위 마라톤 우승 못한 이유.. (3,148,735)",
+  "sports-global": "갱신 10개 · 1위 What Max Verstappen Was Joking About Gave Fear Even To His Rivals in Formula 1 (9,568,870)",
+  "kids-kr": "갱신 3개 · 1위 코코비 - 인기 동요・동화 (11,366,498)",
+  "kids-global": "갱신 10개 · 1위 Cocomelon - Nursery Rhymes (84,029,115)"
  },
  "errors": [],
  "meta": {
-  "updated": "2026-12-04",
-  "dataFrom": "2026-12-03",
-  "dataTo": "2026-12-04"
+  "updated": "2026-12-05",
+  "dataFrom": "2026-12-04",
+  "dataTo": "2026-12-05"
  },
  "tracked": {
   "videos": 2078,
-  "withDaily": 1713,
+  "withDaily": 1830,
   "kidsChannels": 96
  }
 }
