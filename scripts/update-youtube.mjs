@@ -196,8 +196,8 @@ for (const m of ["inf", "ad", "society", "sports"]) {
 }
 const kidsCh = Object.entries(S.ch).filter(([, o]) => o.kid && o.s?.length)
   .map(([id, o]) => ({ id, t: o.t, co: o.co, d: daily(o, o.s[o.s.length - 1][1], 0) }))
-  // 채널 전체 조회수는 유튜브가 가끔씩만 갱신해 하루 증가분이 1, 45처럼 엉터리로 나올 수 있어 1만 회 미만은 뺍니다.
-  .filter(x => x.d != null && x.d >= 10000).sort((a, b) => b.d - a.d);
+  // 채널 전체 조회수는 유튜브가 가끔씩만 갱신해 하루 증가분이 1, 45처럼 엉터리로 나올 수 있어 1만 회 이하는 뺍니다.
+  .filter(x => x.d != null && x.d > 10000).sort((a, b) => b.d - a.d);
 const kItem = x => [x.t, "키즈 채널 · 채널 전체", x.d, "u:" + x.id];
 setList("kids-kr", kidsCh.filter(x => x.co === "KR").slice(0, 10).map(kItem), ASOF.kids, NOTE_K, 3);
 setList("kids-global", kidsCh.slice(0, 10).map(kItem), ASOF.kids, NOTE_K);
