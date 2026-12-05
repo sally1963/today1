@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-05T18:00:29.876Z",
- "units": 53,
+ "ran": "2026-12-05T19:16:14.202Z",
+ "units": 55,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 skibidi toilet 83 (part 3) (5,062,919)",
-  "inf-global": "갱신 10개 · 1위 Das beste Gefühl für Eltern ist zu wissen, dass ihr Kind auch unterwegs vorbereitet ist. 🥺🐧❤️ Mit (36,206,055)",
-  "ad-kr": "갱신 10개 · 1위 Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027) (4,611,421)",
-  "ad-global": "갱신 10개 · 1위 Chor Nikal Ke Bhaga 2 | Official Trailer | Yami Gautam Dhar, Sunny Kaushal | Netflix India (7,274,733)",
-  "society-kr": "갱신 10개 · 1위 장갑차 싣고 해상 상륙작전까지…엘살바도르군, 악명 높은 갱단 두목 본거지 급습 (832,067)",
-  "society-global": "갱신 10개 · 1위 BREAKING: NYC chef dies after subway beating (1,244,521)",
-  "sports-kr": "갱신 10개 · 1위 마라톤 우승 못한 이유.. (1,001,650)",
-  "sports-global": "갱신 10개 · 1위 Verstappen Changed The Rules Forever 😭 (5,471,484)",
-  "kids-kr": "갱신 7개 · 1위 코코비 - 인기 동요・동화 (13,567,755)",
-  "kids-global": "갱신 10개 · 1위 Ahmad.s. Alhaj (81,296,343)"
+  "inf-kr": "갱신 10개 · 1위 skibidi toilet 83 (part 3) (5,007,949)",
+  "inf-global": "갱신 10개 · 1위 Das beste Gefühl für Eltern ist zu wissen, dass ihr Kind auch unterwegs vorbereitet ist. 🥺🐧❤️ Mit (35,734,923)",
+  "ad-kr": "갱신 10개 · 1위 Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027) (5,233,164)",
+  "ad-global": "갱신 10개 · 1위 Chor Nikal Ke Bhaga 2 | Official Trailer | Yami Gautam Dhar, Sunny Kaushal | Netflix India (7,573,052)",
+  "society-kr": "갱신 10개 · 1위 '뭔가 낯선데..' 미화원 흘깃, 5초 뒤 벌어진 '숨멎 상황' #Shorts (MBC뉴스) (1,162,473)",
+  "society-global": "갱신 10개 · 1위 ABC World News Tonight with David Muir Full Broadcast - Dec. 4, 2026 (1,370,266)",
+  "sports-kr": "갱신 10개 · 1위 마라톤 우승 못한 이유.. (1,037,584)",
+  "sports-global": "갱신 10개 · 1위 Verstappen Changed The Rules Forever 😭 (5,505,940)",
+  "kids-kr": "갱신 7개 · 1위 코코비 - 인기 동요・동화 (12,882,576)",
+  "kids-global": "갱신 10개 · 1위 Ahmad.s. Alhaj (77,190,832)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-06"
  },
  "tracked": {
-  "videos": 2114,
-  "withDaily": 1877,
+  "videos": 2160,
+  "withDaily": 1914,
   "kidsChannels": 99
  }
 }
