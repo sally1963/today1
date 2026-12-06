@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-07",
+    title: "원태인 잔류와 브루클린 다리 행진: 12개 중 9개 목록 1위 교체",
+    summary: "12개 중 9개 목록 1위 교체: 원태인 삼성 잔류 소식 영상 110만 회로 스포츠 1위, 브루클린 다리 행진 보도 488만 회로 사회 1위, Vought Rising 예고편 655만 회, Mor Kareja Ho 1,301만 회.",
+    title_en: "Won Tae-in stays and a Brooklyn Bridge march: new No. 1s in 9 of 12 lists",
+    summary_en: "New No. 1s in 9 of 12 lists: a video on Won Tae-in staying with Samsung leads sports at 1.10M, a Brooklyn Bridge march report leads society at 4.88M, the Vought Rising trailer hits 6.55M and Mor Kareja Ho 13.01M.",
+    url: "posts/2026-12-07.html"
+  },
+  {
     date: "2026-12-04",
     title: "새 집계 첫날의 1위들: 구자욱 이적 소식과 EXO-KASE",
     summary: "유튜브 자동 집계 첫날 11개 목록 1위 변경: 음악 1위 Mor Kareja Ho 814만 회, EXO-KASE K팝 1위 404만 회, 구자욱 SSG 이적 영상 144만 회로 스포츠 1위, 고속도로 역주행 사고 보도 사회 1위.",
