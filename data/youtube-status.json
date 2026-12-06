@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-06T06:13:57.482Z",
+ "ran": "2026-12-06T07:38:36.517Z",
  "units": 55,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 몰카로 탄생한 레전드 장면 ㄷㄷ (2,992,249)",
-  "inf-global": "갱신 10개 · 1위 Этот пингвин меня уже достал, ему давно пора на север (50,166,721)",
-  "ad-kr": "갱신 10개 · 1위 Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027) (5,636,909)",
-  "ad-global": "갱신 10개 · 1위 Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027) (5,636,909)",
-  "society-kr": "갱신 10개 · 1위 \"그랜저 타는 게 문제?\"…환경미화원 차량 신고한 시민 / KNN (2,004,243)",
-  "society-global": "갱신 10개 · 1위 Thousands march across Brooklyn Bridge demanding justice after deadly subway attack (2,849,409)",
-  "sports-kr": "갱신 10개 · 1위 경기 중 심심해서 드러누운 월클 골키퍼 노이어 ㅋㅋ (1,038,791)",
-  "sports-global": "갱신 10개 · 1위 Qualifying Highlights | 2026 Abu Dhabi Grand Prix (3,828,713)",
-  "kids-kr": "갱신 7개 · 1위 코코비 - 인기 동요・동화 (12,878,556)",
-  "kids-global": "갱신 10개 · 1위 Colin Amazing (84,305,218)"
+  "inf-kr": "갱신 10개 · 1위 몰카로 탄생한 레전드 장면 ㄷㄷ (3,160,556)",
+  "inf-global": "갱신 10개 · 1위 Этот пингвин меня уже достал, ему давно пора на север (50,960,854)",
+  "ad-kr": "갱신 10개 · 1위 Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027) (5,076,237)",
+  "ad-global": "갱신 10개 · 1위 Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027) (5,076,237)",
+  "society-kr": "갱신 10개 · 1위 일본 관광지에 울려 퍼진 한국말...한국 아저씨들 뭉치자 벌어진 일 [자막뉴스] / YTN (481,049)",
+  "society-global": "갱신 10개 · 1위 Thousands march across Brooklyn Bridge demanding justice after deadly subway attack (3,304,089)",
+  "sports-kr": "갱신 10개 · 1위 경기 중 심심해서 드러누운 월클 골키퍼 노이어 ㅋㅋ (1,014,813)",
+  "sports-global": "갱신 10개 · 1위 Qualifying Highlights | 2026 Abu Dhabi Grand Prix (3,981,025)",
+  "kids-kr": "갱신 7개 · 1위 코코비 - 인기 동요・동화 (13,326,944)",
+  "kids-global": "갱신 10개 · 1위 Colin Amazing (87,240,442)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-06"
  },
  "tracked": {
-  "videos": 2114,
-  "withDaily": 1834,
+  "videos": 2101,
+  "withDaily": 1819,
   "kidsChannels": 102
  }
 }
