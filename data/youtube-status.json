@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-06T17:07:10.220Z",
- "units": 53,
+ "ran": "2026-12-06T18:00:35.919Z",
+ "units": 55,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 일본 예능에서 4글자로 웃겨버리는 한국인  #아일릿 #윤아 #이로하 (4,697,937)",
-  "inf-global": "갱신 10개 · 1위 #funny #comedy #parenting #memes (44,016,881)",
-  "ad-kr": "갱신 10개 · 1위 Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027) (3,410,768)",
-  "ad-global": "갱신 10개 · 1위 Chor Nikal Ke Bhaga 2 | Official Trailer | Yami Gautam Dhar, Sunny Kaushal | Netflix India (6,168,154)",
-  "society-kr": "갱신 10개 · 1위 '뭔가 낯선데..' 미화원 흘깃, 5초 뒤 벌어진 '숨멎 상황' #Shorts (MBC뉴스) (1,772,260)",
-  "society-global": "갱신 10개 · 1위 Thousands march across Brooklyn Bridge demanding justice after deadly subway attack (4,445,812)",
-  "sports-kr": "갱신 10개 · 1위 김지찬은 내년에 FA인데 왜 원태인 계약 때 이름이 나왔을까 (1,019,343)",
-  "sports-global": "갱신 10개 · 1위 Never Let These Two Mascots Meet Again😂 (3,635,133)",
-  "kids-kr": "갱신 6개 · 1위 코코비 - 인기 동요・동화 (13,913,073)",
-  "kids-global": "갱신 10개 · 1위 Colin Amazing (84,188,428)"
+  "inf-kr": "갱신 10개 · 1위 일본 예능에서 4글자로 웃겨버리는 한국인  #아일릿 #윤아 #이로하 (4,947,398)",
+  "inf-global": "갱신 10개 · 1위 #funny #comedy #parenting #memes (43,571,089)",
+  "ad-kr": "갱신 10개 · 1위 Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027) (3,363,238)",
+  "ad-global": "갱신 10개 · 1위 Chor Nikal Ke Bhaga 2 | Official Trailer | Yami Gautam Dhar, Sunny Kaushal | Netflix India (6,379,073)",
+  "society-kr": "갱신 10개 · 1위 '뭔가 낯선데..' 미화원 흘깃, 5초 뒤 벌어진 '숨멎 상황' #Shorts (MBC뉴스) (1,707,466)",
+  "society-global": "갱신 10개 · 1위 Thousands march across Brooklyn Bridge demanding justice after deadly subway attack (4,517,311)",
+  "sports-kr": "갱신 10개 · 1위 김지찬은 내년에 FA인데 왜 원태인 계약 때 이름이 나왔을까 (1,049,513)",
+  "sports-global": "갱신 10개 · 1위 JOGO COMPLETO: ATHLETIC CLUB BILBAO X REAL MADRID | LALIGA 26/27 | 15ª RODADA (4,330,451)",
+  "kids-kr": "갱신 7개 · 1위 코코비 - 인기 동요・동화 (13,414,648)",
+  "kids-global": "갱신 10개 · 1위 Colin Amazing (81,172,440)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-07"
  },
  "tracked": {
-  "videos": 2026,
-  "withDaily": 1816,
+  "videos": 2154,
+  "withDaily": 1903,
   "kidsChannels": 102
  }
 }
