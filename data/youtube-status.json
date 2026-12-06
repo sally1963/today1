@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-06T12:05:05.052Z",
- "units": 53,
+ "ran": "2026-12-06T13:23:19.167Z",
+ "units": 54,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 일본 예능에서 4글자로 웃겨버리는 한국인  #아일릿 #윤아 #이로하 (2,868,718)",
-  "inf-global": "갱신 10개 · 1위 #funny #comedy #parenting #memes (40,280,308)",
-  "ad-kr": "갱신 10개 · 1위 Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027) (3,816,336)",
-  "ad-global": "갱신 10개 · 1위 Chor Nikal Ke Bhaga 2 | Official Trailer | Yami Gautam Dhar, Sunny Kaushal | Netflix India (5,027,038)",
-  "society-kr": "갱신 10개 · 1위 엘살바도르군의 역대급 아이티 갱단 전쟁 6분 정리｜크랩 (405,406)",
-  "society-global": "갱신 10개 · 1위 Thousands march across Brooklyn Bridge demanding justice after deadly subway attack (3,956,811)",
-  "sports-kr": "갱신 10개 · 1위 경기 중 심심해서 드러누운 월클 골키퍼 노이어 ㅋㅋ (780,076)",
-  "sports-global": "갱신 10개 · 1위 Qualifying Highlights | 2026 Abu Dhabi Grand Prix (4,446,613)",
-  "kids-kr": "갱신 7개 · 1위 코코비 - 인기 동요・동화 (13,377,165)",
-  "kids-global": "갱신 10개 · 1위 Colin Amazing (87,569,199)"
+  "inf-kr": "갱신 10개 · 1위 일본 예능에서 4글자로 웃겨버리는 한국인  #아일릿 #윤아 #이로하 (3,303,103)",
+  "inf-global": "갱신 10개 · 1위 #funny #comedy #parenting #memes (40,747,239)",
+  "ad-kr": "갱신 10개 · 1위 Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027) (3,715,606)",
+  "ad-global": "갱신 10개 · 1위 Chor Nikal Ke Bhaga 2 | Official Trailer | Yami Gautam Dhar, Sunny Kaushal | Netflix India (5,157,818)",
+  "society-kr": "갱신 10개 · 1위 엘살바도르군의 역대급 아이티 갱단 전쟁 6분 정리｜크랩 (402,441)",
+  "society-global": "갱신 10개 · 1위 Thousands march across Brooklyn Bridge demanding justice after deadly subway attack (4,065,736)",
+  "sports-kr": "갱신 10개 · 1위 김지찬은 내년에 FA인데 왜 원태인 계약 때 이름이 나왔을까 (836,089)",
+  "sports-global": "갱신 10개 · 1위 Qualifying Highlights | 2026 Abu Dhabi Grand Prix (4,563,209)",
+  "kids-kr": "갱신 7개 · 1위 코코비 - 인기 동요・동화 (12,685,814)",
+  "kids-global": "갱신 10개 · 1위 Colin Amazing (83,043,499)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-06"
  },
  "tracked": {
-  "videos": 2031,
-  "withDaily": 1734,
+  "videos": 2069,
+  "withDaily": 1723,
   "kidsChannels": 102
  }
 }
