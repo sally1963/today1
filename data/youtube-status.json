@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-06T22:06:31.226Z",
+ "ran": "2026-12-06T23:03:48.334Z",
  "units": 58,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 일본 예능에서 4글자로 웃겨버리는 한국인  #아일릿 #윤아 #이로하 (5,625,822)",
-  "inf-global": "갱신 10개 · 1위 #funny #comedy #parenting #memes (40,667,986)",
-  "ad-kr": "갱신 10개 · 1위 Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027) (2,399,442)",
-  "ad-global": "갱신 10개 · 1위 Vought Rising – Official Trailer | Prime Video (6,552,768)",
-  "society-kr": "갱신 10개 · 1위 '뭔가 낯선데..' 미화원 흘깃, 5초 뒤 벌어진 '숨멎 상황' #Shorts (MBC뉴스) (1,484,340)",
-  "society-global": "갱신 10개 · 1위 Thousands march across Brooklyn Bridge demanding justice after deadly subway attack (4,879,959)",
-  "sports-kr": "갱신 10개 · 1위 김지찬은 내년에 FA인데 왜 원태인 계약 때 이름이 나왔을까 (1,100,993)",
-  "sports-global": "갱신 10개 · 1위 JOGO COMPLETO: ATHLETIC CLUB BILBAO X REAL MADRID | LALIGA 26/27 | 15ª RODADA (7,285,639)",
-  "kids-kr": "갱신 7개 · 1위 코코비 - 인기 동요・동화 (14,446,569)",
-  "kids-global": "갱신 10개 · 1위 Colin Amazing (87,416,626)"
+  "inf-kr": "갱신 10개 · 1위 일본 예능에서 4글자로 웃겨버리는 한국인  #아일릿 #윤아 #이로하 (5,719,479)",
+  "inf-global": "갱신 10개 · 1위 #funny #comedy #parenting #memes (39,375,548)",
+  "ad-kr": "갱신 10개 · 1위 Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027) (2,396,289)",
+  "ad-global": "갱신 10개 · 1위 Vought Rising – Official Trailer | Prime Video (6,482,045)",
+  "society-kr": "갱신 10개 · 1위 '뭔가 낯선데..' 미화원 흘깃, 5초 뒤 벌어진 '숨멎 상황' #Shorts (MBC뉴스) (1,452,673)",
+  "society-global": "갱신 10개 · 1위 Thousands march across Brooklyn Bridge demanding justice after deadly subway attack (4,933,292)",
+  "sports-kr": "갱신 10개 · 1위 김지찬은 내년에 FA인데 왜 원태인 계약 때 이름이 나왔을까 (1,108,949)",
+  "sports-global": "갱신 10개 · 1위 JOGO COMPLETO: ATHLETIC CLUB BILBAO X REAL MADRID | LALIGA 26/27 | 15ª RODADA (7,295,570)",
+  "kids-kr": "갱신 7개 · 1위 코코비 - 인기 동요・동화 (13,872,723)",
+  "kids-global": "갱신 10개 · 1위 Colin Amazing (83,944,270)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-07"
  },
  "tracked": {
-  "videos": 2261,
-  "withDaily": 2010,
+  "videos": 2278,
+  "withDaily": 2003,
   "kidsChannels": 111
  }
 }
