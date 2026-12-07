@@ -1,24 +1,24 @@
 {
- "ran": "2026-12-06T23:05:49.576Z",
+ "ran": "2026-12-07T16:26:28.627Z",
  "music": {
-  "chartDate": "2026-12-06",
+  "chartDate": "2026-12-07",
   "rows": 500,
   "prev": "2026-12-06",
   "top": [
-   "1. मोर करेजा हो | Power Star #Pawan Singh  | Mor Kareja Ho | Ft. Priya Raghuwanshi | New Bhojpuri Song 22753867 YeFkmNoCztM",
-   "2. DILRUBA DILNASHEEN - Dilfek - Rito Riba | Siddhant Kaushal | Arjun & Zahabiya | Anshul Garg 5217438 Ddm7VUgw5Vw",
-   "3. Shakira, Burna Boy - Dai Dai (Official Video) 5043992 fcnDmrtj6Sk"
+   "1. मोर करेजा हो | Power Star #Pawan Singh  | Mor Kareja Ho | Ft. Priya Raghuwanshi | New Bhojpuri Song 15999135 YeFkmNoCztM",
+   "2. Or Bta - Sintaa (Official Music Video) 7397547 JkvX6SSC_ro",
+   "3. Wesley Safadão - Devagarinho - Viva WS no Modo Prime 4395209 YlfnMZCLUVI"
   ],
-  "result": "기존보다 새 데이터 아님(그대로 둠)"
+  "result": "갱신: 전세계 1위 मोर करेजा हो / K팝 11곡"
  },
  "playboard": {
-  "kr-videos": "453 294369B",
-  "kr-channels": "453 294697B"
+  "kr-videos": "200 424170B",
+  "kr-channels": "200 441794B"
  },
  "meta": {
-  "updated": "2026-12-07",
-  "dataFrom": "2026-12-06",
-  "dataTo": "2026-12-07"
+  "updated": "2026-12-08",
+  "dataFrom": "2026-12-07",
+  "dataTo": "2026-12-08"
  },
  "errors": []
 }
