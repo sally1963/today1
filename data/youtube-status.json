@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-07T03:21:16.693Z",
- "units": 55,
+ "ran": "2026-12-07T05:36:38.251Z",
+ "units": 54,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 일본 예능에서 4글자로 웃겨버리는 한국인  #아일릿 #윤아 #이로하 (5,629,977)",
-  "inf-global": "갱신 10개 · 1위 #funny #comedy #parenting #memes (34,189,095)",
-  "ad-kr": "갱신 10개 · 1위 Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027) (2,053,744)",
-  "ad-global": "갱신 10개 · 1위 Vought Rising – Official Trailer | Prime Video (5,703,081)",
-  "society-kr": "갱신 10개 · 1위 \"그랜저 타는 게 문제?\"…환경미화원 차량 신고한 시민 / KNN (799,532)",
-  "society-global": "갱신 10개 · 1위 Thousands march across Brooklyn Bridge demanding justice after deadly subway attack (3,439,703)",
-  "sports-kr": "갱신 10개 · 1위 벤치만 지키던 키퍼에게 동료가 준 최고의 선물 (887,125)",
-  "sports-global": "갱신 10개 · 1위 JOGO COMPLETO: GRÊMIO X PALMEIRAS | FINAL | COPA DO BRASIL 2026 | ge tv (24,054,241)",
-  "kids-kr": "갱신 7개 · 1위 코코비 - 인기 동요・동화 (6,697,542)",
-  "kids-global": "갱신 10개 · 1위 Cocomelon - Nursery Rhymes (76,630,389)"
+  "inf-kr": "갱신 10개 · 1위 일본 예능에서 4글자로 웃겨버리는 한국인  #아일릿 #윤아 #이로하 (5,372,668)",
+  "inf-global": "갱신 10개 · 1위 #funny #comedy #parenting #memes (28,828,997)",
+  "ad-kr": "갱신 10개 · 1위 AVENGERS: DOOMSDAY \"Magneto Vs Incursion\" Trailer (2026) Marvel (2,700,131)",
+  "ad-global": "갱신 10개 · 1위 Chor Nikal Ke Bhaga 2 | Official Trailer | Yami Gautam Dhar, Sunny Kaushal | Netflix India (5,488,711)",
+  "society-kr": "갱신 10개 · 1위 \"그랜저 타는 게 문제?\"…환경미화원 차량 신고한 시민 / KNN (730,092)",
+  "society-global": "갱신 10개 · 1위 🔴 BREAKING TORNADO ON THE GROUND RIGHT NOW - With LIVE Storm Chasers... (2,160,050)",
+  "sports-kr": "갱신 10개 · 1위 학교를 뒤집어놓은 미모의 태권도 여대생 ㄷㄷ (984,829)",
+  "sports-global": "갱신 10개 · 1위 JOGO COMPLETO: GRÊMIO X PALMEIRAS | FINAL | COPA DO BRASIL 2026 | ge tv (24,081,215)",
+  "kids-kr": "갱신 7개 · 1위 베베핀 Bebefinn - 키즈 인기 동요 (8,211,702)",
+  "kids-global": "갱신 10개 · 1위 Cocomelon - Nursery Rhymes (79,171,585)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-07"
  },
  "tracked": {
-  "videos": 2082,
-  "withDaily": 1802,
+  "videos": 2076,
+  "withDaily": 1796,
   "kidsChannels": 111
  }
 }
