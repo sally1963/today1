@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-06T23:03:48.334Z",
- "units": 58,
+ "ran": "2026-12-06T23:59:55.337Z",
+ "units": 57,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 일본 예능에서 4글자로 웃겨버리는 한국인  #아일릿 #윤아 #이로하 (5,719,479)",
-  "inf-global": "갱신 10개 · 1위 #funny #comedy #parenting #memes (39,375,548)",
-  "ad-kr": "갱신 10개 · 1위 Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027) (2,396,289)",
-  "ad-global": "갱신 10개 · 1위 Vought Rising – Official Trailer | Prime Video (6,482,045)",
-  "society-kr": "갱신 10개 · 1위 '뭔가 낯선데..' 미화원 흘깃, 5초 뒤 벌어진 '숨멎 상황' #Shorts (MBC뉴스) (1,452,673)",
-  "society-global": "갱신 10개 · 1위 Thousands march across Brooklyn Bridge demanding justice after deadly subway attack (4,933,292)",
-  "sports-kr": "갱신 10개 · 1위 김지찬은 내년에 FA인데 왜 원태인 계약 때 이름이 나왔을까 (1,108,949)",
-  "sports-global": "갱신 10개 · 1위 JOGO COMPLETO: ATHLETIC CLUB BILBAO X REAL MADRID | LALIGA 26/27 | 15ª RODADA (7,295,570)",
-  "kids-kr": "갱신 7개 · 1위 코코비 - 인기 동요・동화 (13,872,723)",
-  "kids-global": "갱신 10개 · 1위 Colin Amazing (83,944,270)"
+  "inf-kr": "갱신 10개 · 1위 앞니에 틴트 묻은 소개팅녀의 최후 #스케치코미디 (2,494,782)",
+  "inf-global": "갱신 10개 · 1위 #funny #comedy #parenting #memes (38,213,160)",
+  "ad-kr": "갱신 10개 · 1위 Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027) (2,391,743)",
+  "ad-global": "갱신 10개 · 1위 Vought Rising – Official Trailer | Prime Video (6,419,364)",
+  "society-kr": "갱신 10개 · 1위 '뭔가 낯선데..' 미화원 흘깃, 5초 뒤 벌어진 '숨멎 상황' #Shorts (MBC뉴스) (1,401,428)",
+  "society-global": "갱신 10개 · 1위 Thousands march across Brooklyn Bridge demanding justice after deadly subway attack (3,721,551)",
+  "sports-kr": "갱신 10개 · 1위 김지찬은 내년에 FA인데 왜 원태인 계약 때 이름이 나왔을까 (1,121,279)",
+  "sports-global": "갱신 10개 · 1위 AO VIVO: GRÊMIO X PALMEIRAS | FINAL | COPA DO BRASIL 2026 | ge tv (22,904,392)",
+  "kids-kr": "갱신 7개 · 1위 코코비 - 인기 동요・동화 (13,353,130)",
+  "kids-global": "갱신 10개 · 1위 Colin Amazing (80,800,195)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-07"
  },
  "tracked": {
-  "videos": 2278,
-  "withDaily": 2003,
+  "videos": 2201,
+  "withDaily": 1947,
   "kidsChannels": 111
  }
 }
