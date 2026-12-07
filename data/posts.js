@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-08",
+    title: "어벤져스 내한과 스파이더버스 예고편: 12개 중 8개 목록 1위 교체",
+    summary: "12개 중 8개 목록 1위 교체: 스파이더버스 첫 공식 예고편 879만 회로 광고 1위, 크리스 에반스·헴스워스 내한 쇼츠 317만 회, 아틀레티코 5-6 베티스 하이라이트 960만 회, 한준호 후보자 학력 논란 영상 101만 회.",
+    title_en: "Avengers stars in Seoul and a Spider-Verse trailer: new No. 1s in 8 of 12 lists",
+    summary_en: "New No. 1s in 8 of 12 lists: the first official Spider-Verse trailer leads ads at 8.79M, a short on Chris Evans and Chris Hemsworth's Korea visit hits 3.17M, Atlético 5-6 Betis highlights 9.60M, and a video on nominee Han Jun-ho's record 1.01M.",
+    url: "posts/2026-12-08.html"
+  },
+  {
     date: "2026-12-07",
     title: "원태인 잔류와 브루클린 다리 행진: 12개 중 9개 목록 1위 교체",
     summary: "12개 중 9개 목록 1위 교체: 원태인 삼성 잔류 소식 영상 110만 회로 스포츠 1위, 브루클린 다리 행진 보도 488만 회로 사회 1위, Vought Rising 예고편 655만 회, Mor Kareja Ho 1,301만 회.",
