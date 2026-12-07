@@ -1,27 +1,27 @@
 {
- "ran": "2026-12-07T15:28:43.706Z",
+ "ran": "2026-12-07T17:22:12.923Z",
  "units": 54,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 일본 예능에서 4글자로 웃겨버리는 한국인  #아일릿 #윤아 #이로하 (3,376,870)",
-  "inf-global": "갱신 10개 · 1위 #aesthetic (41,228,476)",
-  "ad-kr": "갱신 10개 · 1위 AVENGERS: DOOMSDAY \"Magneto Vs Incursion\" Trailer (2026) Marvel (2,184,002)",
-  "ad-global": "갱신 10개 · 1위 Spider-Man: Beyond the Spider-Verse | Official Trailer (5,656,897)",
-  "society-kr": "갱신 10개 · 1위 오늘의 홈런왕은 구자욱이 아닌 최욱! (한준호 사태 정리) | 풀버전 (12.07) (957,890)",
-  "society-global": "갱신 10개 · 1위 Купили квартиру с сюрпризом (2,554,502)",
-  "sports-kr": "갱신 10개 · 1위 말문 막히는 고의낙구ㅋㅋ (669,225)",
-  "sports-global": "갱신 10개 · 1위 JOGO COMPLETO: GRÊMIO X PALMEIRAS | FINAL | COPA DO BRASIL 2026 | ge tv (24,115,623)",
-  "kids-kr": "갱신 6개 · 1위 핑크퐁 (인기 동요・동화) (6,969,378)",
-  "kids-global": "갱신 10개 · 1위 Cocomelon - Nursery Rhymes (75,842,759)"
+  "inf-kr": "갱신 10개 · 1위 일본 예능에서 4글자로 웃겨버리는 한국인  #아일릿 #윤아 #이로하 (3,013,067)",
+  "inf-global": "갱신 10개 · 1위 #aesthetic (39,194,403)",
+  "ad-kr": "갱신 10개 · 1위 AVENGERS: DOOMSDAY \"Magneto Vs Incursion\" Trailer (2026) Marvel (2,040,822)",
+  "ad-global": "갱신 10개 · 1위 Spider-Man: Beyond the Spider-Verse | Official Trailer (7,132,233)",
+  "society-kr": "갱신 10개 · 1위 오늘의 홈런왕은 구자욱이 아닌 최욱! (한준호 사태 정리) | 풀버전 (12.07) (991,120)",
+  "society-global": "갱신 10개 · 1위 Купили квартиру с сюрпризом (2,743,462)",
+  "sports-kr": "갱신 10개 · 1위 구자욱 잡으려 6년 250억대까지 부른 삼성 (866,065)",
+  "sports-global": "갱신 10개 · 1위 JOGO COMPLETO: GRÊMIO X PALMEIRAS | FINAL | COPA DO BRASIL 2026 | ge tv (24,126,846)",
+  "kids-kr": "갱신 5개 · 1위 코코비 - 인기 동요・동화 (6,222,005)",
+  "kids-global": "갱신 10개 · 1위 Cocomelon - Nursery Rhymes (76,322,282)"
  },
  "errors": [],
  "meta": {
   "updated": "2026-12-08",
-  "dataFrom": "2026-12-06",
+  "dataFrom": "2026-12-07",
   "dataTo": "2026-12-08"
  },
  "tracked": {
-  "videos": 2053,
-  "withDaily": 1848,
+  "videos": 2109,
+  "withDaily": 1915,
   "kidsChannels": 111
  }
 }
