@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-07T17:22:12.923Z",
- "units": 54,
+ "ran": "2026-12-07T19:48:40.594Z",
+ "units": 62,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 일본 예능에서 4글자로 웃겨버리는 한국인  #아일릿 #윤아 #이로하 (3,013,067)",
-  "inf-global": "갱신 10개 · 1위 #aesthetic (39,194,403)",
-  "ad-kr": "갱신 10개 · 1위 AVENGERS: DOOMSDAY \"Magneto Vs Incursion\" Trailer (2026) Marvel (2,040,822)",
-  "ad-global": "갱신 10개 · 1위 Spider-Man: Beyond the Spider-Verse | Official Trailer (7,132,233)",
-  "society-kr": "갱신 10개 · 1위 오늘의 홈런왕은 구자욱이 아닌 최욱! (한준호 사태 정리) | 풀버전 (12.07) (991,120)",
-  "society-global": "갱신 10개 · 1위 Купили квартиру с сюрпризом (2,743,462)",
-  "sports-kr": "갱신 10개 · 1위 구자욱 잡으려 6년 250억대까지 부른 삼성 (866,065)",
-  "sports-global": "갱신 10개 · 1위 JOGO COMPLETO: GRÊMIO X PALMEIRAS | FINAL | COPA DO BRASIL 2026 | ge tv (24,126,846)",
-  "kids-kr": "갱신 5개 · 1위 코코비 - 인기 동요・동화 (6,222,005)",
-  "kids-global": "갱신 10개 · 1위 Cocomelon - Nursery Rhymes (76,322,282)"
+  "inf-kr": "갱신 10개 · 1위 내한 선물 받아서 신난 햄식이 반응ㅋㅋㅋ #어벤져스 #둠스데이 #스티브로저스 #크리스헴스워스 (3,108,649)",
+  "inf-global": "갱신 10개 · 1위 #aesthetic (36,054,459)",
+  "ad-kr": "갱신 10개 · 1위 AVENGERS: DOOMSDAY \"Magneto Vs Incursion\" Trailer (2026) Marvel (1,830,973)",
+  "ad-global": "갱신 10개 · 1위 Spider-Man: Beyond the Spider-Verse | Official Trailer (8,371,180)",
+  "society-kr": "갱신 10개 · 1위 오늘의 홈런왕은 구자욱이 아닌 최욱! (한준호 사태 정리) | 풀버전 (12.07) (1,014,469)",
+  "society-global": "갱신 10개 · 1위 🔴 BREAKING TORNADO ON THE GROUND RIGHT NOW - With LIVE Storm Chasers... (2,197,999)",
+  "sports-kr": "갱신 10개 · 1위 학교를 뒤집어놓은 미모의 태권도 여대생 ㄷㄷ (1,102,460)",
+  "sports-global": "갱신 10개 · 1위 JOGO COMPLETO: GRÊMIO X PALMEIRAS | FINAL | COPA DO BRASIL 2026 | ge tv (24,138,016)",
+  "kids-kr": "갱신 6개 · 1위 코코비 - 인기 동요・동화 (11,168,658)",
+  "kids-global": "갱신 10개 · 1위 Cocomelon - Nursery Rhymes (75,442,772)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-08"
  },
  "tracked": {
-  "videos": 2109,
-  "withDaily": 1915,
-  "kidsChannels": 111
+  "videos": 2214,
+  "withDaily": 1996,
+  "kidsChannels": 117
  }
 }
