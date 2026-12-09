@@ -1,27 +1,27 @@
 {
- "ran": "2026-12-09T15:59:02.145Z",
- "units": 54,
+ "ran": "2026-12-09T17:50:22.288Z",
+ "units": 62,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 여자 아이돌들이 일어나자 최산이 보인 행동 (4,514,516)",
-  "inf-global": "갱신 10개 · 1위 funny video (76,960,160)",
-  "ad-kr": "갱신 10개 · 1위 [고질라 X 콩: 슈퍼노바] 1차 예고편 (804,768)",
-  "ad-global": "갱신 10개 · 1위 Godzilla x Kong: Supernova | Official Teaser Trailer (13,679,135)",
-  "society-kr": "갱신 10개 · 1위 김어준의 겸손은힘들다 뉴스공장 2026년 12월 9일 수요일 [정청래, 홍사훈X주진우X양부남X박주민, 청년위원회, 영화공장] (1,104,390)",
-  "society-global": "갱신 10개 · 1위 When strangers unite 👏 (1,114,177)",
-  "sports-kr": "갱신 10개 · 1위 딱 한 점 남기고 심판에게 걸어간 안세영, 대체 무슨 일이?! (843,148)",
-  "sports-global": "갱신 10개 · 1위 Sachin Tendulkar is great example 🫡 #cricket #ytshorts #shorts (5,544,154)",
-  "kids-kr": "갱신 6개 · 1위 코코비 - 인기 동요・동화 (10,638,179)",
-  "kids-global": "갱신 10개 · 1위 Colin Amazing (52,648,098)"
+  "inf-kr": "갱신 10개 · 1위 여자 아이돌들이 일어나자 최산이 보인 행동 (5,168,363)",
+  "inf-global": "갱신 10개 · 1위 funny video (80,338,922)",
+  "ad-kr": "갱신 10개 · 1위 [고질라 X 콩: 슈퍼노바] 1차 예고편 (858,078)",
+  "ad-global": "갱신 10개 · 1위 Godzilla x Kong: Supernova | Official Teaser Trailer (13,270,360)",
+  "society-kr": "갱신 10개 · 1위 외국어 울렁증 '극복'...입 떡 벌어지는 AI 안경 성능 [자막뉴스] / YTN (2,032,722)",
+  "society-global": "갱신 10개 · 1위 ABC World News Tonight with David Muir Full Broadcast - Dec. 8, 2026 (1,192,684)",
+  "sports-kr": "갱신 10개 · 1위 마라톤 우승 못한 이유.. (820,264)",
+  "sports-global": "갱신 10개 · 1위 Sachin Tendulkar is great example 🫡 #cricket #ytshorts #shorts (5,926,685)",
+  "kids-kr": "갱신 7개 · 1위 코코비 - 인기 동요・동화 (15,913,007)",
+  "kids-global": "갱신 10개 · 1위 Colin Amazing (53,048,284)"
  },
  "errors": [],
  "meta": {
   "updated": "2026-12-10",
-  "dataFrom": "2026-12-08",
+  "dataFrom": "2026-12-09",
   "dataTo": "2026-12-10"
  },
  "tracked": {
-  "videos": 2089,
-  "withDaily": 1884,
-  "kidsChannels": 123
+  "videos": 2189,
+  "withDaily": 1935,
+  "kidsChannels": 126
  }
 }
