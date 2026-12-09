@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-10",
+    title: "고질라·소닉 새 예고편과 파우메이라스 승리: 12개 중 9개 목록 1위 교체",
+    summary: "12개 중 9개 목록 1위 교체: 고질라 X 콩 슈퍼노바 티저 1,142만 회로 광고 1위, 소닉 더 헤지혹 4 첫 정식 예고편 706만 회, 파우메이라스 2-1 톨루카 경기 영상 1,128만 회, YTN AI 안경 영상 208만 회.",
+    title_en: "New Godzilla and Sonic trailers and a Palmeiras win: new No. 1s in 9 of 12 lists",
+    summary_en: "New No. 1s in 9 of 12 lists: the Godzilla x Kong: Supernova teaser leads ads at 11.42M, the first full Sonic the Hedgehog 4 trailer hits 7.06M, Palmeiras 2-1 Toluca 11.28M, and a YTN clip on AI glasses 2.08M.",
+    url: "posts/2026-12-10.html"
+  },
+  {
     date: "2026-12-08",
     title: "어벤져스 내한과 스파이더버스 예고편: 12개 중 8개 목록 1위 교체",
     summary: "12개 중 8개 목록 1위 교체: 스파이더버스 첫 공식 예고편 879만 회로 광고 1위, 크리스 에반스·헴스워스 내한 쇼츠 317만 회, 아틀레티코 5-6 베티스 하이라이트 960만 회, 한준호 후보자 학력 논란 영상 101만 회.",
