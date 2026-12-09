@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-09T08:16:04.019Z",
+ "ran": "2026-12-09T10:14:21.524Z",
  "units": 55,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 오직 한팬과 팬미팅 가진 리센느 4인방 (4,779,471)",
-  "inf-global": "갱신 10개 · 1위 Celles de papa étaient perso 😭 Commente « MÉLENCHON », « MACRON » ou « LES DEUX » 👋 #melenchon (42,353,528)",
-  "ad-kr": "갱신 10개 · 1위 [고질라 X 콩: 슈퍼노바] 1차 예고편 (416,122)",
-  "ad-global": "갱신 10개 · 1위 Godzilla x Kong: Supernova | Official Teaser Trailer (10,453,939)",
-  "society-kr": "갱신 10개 · 1위 김어준의 겸손은힘들다 뉴스공장 2026년 12월 9일 수요일 [정청래, 홍사훈X주진우X양부남X박주민, 청년위원회, 영화공장] (989,295)",
-  "society-global": "갱신 10개 · 1위 Para conferir mais conteúdos como esse e já aproveita e se inscreve não perder nada! 🧠✨ #fato (1,371,987)",
-  "sports-kr": "갱신 10개 · 1위 \"득표율로 보는 황금장갑의 주인공들\"  feat. 골든글러브 (916,844)",
-  "sports-global": "갱신 10개 · 1위 NFL wishes it could be College Football (9,664,696)",
-  "kids-kr": "갱신 6개 · 1위 코코비 - 인기 동요・동화 (10,654,432)",
-  "kids-global": "갱신 10개 · 1위 Colin Amazing (52,728,535)"
+  "inf-kr": "갱신 10개 · 1위 오직 한팬과 팬미팅 가진 리센느 4인방 (4,421,642)",
+  "inf-global": "갱신 10개 · 1위 Celles de papa étaient perso 😭 Commente « MÉLENCHON », « MACRON » ou « LES DEUX » 👋 #melenchon (55,864,688)",
+  "ad-kr": "갱신 10개 · 1위 [고질라 X 콩: 슈퍼노바] 1차 예고편 (451,742)",
+  "ad-global": "갱신 10개 · 1위 Godzilla x Kong: Supernova | Official Teaser Trailer (11,094,802)",
+  "society-kr": "갱신 10개 · 1위 김어준의 겸손은힘들다 뉴스공장 2026년 12월 9일 수요일 [정청래, 홍사훈X주진우X양부남X박주민, 청년위원회, 영화공장] (1,028,640)",
+  "society-global": "갱신 10개 · 1위 Para conferir mais conteúdos como esse e já aproveita e se inscreve não perder nada! 🧠✨ #fato (1,337,048)",
+  "sports-kr": "갱신 10개 · 1위 \"득표율로 보는 황금장갑의 주인공들\"  feat. 골든글러브 (981,846)",
+  "sports-global": "갱신 10개 · 1위 NFL wishes it could be College Football (8,515,201)",
+  "kids-kr": "갱신 6개 · 1위 코코비 - 인기 동요・동화 (10,592,020)",
+  "kids-global": "갱신 10개 · 1위 Colin Amazing (52,419,662)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-09"
  },
  "tracked": {
-  "videos": 2112,
-  "withDaily": 1855,
+  "videos": 2106,
+  "withDaily": 1859,
   "kidsChannels": 123
  }
 }
