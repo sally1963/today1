@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-09T21:27:40.309Z",
- "units": 57,
+ "ran": "2026-12-09T23:29:05.223Z",
+ "units": 55,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 여자 아이돌들이 일어나자 최산이 보인 행동 (5,669,088)",
-  "inf-global": "갱신 10개 · 1위 funny video (71,960,414)",
-  "ad-kr": "갱신 10개 · 1위 Sonic the Hedgehog 4 | Official Trailer (2027 movie) (7,059,056)",
-  "ad-global": "갱신 10개 · 1위 Godzilla x Kong: Supernova | Official Teaser Trailer (11,415,400)",
-  "society-kr": "갱신 10개 · 1위 외국어 울렁증 '극복'...입 떡 벌어지는 AI 안경 성능 [자막뉴스] / YTN (2,083,909)",
-  "society-global": "갱신 10개 · 1위 ABC World News Tonight with David Muir Full Broadcast - Dec. 8, 2026 (1,258,748)",
-  "sports-kr": "갱신 10개 · 1위 마라톤 우승 못한 이유.. (736,021)",
-  "sports-global": "갱신 10개 · 1위 JOGO COMPLETO: PALMEIRAS X TOLUCA-MEX | MUNDIAL DE CLUBES 2026 | QUARTAS DE FINAL | ge tv (11,279,562)",
-  "kids-kr": "갱신 6개 · 1위 코코비 - 인기 동요・동화 (11,232,711)",
-  "kids-global": "갱신 10개 · 1위 Colin Amazing (52,106,863)"
+  "inf-kr": "갱신 10개 · 1위 여자 아이돌들이 일어나자 최산이 보인 행동 (5,852,482)",
+  "inf-global": "갱신 10개 · 1위 funny video (71,174,118)",
+  "ad-kr": "갱신 10개 · 1위 Sonic the Hedgehog 4 | Official Trailer (2027 movie) (8,166,654)",
+  "ad-global": "갱신 10개 · 1위 Harry Potter and the Philosopher’s Stone | Official Final Trailer | HBO Max (10,639,579)",
+  "society-kr": "갱신 10개 · 1위 외국어 울렁증 '극복'...입 떡 벌어지는 AI 안경 성능 [자막뉴스] / YTN (2,120,239)",
+  "society-global": "갱신 10개 · 1위 ABC World News Tonight with David Muir Full Broadcast - Dec. 8, 2026 (1,279,624)",
+  "sports-kr": "갱신 10개 · 1위 마라톤 우승 못한 이유.. (725,612)",
+  "sports-global": "갱신 10개 · 1위 JOGO COMPLETO: PALMEIRAS X TOLUCA | MUNDIAL DE CLUBES FIFA | QUARTAS DE FINAL (17,135,197)",
+  "kids-kr": "갱신 6개 · 1위 코코비 - 인기 동요・동화 (11,306,009)",
+  "kids-global": "갱신 10개 · 1위 Colin Amazing (52,446,879)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-10"
  },
  "tracked": {
-  "videos": 2253,
-  "withDaily": 1956,
+  "videos": 2168,
+  "withDaily": 1879,
   "kidsChannels": 127
  }
 }
