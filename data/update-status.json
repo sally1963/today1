@@ -1,24 +1,24 @@
 {
- "ran": "2026-12-09T23:29:31.693Z",
+ "ran": "2026-12-10T16:53:44.798Z",
  "music": {
-  "chartDate": "2026-12-09",
+  "chartDate": "2026-12-10",
   "rows": 500,
   "prev": "2026-12-09",
   "top": [
-   "1. DILRUBA DILNASHEEN - Dilfek - Rito Riba | Siddhant Kaushal | Arjun & Zahabiya | Anshul Garg 3871558 Ddm7VUgw5Vw",
-   "2. Shakira, Burna Boy - Dai Dai (Official Video) 3837700 fcnDmrtj6Sk",
-   "3. Xamdam Sobirov - Chupa Chupsim  / Хамдам Собиров - Чупа Чупсим / Video Klip 3555573 lcaqeadPvOc"
+   "1. 60 Lakh (Official Video) | Masoom Sharma | Manjeet Mor, Vaishali Chaudhary | New Haryanvi Song 2026 11912446 djv0XCcB9QE",
+   "2. Shakira, Burna Boy - Dai Dai (Official Video) 3893784 fcnDmrtj6Sk",
+   "3. DILRUBA DILNASHEEN - Dilfek - Rito Riba | Siddhant Kaushal | Arjun & Zahabiya | Anshul Garg 3844590 Ddm7VUgw5Vw"
   ],
-  "result": "기존보다 새 데이터 아님(그대로 둠)"
+  "result": "갱신: 전세계 1위 60 Lakh (Official Video) / K팝 13곡"
  },
  "playboard": {
-  "kr-videos": "453 294370B",
-  "kr-channels": "453 294698B"
+  "kr-videos": "453 294665B",
+  "kr-channels": "453 294677B"
  },
  "meta": {
-  "updated": "2026-12-10",
-  "dataFrom": "2026-12-09",
-  "dataTo": "2026-12-10"
+  "updated": "2026-12-11",
+  "dataFrom": "2026-12-10",
+  "dataTo": "2026-12-11"
  },
  "errors": []
 }
