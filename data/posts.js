@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-11",
+    title: "레알 마드리드 4-2 승리와 ‘러브 앤 워’ 예고편: 12개 중 9개 목록 1위 교체",
+    summary: "12개 중 9개 목록 1위 교체: ‘러브 앤 워’ 예고편 3,204만 회로 광고 1위, 레알 마드리드 4-2 아스널 하이라이트 182만 회, 케랄라 블래스터스 1-1 경기 영상 655만 회, Masoom Sharma ‘60 Lakh’ 1,191만 회.",
+    title_en: "Real Madrid's 4-2 win and the ‘Love & War’ trailer: new No. 1s in 9 of 12 lists",
+    summary_en: "New No. 1s in 9 of 12 lists: the ‘Love & War’ trailer tops ads with 32.04M views, Real Madrid's 4-2 win at Arsenal 1.82M, Kerala Blasters' 1-1 draw 6.55M, and Masoom Sharma's ‘60 Lakh’ 11.91M.",
+    url: "posts/2026-12-11.html"
+  },
+  {
     date: "2026-12-10",
     title: "고질라·소닉 새 예고편과 파우메이라스 승리: 12개 중 9개 목록 1위 교체",
     summary: "12개 중 9개 목록 1위 교체: 고질라 X 콩 슈퍼노바 티저 1,142만 회로 광고 1위, 소닉 더 헤지혹 4 첫 정식 예고편 706만 회, 파우메이라스 2-1 톨루카 경기 영상 1,128만 회, YTN AI 안경 영상 208만 회.",
