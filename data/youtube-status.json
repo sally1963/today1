@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-10T03:59:17.847Z",
- "units": 56,
+ "ran": "2026-12-10T06:03:02.405Z",
+ "units": 55,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 여자 아이돌들이 일어나자 최산이 보인 행동 (6,435,991)",
-  "inf-global": "갱신 10개 · 1위 funny video (62,163,366)",
-  "ad-kr": "갱신 10개 · 1위 Sonic the Hedgehog 4 | Official Trailer (2027 movie) (9,491,434)",
-  "ad-global": "갱신 10개 · 1위 Harry Potter and the Philosopher’s Stone | Official Final Trailer | HBO Max (9,518,199)",
-  "society-kr": "갱신 10개 · 1위 자꾸 건드리면 그땐 폴란드도 깡패가 되는 거야｜크랩 (1,790,429)",
-  "society-global": "갱신 10개 · 1위 பெட்ரோல் பங்க் ஊழியர்களை இருவர் தாக்கியசிசிடிவி காட்சி வெளியான நிலையில் காவல் துறையினர் விசாரணை|N18S (744,192)",
-  "sports-kr": "갱신 10개 · 1위 어이가 없는 웸반야마 역대급 플레이 ㅋㅋ (682,510)",
-  "sports-global": "갱신 10개 · 1위 JOGO COMPLETO: PALMEIRAS X TOLUCA | MUNDIAL DE CLUBES FIFA | QUARTAS DE FINAL (17,262,941)",
-  "kids-kr": "갱신 6개 · 1위 베베핀 Bebefinn - 키즈 인기 동요 (7,537,832)",
-  "kids-global": "갱신 10개 · 1위 Colin Amazing (52,037,179)"
+  "inf-kr": "갱신 10개 · 1위 입으로 리본 풀다가 웃겨서 힘 빠진 최산 (3,521,033)",
+  "inf-global": "갱신 10개 · 1위 funny video (56,689,233)",
+  "ad-kr": "갱신 10개 · 1위 Sonic the Hedgehog 4 | Official Trailer (2027 movie) (9,877,145)",
+  "ad-global": "갱신 10개 · 1위 Sonic the Hedgehog 4 | Official Trailer (2027 movie) (9,877,145)",
+  "society-kr": "갱신 10개 · 1위 자꾸 건드리면 그땐 폴란드도 깡패가 되는 거야｜크랩 (1,987,037)",
+  "society-global": "갱신 10개 · 1위 Vivekanand Patil Nagpur : ....2029 ला रोहित पवार (748,224)",
+  "sports-kr": "갱신 10개 · 1위 올리베이라가 진저브래드맨과 싸우는 이유 ㅋㅋ (675,346)",
+  "sports-global": "갱신 10개 · 1위 JOGO COMPLETO: PALMEIRAS X TOLUCA | MUNDIAL DE CLUBES FIFA | QUARTAS DE FINAL (17,277,309)",
+  "kids-kr": "갱신 6개 · 1위 코코비 - 인기 동요・동화 (11,992,012)",
+  "kids-global": "갱신 10개 · 1위 Colin Amazing (52,348,041)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-10"
  },
  "tracked": {
-  "videos": 2196,
-  "withDaily": 1925,
+  "videos": 2162,
+  "withDaily": 1885,
   "kidsChannels": 127
  }
 }
