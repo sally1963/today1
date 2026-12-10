@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-10T10:59:00.547Z",
+ "ran": "2026-12-10T12:52:46.561Z",
  "units": 55,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 여자 아이돌들이 일어나자 최산이 보인 행동 (5,362,112)",
-  "inf-global": "갱신 10개 · 1위 funny video (44,724,064)",
-  "ad-kr": "갱신 10개 · 1위 Sonic the Hedgehog 4 | Official Trailer (2027 movie) (10,729,353)",
-  "ad-global": "갱신 10개 · 1위 Sonic the Hedgehog 4 | Official Trailer (2027 movie) (10,729,353)",
-  "society-kr": "갱신 10개 · 1위 [26.12.10 오전 방송 전체보기] 연준의 추가 긴축 예고 속 뉴욕증시 일제히 하락 전환...마이크론·모덱서스 급등 (617,270)",
-  "society-global": "갱신 10개 · 1위 Vivekanand Patil Nagpur : ....2029 ला रोहित पवार (1,055,131)",
-  "sports-kr": "갱신 10개 · 1위 딱 한 점 남기고 심판에게 걸어간 안세영, 대체 무슨 일이?! (436,357)",
-  "sports-global": "갱신 10개 · 1위 JOGO COMPLETO: PALMEIRAS X TOLUCA | MUNDIAL DE CLUBES FIFA | QUARTAS DE FINAL (17,285,285)",
-  "kids-kr": "갱신 6개 · 1위 코코비 - 인기 동요・동화 (11,680,792)",
-  "kids-global": "갱신 10개 · 1위 Cocomelon - Nursery Rhymes (52,831,608)"
+  "inf-kr": "갱신 10개 · 1위 여자 아이돌들이 일어나자 최산이 보인 행동 (4,562,161)",
+  "inf-global": "갱신 10개 · 1위 funny video (39,109,207)",
+  "ad-kr": "갱신 10개 · 1위 Sonic the Hedgehog 4 | Official Trailer (2027 movie) (11,098,327)",
+  "ad-global": "갱신 10개 · 1위 Sonic the Hedgehog 4 | Official Trailer (2027 movie) (11,098,327)",
+  "society-kr": "갱신 10개 · 1위 [26.12.10 오전 방송 전체보기] 연준의 추가 긴축 예고 속 뉴욕증시 일제히 하락 전환...마이크론·모덱서스 급등 (619,061)",
+  "society-global": "갱신 10개 · 1위 Vivekanand Patil Nagpur : ....2029 ला रोहित पवार (1,152,944)",
+  "sports-kr": "갱신 10개 · 1위 [26/27 UCL] 아스날 vs 레알 마드리드 하이라이트｜SPOTV FOOTBALL (1,514,902)",
+  "sports-global": "갱신 10개 · 1위 JOGO COMPLETO: PALMEIRAS X TOLUCA | MUNDIAL DE CLUBES FIFA | QUARTAS DE FINAL (17,290,922)",
+  "kids-kr": "갱신 6개 · 1위 코코비 - 인기 동요・동화 (11,600,969)",
+  "kids-global": "갱신 10개 · 1위 Cocomelon - Nursery Rhymes (52,470,572)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-10"
  },
  "tracked": {
-  "videos": 2143,
-  "withDaily": 1877,
+  "videos": 2146,
+  "withDaily": 1827,
   "kidsChannels": 127
  }
 }
