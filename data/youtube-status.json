@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-10T22:36:31.988Z",
- "units": 58,
+ "ran": "2026-12-11T00:25:36.111Z",
+ "units": 57,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 다함께 직관하러 온 T1 선수들 가족 (3,879,053)",
-  "inf-global": "갱신 10개 · 1위 What my GF expects me to do when she calls 🫡🤣 (28,431,593)",
-  "ad-kr": "갱신 10개 · 1위 Sonic the Hedgehog 4 | Official Trailer (2027 movie) (5,122,746)",
-  "ad-global": "갱신 10개 · 1위 Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal (32,036,399)",
-  "society-kr": "갱신 10개 · 1위 자꾸 건드리면 그땐 폴란드도 깡패가 되는 거야｜크랩 (1,729,156)",
-  "society-global": "갱신 10개 · 1위 ABC World News Tonight with David Muir Full Broadcast - Dec. 9, 2026 (1,273,294)",
-  "sports-kr": "갱신 10개 · 1위 [26/27 UCL] 아스날 vs 레알 마드리드 하이라이트｜SPOTV FOOTBALL (1,819,033)",
-  "sports-global": "갱신 10개 · 1위 FULL REPLAY (English) : Kerala Blasters FC vs Sporting Club Delhi (1-1) | MG ISL 2026-27 (6,548,101)",
-  "kids-kr": "갱신 6개 · 1위 코코비 - 인기 동요・동화 (13,213,074)",
-  "kids-global": "갱신 10개 · 1위 Hmada tuber (85,222,392)"
+  "inf-kr": "갱신 10개 · 1위 다함께 직관하러 온 T1 선수들 가족 (3,693,771)",
+  "inf-global": "갱신 10개 · 1위 What my GF expects me to do when she calls 🫡🤣 (29,818,868)",
+  "ad-kr": "갱신 10개 · 1위 Sonic the Hedgehog 4 | Official Trailer (2027 movie) (5,098,618)",
+  "ad-global": "갱신 10개 · 1위 Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal (32,749,974)",
+  "society-kr": "갱신 10개 · 1위 자꾸 건드리면 그땐 폴란드도 깡패가 되는 거야｜크랩 (1,658,875)",
+  "society-global": "갱신 10개 · 1위 ABC World News Tonight with David Muir Full Broadcast - Dec. 9, 2026 (1,293,857)",
+  "sports-kr": "갱신 10개 · 1위 20살 어린 동생에게 골을 뺏긴 호날두의 반응? (972,119)",
+  "sports-global": "갱신 10개 · 1위 FULL REPLAY (English) : Kerala Blasters FC vs Sporting Club Delhi (1-1) | MG ISL 2026-27 (6,548,915)",
+  "kids-kr": "갱신 6개 · 1위 코코비 - 인기 동요・동화 (12,250,082)",
+  "kids-global": "갱신 10개 · 1위 Hmada tuber (79,011,230)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-11"
  },
  "tracked": {
-  "videos": 2286,
-  "withDaily": 2023,
+  "videos": 2275,
+  "withDaily": 2015,
   "kidsChannels": 132
  }
 }
