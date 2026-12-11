@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-11T16:52:11.647Z",
- "units": 57,
+ "ran": "2026-12-11T18:38:22.104Z",
+ "units": 59,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 Official ASL Feed: The Game Awards 2026 (5,385,886)",
-  "inf-global": "갱신 10개 · 1위 The ultimate craftwork flex😎  #haslebhayi (35,548,196)",
-  "ad-kr": "갱신 10개 · 1위 The Witcher 4 - Official Story Trailer | The Game Awards 2026 (4,723,052)",
-  "ad-global": "갱신 10개 · 1위 Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal (48,259,530)",
-  "society-kr": "갱신 10개 · 1위 자꾸 건드리면 그땐 폴란드도 깡패가 되는 거야｜크랩 (956,510)",
-  "society-global": "갱신 10개 · 1위 Netanyahu ousted from power as rival forms new Israeli govt (1,980,367)",
-  "sports-kr": "갱신 10개 · 1위 20살 어린 동생에게 골을 뺏긴 호날두의 반응? (1,351,948)",
-  "sports-global": "갱신 10개 · 1위 Hala Madrid ft. Neymar, Bellingham, Haaland, Güler, Celine Dept, Ronaldo, Raphinha & Mbappé! (6,680,048)",
-  "kids-kr": "갱신 7개 · 1위 코코비 - 인기 동요・동화 (11,452,632)",
-  "kids-global": "갱신 10개 · 1위 Hmada tuber (110,721,825)"
+  "inf-kr": "갱신 10개 · 1위 Official ASL Feed: The Game Awards 2026 (5,402,053)",
+  "inf-global": "갱신 10개 · 1위 The ultimate craftwork flex😎  #haslebhayi (35,080,395)",
+  "ad-kr": "갱신 10개 · 1위 The Witcher 4 - Official Story Trailer | The Game Awards 2026 (5,118,246)",
+  "ad-global": "갱신 10개 · 1위 Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal (44,295,408)",
+  "society-kr": "갱신 10개 · 1위 자꾸 건드리면 그땐 폴란드도 깡패가 되는 거야｜크랩 (940,285)",
+  "society-global": "갱신 10개 · 1위 Netanyahu ousted from power as rival forms new Israeli govt (2,035,320)",
+  "sports-kr": "갱신 10개 · 1위 20살 어린 동생에게 골을 뺏긴 호날두의 반응? (1,314,737)",
+  "sports-global": "갱신 10개 · 1위 Hala Madrid ft. Neymar, Bellingham, Haaland, Güler, Celine Dept, Ronaldo, Raphinha & Mbappé! (6,225,468)",
+  "kids-kr": "갱신 6개 · 1위 코코비 - 인기 동요・동화 (11,479,522)",
+  "kids-global": "갱신 10개 · 1위 Hmada tuber (70,713,945)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-12"
  },
  "tracked": {
-  "videos": 2251,
-  "withDaily": 2006,
-  "kidsChannels": 136
+  "videos": 2376,
+  "withDaily": 2124,
+  "kidsChannels": 137
  }
 }
