@@ -1,27 +1,27 @@
 {
- "ran": "2026-12-11T12:45:06.822Z",
- "units": 58,
+ "ran": "2026-12-11T15:00:00.547Z",
+ "units": 64,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 Official ASL Feed: The Game Awards 2026 (5,335,501)",
-  "inf-global": "갱신 10개 · 1위 Kitty saved  🌭🐱 (45,193,525)",
-  "ad-kr": "갱신 10개 · 1위 Sonic the Hedgehog 4 | Official Trailer (2027 movie) (3,775,370)",
-  "ad-global": "갱신 10개 · 1위 Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal (51,869,031)",
-  "society-kr": "갱신 10개 · 1위 자꾸 건드리면 그땐 폴란드도 깡패가 되는 거야｜크랩 (1,086,964)",
-  "society-global": "갱신 10개 · 1위 Netanyahu ousted from power as rival forms new Israeli govt (1,838,625)",
-  "sports-kr": "갱신 10개 · 1위 진짜로 세상에서 가장 기괴한 운동.. (537,417)",
-  "sports-global": "갱신 10개 · 1위 FULL REPLAY (English) : Kerala Blasters FC vs Sporting Club Delhi (1-1) | MG ISL 2026-27 (6,560,999)",
-  "kids-kr": "갱신 6개 · 1위 코코비 - 인기 동요・동화 (12,531,412)",
-  "kids-global": "갱신 10개 · 1위 Hmada tuber (74,356,295)"
+  "inf-kr": "갱신 10개 · 1위 Official ASL Feed: The Game Awards 2026 (5,364,626)",
+  "inf-global": "갱신 10개 · 1위 Kitty saved  🌭🐱 (50,588,826)",
+  "ad-kr": "갱신 10개 · 1위 The Witcher 4 - Official Story Trailer | The Game Awards 2026 (4,217,256)",
+  "ad-global": "갱신 10개 · 1위 Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal (51,390,286)",
+  "society-kr": "갱신 10개 · 1위 자꾸 건드리면 그땐 폴란드도 깡패가 되는 거야｜크랩 (987,187)",
+  "society-global": "갱신 10개 · 1위 Netanyahu ousted from power as rival forms new Israeli govt (1,911,107)",
+  "sports-kr": "갱신 10개 · 1위 20살 어린 동생에게 골을 뺏긴 호날두의 반응? (1,364,009)",
+  "sports-global": "갱신 10개 · 1위 Hala Madrid ft. Neymar, Bellingham, Haaland, Güler, Celine Dept, Ronaldo, Raphinha & Mbappé! (7,145,198)",
+  "kids-kr": "갱신 6개 · 1위 코코비 - 인기 동요・동화 (12,543,522)",
+  "kids-global": "갱신 10개 · 1위 Hmada tuber (111,186,555)"
  },
  "errors": [],
  "meta": {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "dataFrom": "2026-12-10",
-  "dataTo": "2026-12-11"
+  "dataTo": "2026-12-12"
  },
  "tracked": {
-  "videos": 2276,
-  "withDaily": 1952,
-  "kidsChannels": 133
+  "videos": 2251,
+  "withDaily": 1967,
+  "kidsChannels": 136
  }
 }
