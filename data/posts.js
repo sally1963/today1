@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-13",
+    title: "조슈아-퓨리 하이라이트와 브롤스타즈 새 영상: 12개 중 8개 목록 1위 교체",
+    summary: "12개 중 8개 목록 1위 교체: 퓨리-조슈아 넷플릭스 하이라이트 1,026만 회로 스포츠 1위, 브롤스타즈 ‘Ruby and Rey Love Story!’ 1,257만 회, 파완 싱 ‘Mor Kareja Ho’ 1,422만 회, ‘어벤져스: 둠스데이’ 관련 영상 243만 회.",
+    title_en: "Joshua v Fury highlights and a new Brawl Stars short: new No. 1s in 8 of 12 lists",
+    summary_en: "New No. 1s in 8 of 12 lists: Netflix's Fury v Joshua highlights lead sports with 10.26M views, Brawl Stars' ‘Ruby and Rey Love Story!’ 12.57M, Pawan Singh's ‘Mor Kareja Ho’ 14.22M, and an ‘Avengers: Doomsday’ clip 2.43M.",
+    url: "posts/2026-12-13.html"
+  },
+  {
     date: "2026-12-11",
     title: "레알 마드리드 4-2 승리와 ‘러브 앤 워’ 예고편: 12개 중 9개 목록 1위 교체",
     summary: "12개 중 9개 목록 1위 교체: ‘러브 앤 워’ 예고편 3,204만 회로 광고 1위, 레알 마드리드 4-2 아스널 하이라이트 182만 회, 케랄라 블래스터스 1-1 경기 영상 655만 회, Masoom Sharma ‘60 Lakh’ 1,191만 회.",
