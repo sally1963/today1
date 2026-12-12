@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-12T00:19:00.220Z",
- "units": 59,
+ "ran": "2026-12-12T02:58:24.981Z",
+ "units": 56,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 Official ASL Feed: The Game Awards 2026 (5,400,068)",
-  "inf-global": "갱신 10개 · 1위 Kitty saved  🌭🐱 (47,517,588)",
-  "ad-kr": "갱신 10개 · 1위 The Witcher 4 - Official Story Trailer | The Game Awards 2026 (5,921,711)",
-  "ad-global": "갱신 10개 · 1위 Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal (41,823,509)",
-  "society-kr": "갱신 10개 · 1위 자꾸 건드리면 그땐 폴란드도 깡패가 되는 거야｜크랩 (914,735)",
-  "society-global": "갱신 10개 · 1위 Mumbai Tak Baithak 2026 | भास्कर जाधव निलेश राणे मुंबई Tak बैठकमध्ये एकत्र #Shorts (825,216)",
-  "sports-kr": "갱신 10개 · 1위 20살 어린 동생에게 골을 뺏긴 호날두의 반응? (1,119,668)",
-  "sports-global": "갱신 10개 · 1위 Steph Was SO SHOCKED🤯🔥 #shorts (2,905,821)",
-  "kids-kr": "갱신 6개 · 1위 코코비 - 인기 동요・동화 (11,481,069)",
-  "kids-global": "갱신 10개 · 1위 Baby Shark - Pinkfong Kids’ Songs & Stories (74,769,681)"
+  "inf-kr": "갱신 10개 · 1위 대머리 이용해서 상대방 웃게 만들기 (1,682,619)",
+  "inf-global": "갱신 10개 · 1위 Funny dog#shorts #dog (52,515,286)",
+  "ad-kr": "갱신 10개 · 1위 The Witcher 4 - Official Story Trailer | The Game Awards 2026 (6,032,913)",
+  "ad-global": "갱신 10개 · 1위 Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal (41,750,142)",
+  "society-kr": "갱신 10개 · 1위 자꾸 건드리면 그땐 폴란드도 깡패가 되는 거야｜크랩 (884,345)",
+  "society-global": "갱신 10개 · 1위 #Decode | Bata से Tatra तक, भारत से Czech का पुराना नाता! | Sudhir Chaudhary | #Shorts (1,410,782)",
+  "sports-kr": "갱신 10개 · 1위 연봉 100억 벤치 vs 1억 주전 💸축구 레전드들의 선택은? (1,004,466)",
+  "sports-global": "갱신 10개 · 1위 Safety first 👌 (2,845,395)",
+  "kids-kr": "갱신 6개 · 1위 코코비 - 인기 동요・동화 (11,458,077)",
+  "kids-global": "갱신 10개 · 1위 Baby Shark - Pinkfong Kids’ Songs & Stories (74,619,946)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-12"
  },
  "tracked": {
-  "videos": 2340,
-  "withDaily": 1994,
+  "videos": 2161,
+  "withDaily": 1881,
   "kidsChannels": 137
  }
 }
