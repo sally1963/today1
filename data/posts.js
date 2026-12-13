@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-14",
+    title: "UFC 페레이라 KO와 한준호 해명 영상: 12개 중 6개 목록 1위 교체",
+    summary: "12개 중 6개 목록 1위 교체: 페레이라-파블로비치 UFC 335 영상 184만 회로 스포츠 1위, 한준호 후보자 해명 속보 44만 6천 회, 팔메이라스-선다운스 전체 경기 2,485만 회, ‘Rangbaaz: Khauf Ka Khel’ 예고편 1,550만 회.",
+    title_en: "Pereira's UFC knockout and a minister nominee's denial: new No. 1s in 6 of 12 lists",
+    summary_en: "New No. 1s in 6 of 12 lists: Pereira v Pavlovich at UFC 335 leads sports South Korea with 1.84M views, Han Jun-ho's denial 0.45M, Palmeiras v Sundowns full match 24.85M, and the ‘Rangbaaz: Khauf Ka Khel’ trailer 15.50M.",
+    url: "posts/2026-12-14.html"
+  },
+  {
     date: "2026-12-13",
     title: "조슈아-퓨리 하이라이트와 브롤스타즈 새 영상: 12개 중 8개 목록 1위 교체",
     summary: "12개 중 8개 목록 1위 교체: 퓨리-조슈아 넷플릭스 하이라이트 1,026만 회로 스포츠 1위, 브롤스타즈 ‘Ruby and Rey Love Story!’ 1,257만 회, 파완 싱 ‘Mor Kareja Ho’ 1,422만 회, ‘어벤져스: 둠스데이’ 관련 영상 243만 회.",
