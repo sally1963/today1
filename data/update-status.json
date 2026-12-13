@@ -1,24 +1,24 @@
 {
- "ran": "2026-12-13T16:23:03.863Z",
+ "ran": "2026-12-13T23:22:20.580Z",
  "music": {
   "chartDate": "2026-12-13",
   "rows": 500,
-  "prev": "2026-12-12",
+  "prev": "2026-12-13",
   "top": [
-   "1. मोर करेजा हो | Power Star #Pawan Singh  | Mor Kareja Ho | Ft. Priya Raghuwanshi | New Bhojpuri Song 30717288 YeFkmNoCztM",
-   "2. 60 Lakh (Official Video) | Masoom Sharma | Manjeet Mor, Vaishali Chaudhary | New Haryanvi Song 2026 18890110 djv0XCcB9QE",
-   "3. Shakira, Burna Boy - Dai Dai (Official Video) 5654015 fcnDmrtj6Sk"
+   "1. मोर करेजा हो | Power Star #Pawan Singh  | Mor Kareja Ho | Ft. Priya Raghuwanshi | New Bhojpuri Song 24932080 YeFkmNoCztM",
+   "2. 60 Lakh (Official Video) | Masoom Sharma | Manjeet Mor, Vaishali Chaudhary | New Haryanvi Song 2026 17757757 djv0XCcB9QE",
+   "3. Shakira, Burna Boy - Dai Dai (Official Video) 5168640 fcnDmrtj6Sk"
   ],
-  "result": "갱신: 전세계 1위 मोर करेजा हो / K팝 11곡"
+  "result": "기존보다 새 데이터 아님(그대로 둠)"
  },
  "playboard": {
-  "kr-videos": "453 294719B",
-  "kr-channels": "453 294731B"
+  "kr-videos": "200 424202B",
+  "kr-channels": "200 437465B"
  },
  "meta": {
   "updated": "2026-12-14",
   "dataFrom": "2026-12-13",
-  "dataTo": "2026-12-13"
+  "dataTo": "2026-12-14"
  },
  "errors": []
 }
