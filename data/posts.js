@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-15",
+    title: "한준호 장관 임명과 ISL 0-0 경기: 12개 중 8개 목록 1위 교체",
+    summary: "12개 중 8개 목록 1위 교체: 한준호 장관 임명 관련 영상 62만 7천 회로 사회 1위, 케랄라 블래스터스-펀자브 FC 전체 경기 870만 회, 마숨 샤르마 ‘60 Lakh’ 662만 회, 엡스타인 관련 영상 113만 회.",
+    title_en: "Han Jun-ho's appointment and a goalless ISL match: new No. 1s in 8 of 12 lists",
+    summary_en: "New No. 1s in 8 of 12 lists: a video on Han Jun-ho's appointment leads society South Korea with 0.63M views, Kerala Blasters v Punjab FC full replay 8.70M, Masoom Sharma's ‘60 Lakh’ 6.62M, and an Epstein probe video 1.13M.",
+    url: "posts/2026-12-15.html"
+  },
+  {
     date: "2026-12-14",
     title: "UFC 페레이라 KO와 한준호 해명 영상: 12개 중 6개 목록 1위 교체",
     summary: "12개 중 6개 목록 1위 교체: 페레이라-파블로비치 UFC 335 영상 184만 회로 스포츠 1위, 한준호 후보자 해명 속보 44만 6천 회, 팔메이라스-선다운스 전체 경기 2,485만 회, ‘Rangbaaz: Khauf Ka Khel’ 예고편 1,550만 회.",
