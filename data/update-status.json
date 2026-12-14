@@ -1,24 +1,24 @@
 {
- "ran": "2026-12-13T23:22:20.580Z",
+ "ran": "2026-12-14T16:55:20.862Z",
  "music": {
-  "chartDate": "2026-12-13",
+  "chartDate": "2026-12-14",
   "rows": 500,
   "prev": "2026-12-13",
   "top": [
-   "1. मोर करेजा हो | Power Star #Pawan Singh  | Mor Kareja Ho | Ft. Priya Raghuwanshi | New Bhojpuri Song 24932080 YeFkmNoCztM",
-   "2. 60 Lakh (Official Video) | Masoom Sharma | Manjeet Mor, Vaishali Chaudhary | New Haryanvi Song 2026 17757757 djv0XCcB9QE",
-   "3. Shakira, Burna Boy - Dai Dai (Official Video) 5168640 fcnDmrtj6Sk"
+   "1. 60 Lakh (Official Video) | Masoom Sharma | Manjeet Mor, Vaishali Chaudhary | New Haryanvi Song 2026 6616898 djv0XCcB9QE",
+   "2. मोर करेजा हो | Power Star #Pawan Singh  | Mor Kareja Ho | Ft. Priya Raghuwanshi | New Bhojpuri Song 5800103 YeFkmNoCztM",
+   "3. FOMO – Lyrical | Kaaka | Mega Star Chiranjeevi | Thaman S | Dhanush & Shruthi Ranjani | Bobby Kolli 4672987 xJpYNmc-lko"
   ],
-  "result": "기존보다 새 데이터 아님(그대로 둠)"
+  "result": "갱신: 전세계 1위 60 Lakh (Official Video) / K팝 10곡"
  },
  "playboard": {
-  "kr-videos": "200 424202B",
-  "kr-channels": "200 437465B"
+  "kr-videos": "453 294591B",
+  "kr-channels": "453 294603B"
  },
  "meta": {
-  "updated": "2026-12-14",
-  "dataFrom": "2026-12-13",
-  "dataTo": "2026-12-14"
+  "updated": "2026-12-15",
+  "dataFrom": "2026-12-14",
+  "dataTo": "2026-12-15"
  },
  "errors": []
 }
