@@ -1,24 +1,24 @@
 {
- "ran": "2026-12-14T23:40:02.309Z",
+ "ran": "2026-12-15T16:53:42.329Z",
  "music": {
-  "chartDate": "2026-12-14",
+  "chartDate": "2026-12-15",
   "rows": 500,
   "prev": "2026-12-14",
   "top": [
-   "1. FOMO – Lyrical | Kaaka | Mega Star Chiranjeevi | Thaman S | Dhanush & Shruthi Ranjani | Bobby Kolli 4859856 xJpYNmc-lko",
-   "2. Bro life - Lyrical | January 12 Vidudala | Venkatesh, Nandamuri Kalyan Ram|GV Prakash Kumar, Anantha 4333080 MRXhWeQGego",
-   "3. DILRUBA DILNASHEEN - Dilfek - Rito Riba | Siddhant Kaushal | Arjun & Zahabiya | Anshul Garg 3961856 Ddm7VUgw5Vw"
+   "1. Bro life - Lyrical | January 12 Vidudala | Venkatesh, Nandamuri Kalyan Ram|GV Prakash Kumar, Anantha 5415810 MRXhWeQGego",
+   "2. Vailiyaan de Sardaar (From \"Avengers: Doomsday\"/Hindi Single Version/Shashwat Sachdev) 5083981 O1RAUOLTzBc",
+   "3. श्री हनुमान चालीसा 🌺🙏| Shree Hanuman Chalisa Original Video 6B+Views🙏| GULSHAN KUMAR | HARIHARAN |8K 4429997 AETFvQonfV8"
   ],
-  "result": "기존보다 새 데이터 아님(그대로 둠)"
+  "result": "갱신: 전세계 1위 Bro life - Lyrical / K팝 11곡"
  },
  "playboard": {
-  "kr-videos": "453 294279B",
-  "kr-channels": "453 294607B"
+  "kr-videos": "453 294569B",
+  "kr-channels": "453 294579B"
  },
  "meta": {
-  "updated": "2026-12-15",
-  "dataFrom": "2026-12-14",
-  "dataTo": "2026-12-15"
+  "updated": "2026-12-16",
+  "dataFrom": "2026-12-15",
+  "dataTo": "2026-12-16"
  },
  "errors": []
 }
