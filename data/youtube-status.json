@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-15T00:30:34.490Z",
- "units": 57,
+ "ran": "2026-12-15T03:00:18.632Z",
+ "units": 55,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 '꽤 철저하다는' 남돌 턱 자라는 현상 방지법 (2,109,071)",
-  "inf-global": "갱신 10개 · 1위 DON’T CHECK THE SOUND😭😭 (34,749,403)",
-  "ad-kr": "갱신 10개 · 1위 시어머니 생신날, 큰며느리가 한 달 치 짐을 싸 왔습니다 #AI드라마 (1,077,789)",
-  "ad-global": "갱신 10개 · 1위 Rangbaaz:Khauf Ka Khel | Official Trailer | Hindi Zee 5 Original | Mohit Raina | Vijay Raaz |18 Dec (9,254,794)",
-  "society-kr": "갱신 10개 · 1위 한준호 즉각 임명하자..팀김어준 떠는 이유? (767,030)",
-  "society-global": "갱신 10개 · 1위 ABC World News Tonight with David Muir Full Broadcast - Dec. 13, 2026 (1,198,607)",
-  "sports-kr": "갱신 10개 · 1위 델리 알리가 보여주는 퍼스트 터치의 중요성 (523,535)",
-  "sports-global": "갱신 10개 · 1위 FULL REPLAY (English): Kerala Blasters FC vs Punjab FC (0-0) | MG ISL 2026-27 (8,699,957)",
-  "kids-kr": "갱신 6개 · 1위 핑크퐁 (인기 동요・동화) (19,678,012)",
-  "kids-global": "갱신 10개 · 1위 Sukhasan Ka Star (64,943,217)"
+  "inf-kr": "갱신 10개 · 1위 아내에게 숨긴 천재 아들의 정체 (2,518,429)",
+  "inf-global": "갱신 10개 · 1위 DON’T CHECK THE SOUND😭😭 (32,513,189)",
+  "ad-kr": "갱신 10개 · 1위 Doom Vs Magneto - Fight Scene | AVENGERS DOOMSDAY (2026) Movie CLIP 4K (1,560,638)",
+  "ad-global": "갱신 10개 · 1위 Rangbaaz:Khauf Ka Khel | Official Trailer | Hindi Zee 5 Original | Mohit Raina | Vijay Raaz |18 Dec (9,353,002)",
+  "society-kr": "갱신 10개 · 1위 한준호 즉각 임명하자..팀김어준 떠는 이유? (908,485)",
+  "society-global": "갱신 10개 · 1위 ABC World News Tonight with David Muir Full Broadcast - Dec. 13, 2026 (1,240,604)",
+  "sports-kr": "갱신 10개 · 1위 조상신이 도운 남자 (465,066)",
+  "sports-global": "갱신 10개 · 1위 FULL REPLAY (English): Kerala Blasters FC vs Punjab FC (0-0) | MG ISL 2026-27 (8,703,112)",
+  "kids-kr": "갱신 6개 · 1위 핑크퐁 (인기 동요・동화) (19,895,636)",
+  "kids-global": "갱신 10개 · 1위 Sukhasan Ka Star (65,661,441)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-15"
  },
  "tracked": {
-  "videos": 2218,
-  "withDaily": 1845,
+  "videos": 2111,
+  "withDaily": 1856,
   "kidsChannels": 153
  }
 }
