@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-16",
+    title: "샤룩 칸 ‘KING’ 예고편과 트럼프-모디 G20 영상: 12개 중 8개 목록 1위 교체",
+    summary: "12개 중 8개 목록 1위 교체: 샤룩 칸 ‘KING’ 공식 예고편 6,336만 회로 광고 두 목록 1위, 트럼프-모디 G20 복제 집무실 영상 273만 회, ‘Bro Life’ 542만 회, 인도-스리랑카 크리켓 쇼츠 1,034만 회.",
+    title_en: "Shah Rukh Khan's ‘KING’ trailer and Trump–Modi at the G20: new No. 1s in 8 of 12 lists",
+    summary_en: "New No. 1s in 8 of 12 lists: Shah Rukh Khan's ‘KING’ trailer leads both ads lists with 63.36M views, Trump showing Modi a replica Oval Office at the G20 2.73M, ‘Bro Life’ 5.42M, and an India–Sri Lanka cricket short 10.34M.",
+    url: "posts/2026-12-16.html"
+  },
+  {
     date: "2026-12-15",
     title: "한준호 장관 임명과 ISL 0-0 경기: 12개 중 8개 목록 1위 교체",
     summary: "12개 중 8개 목록 1위 교체: 한준호 장관 임명 관련 영상 62만 7천 회로 사회 1위, 케랄라 블래스터스-펀자브 FC 전체 경기 870만 회, 마숨 샤르마 ‘60 Lakh’ 662만 회, 엡스타인 관련 영상 113만 회.",
