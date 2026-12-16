@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-17",
+    title: "‘어벤져스: 둠스데이’ 인도 홍보곡과 G20 영상: 12개 중 7개 목록 1위 교체",
+    summary: "12개 중 7개 목록 1위 교체: ‘Vailiyaan de Sardaar’ 1,316만 회로 음악 전세계 1위, 코코멜론 9,242만 회로 키즈 전세계 1위, G20 트럼프-케이틀런 콜린스 영상 179만 회, 멜로니 편지 MBC 쇼츠 118만 회.",
+    title_en: "Marvel's India song for ‘Avengers: Doomsday’ and G20 clips: new No. 1s in 7 of 12 lists",
+    summary_en: "New No. 1s in 7 of 12 lists: ‘Vailiyaan de Sardaar’ leads music worldwide with 13.16M views, Cocomelon leads kids worldwide with 92.42M, a Trump–Kaitlan Collins G20 clip 1.79M, and an MBC News short on Meloni's letter 1.18M.",
+    url: "posts/2026-12-17.html"
+  },
+  {
     date: "2026-12-16",
     title: "샤룩 칸 ‘KING’ 예고편과 트럼프-모디 G20 영상: 12개 중 8개 목록 1위 교체",
     summary: "12개 중 8개 목록 1위 교체: 샤룩 칸 ‘KING’ 공식 예고편 6,336만 회로 광고 두 목록 1위, 트럼프-모디 G20 복제 집무실 영상 273만 회, ‘Bro Life’ 542만 회, 인도-스리랑카 크리켓 쇼츠 1,034만 회.",
