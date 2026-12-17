@@ -1,24 +1,24 @@
 {
- "ran": "2026-12-16T22:52:24.906Z",
+ "ran": "2026-12-17T15:54:49.269Z",
  "music": {
-  "chartDate": "2026-12-16",
+  "chartDate": "2026-12-17",
   "rows": 500,
   "prev": "2026-12-16",
   "top": [
-   "1. Vailiyaan de Sardaar (From \"Avengers: Doomsday\"/Hindi Single Version/Shashwat Sachdev) 11705846 O1RAUOLTzBc",
-   "2. Gabbar Singh | Hero Ki Horrorine | Govinda | Yashvardhan | Vikram Montrose | Dev Negi | Meggha Bali 7487932 9-qTjmQrDjM",
-   "3. Parichay (Official Video) Amanraj Gill | Gauhar Dhillon | New Haryanvi Song 2026 | Nav Haryanvi 4056633 yU4rV7mDBu4"
+   "1. Gabbar Singh | Hero Ki Horrorine | Govinda | Yashvardhan | Vikram Montrose | Dev Negi | Meggha Bali 8072170 9-qTjmQrDjM",
+   "2. Straight Up (Music Video) Karan Aujla | Mxrci | Aujla Szn 1 6610218 78iVnV4HU9Y",
+   "3. Stray Kids \"Irreplaceable\" M/V 6028902 yiCVIT5q3Uw"
   ],
-  "result": "기존보다 새 데이터 아님(그대로 둠)"
+  "result": "갱신: 전세계 1위 Gabbar Singh / K팝 13곡"
  },
  "playboard": {
-  "kr-videos": "200 416643B",
-  "kr-channels": "200 440945B"
+  "kr-videos": "453 294690B",
+  "kr-channels": "453 294702B"
  },
  "meta": {
-  "updated": "2026-12-17",
-  "dataFrom": "2026-12-16",
-  "dataTo": "2026-12-17"
+  "updated": "2026-12-18",
+  "dataFrom": "2026-12-17",
+  "dataTo": "2026-12-18"
  },
  "errors": []
 }
