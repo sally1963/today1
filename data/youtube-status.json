@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-17T10:03:08.920Z",
- "units": 57,
+ "ran": "2026-12-17T10:57:50.079Z",
+ "units": 58,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 아버지가 자식을 올바르게 키우는 방법 (1,954,682)",
-  "inf-global": "갱신 10개 · 1위 I Recreated Video Games in Real Life (21,874,506)",
-  "ad-kr": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (11,794,841)",
-  "ad-global": "갱신 10개 · 1위 NARNIA: THE MAGICIAN’S NEPHEW | Official New Trailer | Only in Theaters (12,571,762)",
-  "society-kr": "갱신 10개 · 1위 돌려차기 날리자 슬그머니.. 참전 용사 '크리스 박' 분노 #Shorts (MBC뉴스) (842,133)",
-  "society-global": "갱신 10개 · 1위 I LOVE HYDRO: Trump-Carney Exchange Over Green Energy Leaves G20 Room Laughing | Meloni | N18G (1,434,728)",
-  "sports-kr": "갱신 10개 · 1위 지금 해외에서 난리난 훈련 도중 하빕 시비 붙어서 야차룰(?) ㄷㄷ (758,627)",
-  "sports-global": "갱신 10개 · 1위 He did the Most SAVAGE Celebration😭🔥 #shorts (15,463,548)",
-  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (16,124,919)",
-  "kids-global": "갱신 10개 · 1위 Cocomelon - Nursery Rhymes (86,515,668)"
+  "inf-kr": "갱신 10개 · 1위 아버지가 자식을 올바르게 키우는 방법 (2,040,030)",
+  "inf-global": "갱신 10개 · 1위 I Recreated Video Games in Real Life (22,622,893)",
+  "ad-kr": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (11,859,072)",
+  "ad-global": "갱신 10개 · 1위 NARNIA: THE MAGICIAN’S NEPHEW | Official New Trailer | Only in Theaters (12,373,158)",
+  "society-kr": "갱신 10개 · 1위 돌려차기 날리자 슬그머니.. 참전 용사 '크리스 박' 분노 #Shorts (MBC뉴스) (883,599)",
+  "society-global": "갱신 10개 · 1위 I LOVE HYDRO: Trump-Carney Exchange Over Green Energy Leaves G20 Room Laughing | Meloni | N18G (1,340,544)",
+  "sports-kr": "갱신 10개 · 1위 지금 해외에서 난리난 훈련 도중 하빕 시비 붙어서 야차룰(?) ㄷㄷ (783,164)",
+  "sports-global": "갱신 10개 · 1위 He did the Most SAVAGE Celebration😭🔥 #shorts (16,057,544)",
+  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (16,753,054)",
+  "kids-global": "갱신 10개 · 1위 Cocomelon - Nursery Rhymes (89,885,823)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-17"
  },
  "tracked": {
-  "videos": 2233,
-  "withDaily": 1925,
+  "videos": 2246,
+  "withDaily": 1918,
   "kidsChannels": 164
  }
 }
