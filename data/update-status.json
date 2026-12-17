@@ -1,19 +1,19 @@
 {
- "ran": "2026-12-17T15:54:49.269Z",
+ "ran": "2026-12-17T22:50:41.443Z",
  "music": {
   "chartDate": "2026-12-17",
   "rows": 500,
-  "prev": "2026-12-16",
+  "prev": "2026-12-17",
   "top": [
-   "1. Gabbar Singh | Hero Ki Horrorine | Govinda | Yashvardhan | Vikram Montrose | Dev Negi | Meggha Bali 8072170 9-qTjmQrDjM",
-   "2. Straight Up (Music Video) Karan Aujla | Mxrci | Aujla Szn 1 6610218 78iVnV4HU9Y",
-   "3. Stray Kids \"Irreplaceable\" M/V 6028902 yiCVIT5q3Uw"
+   "1. Straight Up (Music Video) Karan Aujla | Mxrci | Aujla Szn 1 8191357 78iVnV4HU9Y",
+   "2. Stray Kids \"Irreplaceable\" M/V 8184919 yiCVIT5q3Uw",
+   "3. Gabbar Singh | Hero Ki Horrorine | Govinda | Yashvardhan | Vikram Montrose | Dev Negi | Meggha Bali 4635289 9-qTjmQrDjM"
   ],
-  "result": "갱신: 전세계 1위 Gabbar Singh / K팝 13곡"
+  "result": "기존보다 새 데이터 아님(그대로 둠)"
  },
  "playboard": {
-  "kr-videos": "453 294690B",
-  "kr-channels": "453 294702B"
+  "kr-videos": "453 294321B",
+  "kr-channels": "453 294648B"
  },
  "meta": {
   "updated": "2026-12-18",
