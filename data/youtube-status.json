@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-17T07:21:53.752Z",
- "units": 58,
+ "ran": "2026-12-17T09:06:13.844Z",
+ "units": 65,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 캡틴 우즈베키스탄 (2,138,442)",
-  "inf-global": "갱신 10개 · 1위 I Recreated Video Games in Real Life (19,223,646)",
-  "ad-kr": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (15,359,156)",
-  "ad-global": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (15,359,156)",
-  "society-kr": "갱신 10개 · 1위 [뉴스파묘] 남대문시장에서 샀다는 '영부인 팔찌', 이전 영상 다시 보니.. 어라? (820,023)",
-  "society-global": "갱신 10개 · 1위 I LOVE HYDRO: Trump-Carney Exchange Over Green Energy Leaves G20 Room Laughing | Meloni | N18G (1,734,101)",
-  "sports-kr": "갱신 10개 · 1위 안전을 위해 기술을 봉인했던 최홍만 (700,220)",
-  "sports-global": "갱신 10개 · 1위 He did the Most SAVAGE Celebration😭🔥 #shorts (15,319,214)",
-  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (15,732,921)",
-  "kids-global": "갱신 10개 · 1위 Cocomelon - Nursery Rhymes (84,412,462)"
+  "inf-kr": "갱신 10개 · 1위 캡틴 우즈베키스탄 (2,324,804)",
+  "inf-global": "갱신 10개 · 1위 I Recreated Video Games in Real Life (20,860,908)",
+  "ad-kr": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (11,848,692)",
+  "ad-global": "갱신 10개 · 1위 NARNIA: THE MAGICIAN’S NEPHEW | Official New Trailer | Only in Theaters (12,525,640)",
+  "society-kr": "갱신 10개 · 1위 돌려차기 날리자 슬그머니.. 참전 용사 '크리스 박' 분노 #Shorts (MBC뉴스) (797,472)",
+  "society-global": "갱신 10개 · 1위 I LOVE HYDRO: Trump-Carney Exchange Over Green Energy Leaves G20 Room Laughing | Meloni | N18G (1,467,492)",
+  "sports-kr": "갱신 10개 · 1위 지금 해외에서 난리난 훈련 도중 하빕 시비 붙어서 야차룰(?) ㄷㄷ (732,665)",
+  "sports-global": "갱신 10개 · 1위 He did the Most SAVAGE Celebration😭🔥 #shorts (15,367,481)",
+  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (16,766,007)",
+  "kids-global": "갱신 10개 · 1위 Cocomelon - Nursery Rhymes (89,955,320)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-17"
  },
  "tracked": {
-  "videos": 2263,
-  "withDaily": 1985,
-  "kidsChannels": 160
+  "videos": 2296,
+  "withDaily": 1992,
+  "kidsChannels": 164
  }
 }
