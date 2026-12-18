@@ -1,24 +1,24 @@
 {
- "ran": "2026-12-18T15:52:00.140Z",
+ "ran": "2026-12-18T22:52:13.347Z",
  "music": {
   "chartDate": "2026-12-18",
   "rows": 500,
-  "prev": "2026-12-17",
+  "prev": "2026-12-18",
   "top": [
-   "1. Stray Kids \"Irreplaceable\" M/V 7778758 yiCVIT5q3Uw",
-   "2. Straight Up (Music Video) Karan Aujla | Mxrci | Aujla Szn 1 6386338 78iVnV4HU9Y",
-   "3. Shakira, Burna Boy - Dai Dai (Official Video) 3892449 fcnDmrtj6Sk"
+   "1. Stray Kids \"Irreplaceable\" M/V 7540927 yiCVIT5q3Uw",
+   "2. Bro life - Lyrical | January 12 Vidudala | Venkatesh, Nandamuri Kalyan Ram|GV Prakash Kumar, Anantha 5356337 MRXhWeQGego",
+   "3. Shakira, Burna Boy - Dai Dai (Official Video) 4008107 fcnDmrtj6Sk"
   ],
-  "result": "갱신: 전세계 1위 Stray Kids \"Irreplaceable\" M/V / K팝 15곡"
+  "result": "기존보다 새 데이터 아님(그대로 둠)"
  },
  "playboard": {
-  "kr-videos": "453 294652B",
+  "kr-videos": "453 294615B",
   "kr-channels": "453 294664B"
  },
  "meta": {
   "updated": "2026-12-19",
   "dataFrom": "2026-12-18",
-  "dataTo": "2026-12-18"
+  "dataTo": "2026-12-19"
  },
  "errors": []
 }
