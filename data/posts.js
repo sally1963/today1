@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-19",
+    title: "코코멜론·웸반야마·Stray Kids가 전세계 1위로: 12개 중 8개 목록 1위 교체",
+    summary: "12개 중 8개 목록 1위 교체: Stray Kids ‘Irreplaceable’ 778만 회로 음악 전세계 1위, 코코멜론 9,574만 회로 키즈 전세계 1위, 웸반야마 쇼츠 790만 회로 스포츠 전세계 1위, 엡스타인 거부권 표결 날 ABC 저녁 뉴스 183만 회로 사회 전세계 1위.",
+    title_en: "Cocomelon, Wembanyama and Stray Kids top worldwide lists: new No. 1s in 8 of 12 lists",
+    summary_en: "New No. 1s in 8 of 12 lists: Stray Kids' ‘Irreplaceable’ leads music worldwide with 7.78M views, Cocomelon leads kids worldwide with 95.74M, a Wembanyama short leads sports worldwide with 7.90M, and ABC's evening news from the day of the Epstein veto override vote leads society worldwide with 1.83M.",
+    url: "posts/2026-12-19.html"
+  },
+  {
     date: "2026-12-18",
     title: "Stray Kids ‘Irreplaceable’과 ‘나니아’ 새 예고편: 12개 중 10개 목록 1위 교체",
     summary: "12개 중 10개 목록 1위 교체: Stray Kids ‘Irreplaceable’ 603만 회로 K팝 1위, ‘나니아: 마법사의 조카’ 새 예고편 1,237만 회로 광고 전세계 1위, 브뤼셀 멜로니-모디 악수 영상 296만 회로 사회 전세계 1위.",
