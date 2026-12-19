@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-20",
+    title: "‘KING’ 예고편·엡스타인 거부권 영상이 전세계 1위로: 12개 중 6개 목록 1위 교체",
+    summary: "12개 중 6개 목록 1위 교체: ‘KING’ 예고편 1,282만 회로 광고 전세계 1위, 엡스타인 거부권 논란 CNN 영상 219만 회로 사회 전세계 1위, Ahmad.s. Alhaj 8,393만 회로 키즈 전세계 1위, Stray Kids ‘Irreplaceable’ 732만 회로 음악 1위 유지.",
+    title_en: "‘KING’ trailer and an Epstein-veto video top worldwide lists: new No. 1s in 6 of 12 lists",
+    summary_en: "New No. 1s in 6 of 12 lists: the ‘KING’ trailer leads ads worldwide with 12.82M, a CNN video on the Epstein veto leads society worldwide with 2.19M, Ahmad.s. Alhaj leads kids worldwide with 83.93M, and Stray Kids' ‘Irreplaceable’ holds music No. 1 with 7.32M.",
+    url: "posts/2026-12-20.html"
+  },
+  {
     date: "2026-12-19",
     title: "코코멜론·웸반야마·Stray Kids가 전세계 1위로: 12개 중 8개 목록 1위 교체",
     summary: "12개 중 8개 목록 1위 교체: Stray Kids ‘Irreplaceable’ 778만 회로 음악 전세계 1위, 코코멜론 9,574만 회로 키즈 전세계 1위, 웸반야마 쇼츠 790만 회로 스포츠 전세계 1위, 엡스타인 거부권 표결 날 ABC 저녁 뉴스 183만 회로 사회 전세계 1위.",
