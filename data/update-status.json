@@ -1,24 +1,24 @@
 {
- "ran": "2026-12-19T15:47:11.566Z",
+ "ran": "2026-12-19T22:49:30.996Z",
  "music": {
   "chartDate": "2026-12-19",
   "rows": 500,
-  "prev": "2026-12-18",
+  "prev": "2026-12-19",
   "top": [
-   "1. Stray Kids \"Irreplaceable\" M/V 7318976 yiCVIT5q3Uw",
-   "2. Jaan Hai Tu Meri (Title Track) Vedang Raina | Naomika Saran | Vishal Mishra, Raj S | 12th Feb 2027 6114432 t9S8MH3PVCE",
-   "3. Bro life - Lyrical | January 12 Vidudala | Venkatesh, Nandamuri Kalyan Ram|GV Prakash Kumar, Anantha 5596722 MRXhWeQGego"
+   "1. Stray Kids \"Irreplaceable\" M/V 7019782 yiCVIT5q3Uw",
+   "2. Jaan Hai Tu Meri (Title Track) Vedang Raina | Naomika Saran | Vishal Mishra, Raj S | 12th Feb 2027 5961117 t9S8MH3PVCE",
+   "3. Shakira, Burna Boy - Dai Dai (Official Video) 4355126 fcnDmrtj6Sk"
   ],
-  "result": "갱신: 전세계 1위 Stray Kids \"Irreplaceable\" M/V / K팝 15곡"
+  "result": "기존보다 새 데이터 아님(그대로 둠)"
  },
  "playboard": {
-  "kr-videos": "453 294672B",
-  "kr-channels": "453 294684B"
+  "kr-videos": "453 294675B",
+  "kr-channels": "453 294687B"
  },
  "meta": {
   "updated": "2026-12-20",
   "dataFrom": "2026-12-19",
-  "dataTo": "2026-12-19"
+  "dataTo": "2026-12-20"
  },
  "errors": []
 }
