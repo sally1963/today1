@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-20T10:50:13.100Z",
+ "ran": "2026-12-20T11:48:50.335Z",
  "units": 56,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 제4회 핑계고 시상식ㅣEP.125 (4,718,457)",
-  "inf-global": "갱신 10개 · 1위 Guess The Flag (65,325,338)",
-  "ad-kr": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (12,320,493)",
-  "ad-global": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (12,320,493)",
-  "society-kr": "갱신 10개 · 1위 질문 하나로 대통령 받쳐 준 / 한국 기자의 배짱 #이재명 #조희대#트럼프 (1,747,664)",
+  "inf-kr": "갱신 10개 · 1위 제4회 핑계고 시상식ㅣEP.125 (5,048,528)",
+  "inf-global": "갱신 10개 · 1위 Guess The Flag (67,771,866)",
+  "ad-kr": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (12,308,435)",
+  "ad-global": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (12,308,435)",
+  "society-kr": "갱신 10개 · 1위 질문 하나로 대통령 받쳐 준 / 한국 기자의 배짱 #이재명 #조희대#트럼프 (1,700,797)",
   "society-global": "갱신 10개 · 1위 Howard Lutnick Under FIRE From Republicans AND Democrats! (6,320,316)",
-  "sports-kr": "갱신 10개 · 1위 손흥민을 대하는 동료들의 남다른 태도 (1,650,889)",
-  "sports-global": "갱신 10개 · 1위 do you make the team? 😭 #crosscountry #trackandfield #running #coach #highschoolsports (21,748,505)",
-  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (11,687,176)",
-  "kids-global": "갱신 10개 · 1위 Sukhasan Ka Star (79,269,933)"
+  "sports-kr": "갱신 10개 · 1위 손흥민을 대하는 동료들의 남다른 태도 (1,693,962)",
+  "sports-global": "갱신 10개 · 1위 do you make the team? 😭 #crosscountry #trackandfield #running #coach #highschoolsports (22,863,636)",
+  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (11,230,458)",
+  "kids-global": "갱신 10개 · 1위 Sukhasan Ka Star (76,172,178)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-20"
  },
  "tracked": {
-  "videos": 2122,
-  "withDaily": 1867,
+  "videos": 2116,
+  "withDaily": 1834,
   "kidsChannels": 181
  }
 }
