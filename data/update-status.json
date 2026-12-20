@@ -1,23 +1,23 @@
 {
- "ran": "2026-12-19T22:49:30.996Z",
+ "ran": "2026-12-20T15:51:42.068Z",
  "music": {
-  "chartDate": "2026-12-19",
+  "chartDate": "2026-12-20",
   "rows": 500,
   "prev": "2026-12-19",
   "top": [
-   "1. Stray Kids \"Irreplaceable\" M/V 7019782 yiCVIT5q3Uw",
-   "2. Jaan Hai Tu Meri (Title Track) Vedang Raina | Naomika Saran | Vishal Mishra, Raj S | 12th Feb 2027 5961117 t9S8MH3PVCE",
-   "3. Shakira, Burna Boy - Dai Dai (Official Video) 4355126 fcnDmrtj6Sk"
+   "1. Shivametthara Jangama - Dada | Lyrical Video | God of Masses | Gopichandh Malineni | Thaman 11098855 sHmiwxtzFCA",
+   "2. Stray Kids \"Irreplaceable\" M/V 4487868 yiCVIT5q3Uw",
+   "3. Shakira, Burna Boy - Dai Dai (Official Video) 4404019 fcnDmrtj6Sk"
   ],
-  "result": "기존보다 새 데이터 아님(그대로 둠)"
+  "result": "갱신: 전세계 1위 Shivametthara Jangama - Dada / K팝 13곡"
  },
  "playboard": {
-  "kr-videos": "453 294675B",
-  "kr-channels": "453 294687B"
+  "kr-videos": "453 294661B",
+  "kr-channels": "453 294673B"
  },
  "meta": {
-  "updated": "2026-12-20",
-  "dataFrom": "2026-12-19",
+  "updated": "2026-12-21",
+  "dataFrom": "2026-12-20",
   "dataTo": "2026-12-20"
  },
  "errors": []
