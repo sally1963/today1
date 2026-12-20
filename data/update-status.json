@@ -1,24 +1,24 @@
 {
- "ran": "2026-12-20T15:51:42.068Z",
+ "ran": "2026-12-20T23:00:16.215Z",
  "music": {
   "chartDate": "2026-12-20",
   "rows": 500,
-  "prev": "2026-12-19",
+  "prev": "2026-12-20",
   "top": [
-   "1. Shivametthara Jangama - Dada | Lyrical Video | God of Masses | Gopichandh Malineni | Thaman 11098855 sHmiwxtzFCA",
-   "2. Stray Kids \"Irreplaceable\" M/V 4487868 yiCVIT5q3Uw",
-   "3. Shakira, Burna Boy - Dai Dai (Official Video) 4404019 fcnDmrtj6Sk"
+   "1. Shivametthara Jangama - Dada | Lyrical Video | God of Masses | Gopichandh Malineni | Thaman 12342705 sHmiwxtzFCA",
+   "2. Shakira, Burna Boy - Dai Dai (Official Video) 5243646 fcnDmrtj6Sk",
+   "3. Xamdam Sobirov - Chupa Chupsim  / Хамдам Собиров - Чупа Чупсим / Video Klip 4716319 lcaqeadPvOc"
   ],
-  "result": "갱신: 전세계 1위 Shivametthara Jangama - Dada / K팝 13곡"
+  "result": "기존보다 새 데이터 아님(그대로 둠)"
  },
  "playboard": {
-  "kr-videos": "453 294661B",
-  "kr-channels": "453 294673B"
+  "kr-videos": "200 422389B",
+  "kr-channels": "200 440696B"
  },
  "meta": {
   "updated": "2026-12-21",
   "dataFrom": "2026-12-20",
-  "dataTo": "2026-12-20"
+  "dataTo": "2026-12-21"
  },
  "errors": []
 }
