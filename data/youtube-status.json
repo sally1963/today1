@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-20T21:59:41.121Z",
- "units": 59,
+ "ran": "2026-12-20T22:58:57.757Z",
+ "units": 57,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 제4회 핑계고 시상식ㅣEP.125 (9,222,961)",
-  "inf-global": "갱신 10개 · 1위 Guess The Flag (133,261,080)",
-  "ad-kr": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (9,053,655)",
-  "ad-global": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (9,053,655)",
-  "society-kr": "갱신 10개 · 1위 질문 하나로 대통령 받쳐 준 / 한국 기자의 배짱 #이재명 #조희대#트럼프 (893,180)",
-  "society-global": "갱신 10개 · 1위 முல்லை நகரில் நிரந்தர வீடுகள் ஒதுக்க முதலமைச்சர் உத்தரவு (2,545,211)",
-  "sports-kr": "갱신 10개 · 1위 UFC가 주목한 신예 파이터의 압도적인 재능 #UFC #격투기 #shorts (573,683)",
-  "sports-global": "갱신 10개 · 1위 do you make the team? 😭 #crosscountry #trackandfield #running #coach #highschoolsports (55,558,672)",
-  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (11,734,756)",
-  "kids-global": "갱신 10개 · 1위 Cocomelon - Nursery Rhymes (92,048,749)"
+  "inf-kr": "갱신 10개 · 1위 제4회 핑계고 시상식ㅣEP.125 (9,313,701)",
+  "inf-global": "갱신 10개 · 1위 Guess The Flag (128,954,806)",
+  "ad-kr": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (8,733,036)",
+  "ad-global": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (8,733,036)",
+  "society-kr": "갱신 10개 · 1위 질문 하나로 대통령 받쳐 준 / 한국 기자의 배짱 #이재명 #조희대#트럼프 (863,120)",
+  "society-global": "갱신 10개 · 1위 முல்லை நகரில் நிரந்தர வீடுகள் ஒதுக்க முதலமைச்சர் உத்தரவு (2,552,227)",
+  "sports-kr": "갱신 10개 · 1위 UFC가 주목한 신예 파이터의 압도적인 재능 #UFC #격투기 #shorts (578,632)",
+  "sports-global": "갱신 10개 · 1위 do you make the team? 😭 #crosscountry #trackandfield #running #coach #highschoolsports (53,646,572)",
+  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (11,255,516)",
+  "kids-global": "갱신 10개 · 1위 Cocomelon - Nursery Rhymes (88,289,542)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-21"
  },
  "tracked": {
-  "videos": 2265,
-  "withDaily": 2021,
+  "videos": 2202,
+  "withDaily": 1957,
   "kidsChannels": 180
  }
 }
