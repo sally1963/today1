@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-21",
+    title: "MrBeast ‘Guess The Flag’ 1억 2,895만 회·‘핑계고 시상식’ 931만 회: 12개 중 7개 목록 1위 교체",
+    summary: "12개 중 7개 목록 1위 교체: MrBeast ‘Guess The Flag’ 1억 2,895만 회로 인플루언서 전세계 1위, ‘제4회 핑계고 시상식’ 931만 회로 인플루언서 South Korea 1위, 텔루구 영화 ‘Dada’ 노래 1,110만 회로 음악 전세계 1위, 코코멜론 8,829만 회로 키즈 전세계 1위.",
+    title_en: "MrBeast's ‘Guess The Flag’ hits 128.95M and the ‘Pinggyego Awards’ 9.31M: new No. 1s in 7 of 12 lists",
+    summary_en: "New No. 1s in 7 of 12 lists: MrBeast's ‘Guess The Flag’ leads influencers worldwide with 128.95M, the ‘4th Pinggyego Awards’ leads influencers South Korea with 9.31M, a song from the Telugu film ‘Dada’ leads music worldwide with 11.10M, and Cocomelon leads kids worldwide with 88.29M.",
+    url: "posts/2026-12-21.html"
+  },
+  {
     date: "2026-12-20",
     title: "‘KING’ 예고편·엡스타인 거부권 영상이 전세계 1위로: 12개 중 6개 목록 1위 교체",
     summary: "12개 중 6개 목록 1위 교체: ‘KING’ 예고편 1,282만 회로 광고 전세계 1위, 엡스타인 거부권 논란 CNN 영상 219만 회로 사회 전세계 1위, Ahmad.s. Alhaj 8,393만 회로 키즈 전세계 1위, Stray Kids ‘Irreplaceable’ 732만 회로 음악 1위 유지.",
