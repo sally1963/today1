@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-21T17:56:42.702Z",
- "units": 54,
+ "ran": "2026-12-21T19:08:45.433Z",
+ "units": 55,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 제4회 핑계고 시상식ㅣEP.125 (6,697,512)",
-  "inf-global": "갱신 10개 · 1위 Guess The Flag (55,898,583)",
-  "ad-kr": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (3,296,982)",
-  "ad-global": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (3,296,982)",
-  "society-kr": "갱신 10개 · 1위 ●12월 21일 월요일 [LIVE] - 뉴스(곽수산,김준형,김희교,조용근,주진우,김대호,정필승,이택수),특집(장준영,태미),특집(박상인,김상조,조셉) (943,963)",
-  "society-global": "갱신 10개 · 1위 CM రేవంత్ ఇంటిని ముట్టడించిన BRS మహిళా |  BRS Women Leaders Protest At CM Revanth Reddy’s Residence (821,032)",
-  "sports-kr": "갱신 10개 · 1위 손흥민을 대하는 동료들의 남다른 태도 (629,340)",
-  "sports-global": "갱신 10개 · 1위 do you make the team? 😭 #crosscountry #trackandfield #running #coach #highschoolsports (21,587,407)",
-  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (10,153,000)",
-  "kids-global": "갱신 10개 · 1위 Ahmad.s. Alhaj (82,013,442)"
+  "inf-kr": "갱신 10개 · 1위 제4회 핑계고 시상식ㅣEP.125 (6,038,267)",
+  "inf-global": "갱신 10개 · 1위 Guess The Flag (40,378,830)",
+  "ad-kr": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (2,920,875)",
+  "ad-global": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (2,920,875)",
+  "society-kr": "갱신 10개 · 1위 ●12월 21일 월요일 [LIVE] - 뉴스(곽수산,김준형,김희교,조용근,주진우,김대호,정필승,이택수),특집(장준영,태미),특집(박상인,김상조,조셉) (954,575)",
+  "society-global": "갱신 10개 · 1위 जब जीतू पटवारी ने Rahul Gandhi को फोन लगाया | #shorts #rahulgandhi #viral (767,316)",
+  "sports-kr": "갱신 10개 · 1위 손흥민을 대하는 동료들의 남다른 태도 (576,582)",
+  "sports-global": "갱신 10개 · 1위 do you make the team? 😭 #crosscountry #trackandfield #running #coach #highschoolsports (14,014,633)",
+  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (10,396,042)",
+  "kids-global": "갱신 10개 · 1위 Ahmad.s. Alhaj (83,976,674)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-22"
  },
  "tracked": {
-  "videos": 2041,
-  "withDaily": 1815,
+  "videos": 2146,
+  "withDaily": 1918,
   "kidsChannels": 189
  }
 }
