@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-22",
+    title: "Jasmin and James 쇼츠 3,581만 회·넷플릭스 ‘Pushpak Vimaan’ 예고편 281만 회: 12개 중 7개 목록 1위 교체",
+    summary: "12개 중 7개 목록 1위 교체: Jasmin and James ‘FAIL!’ 쇼츠 3,581만 회로 인플루언서 전세계 1위, Ahmad.s. Alhaj 8,453만 회로 키즈 전세계 1위, 함담 소비로프 ‘Chupa Chupsim’ 482만 회로 음악 전세계 1위, 넷플릭스 ‘Pushpak Vimaan’ 예고편 281만 회로 광고 전세계 1위.",
+    title_en: "Jasmin and James' short hits 35.81M and Netflix's ‘Pushpak Vimaan’ trailer 2.81M: new No. 1s in 7 of 12 lists",
+    summary_en: "New No. 1s in 7 of 12 lists: Jasmin and James' ‘FAIL!’ short leads influencers worldwide with 35.81M, Ahmad.s. Alhaj leads kids worldwide with 84.53M, Xamdam Sobirov's ‘Chupa Chupsim’ leads music worldwide with 4.82M, and Netflix's ‘Pushpak Vimaan’ trailer leads ads worldwide with 2.81M.",
+    url: "posts/2026-12-22.html"
+  },
+  {
     date: "2026-12-21",
     title: "MrBeast ‘Guess The Flag’ 1억 2,895만 회·‘핑계고 시상식’ 931만 회: 12개 중 7개 목록 1위 교체",
     summary: "12개 중 7개 목록 1위 교체: MrBeast ‘Guess The Flag’ 1억 2,895만 회로 인플루언서 전세계 1위, ‘제4회 핑계고 시상식’ 931만 회로 인플루언서 South Korea 1위, 텔루구 영화 ‘Dada’ 노래 1,110만 회로 음악 전세계 1위, 코코멜론 8,829만 회로 키즈 전세계 1위.",

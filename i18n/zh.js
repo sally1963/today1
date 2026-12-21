@@ -448,6 +448,8 @@
 "仅统计进入 YouTube 官方「热门」榜的视频,每2小时记录一次观看次数,按最近24小时的增量排名。不含 Instagram Reels 和 TikTok。第1名变化的原因：美国众议院于12月17日以压倒性票数推翻了特朗普总统对爱泼斯坦文件公开法案的否决（来源：Roll Call、OPB）。",
 "仅统计进入 YouTube 官方「热门」榜的视频,每2小时记录一次观看次数,按最近24小时的增量排名。不含 Instagram Reels 和 TikTok。第1名变化的原因：MrBeast 上传了一段兼为《Beast Games》第3季宣传的视频，世界各国各派一人，看国旗猜国名一决高下(来源：KongchangAI)。",
 "仅统计进入 YouTube 官方「热门」榜的视频,每2小时记录一次观看次数,按最近24小时的增量排名。不含 Instagram Reels 和 TikTok。第1名变化的原因：YouTube 频道「뜬뜬」于12月20日公开了约3小时的「第4届 핑계고 颁奖典礼」，大奖由演员尹京浩获得(来源：Star News、My Daily)。",
-"第1名变化的原因：制作方宣布，巴拉克里希纳主演的泰卢固语电影《Dada》(预定12月24日上映)的歌曲《Shivametthara Jangama》将于12月19日下午(印度时间)公开(来源：Telugu Rise)。"
+"第1名变化的原因：制作方宣布，巴拉克里希纳主演的泰卢固语电影《Dada》(预定12月24日上映)的歌曲《Shivametthara Jangama》将于12月19日下午(印度时间)公开(来源：Telugu Rise)。",
+"第1名变化的原因：这是乌兹别克斯坦歌手 Xamdam Sobirov 的《Chupa Chupsim》音乐视频；当地媒体 Kursiv 于12月15日报道，他的两首乌兹别克语歌曲进入了 YouTube 全球前10名(来源：Kursiv Uzbekistan)。",
+"仅统计进入 YouTube 官方「热门」榜的视频,每2小时记录一次观看次数,按最近24小时的增量排名。不含 Instagram Reels 和 TikTok。第1名变化的原因：Netflix 印度的犯罪喜剧剧集《Pushpak Vimaan》预定于2027年1月6日上线，制作方已于12月14日公布上线日期和预告(来源：Outlook India、The Week)。"
 ]
 };
