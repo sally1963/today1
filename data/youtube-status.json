@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-22T22:52:53.530Z",
- "units": 61,
+ "ran": "2026-12-22T23:50:50.563Z",
+ "units": 67,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 [EN] 제4회 핑계고 시상식ㅣEP.125 (3,548,444)",
-  "inf-global": "갱신 10개 · 1위 Guess The Flag (50,783,867)",
-  "ad-kr": "갱신 10개 · 1위 『チェンソーマン 刺客篇』ティザーPV③／Chainsaw Man –  Assassins Arc Official Trailer 3 (1,599,961)",
-  "ad-global": "갱신 10개 · 1위 The Legend of Zelda – Official Trailer (7,904,837)",
-  "society-kr": "갱신 10개 · 1위 김어준의 겸손은힘들다 뉴스공장 2026년 12월 22일 화요일 [김우석, 주식아가방, 홍사훈X주진우X노종면X이광철, 박태웅X김덕진X김예니, 겸손공장(파인라이너·롤러볼, 겹)] (1,108,240)",
-  "society-global": "갱신 10개 · 1위 🏏 Vaibhav Suryavanshi speaks about the legendary Sunil Gavaskar (2,202,880)",
-  "sports-kr": "갱신 10개 · 1위 괜히 두산이 산게 아님 ㄷㄷ 대기만성형 포수 박동원 (1,268,851)",
-  "sports-global": "갱신 10개 · 1위 Barcelona vs Real Sociedad. Vinicius, Jude & Mbappe can't enjoy a beer. Real Madrid (6,937,167)",
-  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (9,320,550)",
-  "kids-global": "갱신 10개 · 1위 Ahmad.s. Alhaj (74,677,310)"
+  "inf-kr": "갱신 10개 · 1위 #komedi 😳👏 (26,798,761)",
+  "inf-global": "갱신 10개 · 1위 Guess The Flag (49,659,909)",
+  "ad-kr": "갱신 10개 · 1위 『チェンソーマン 刺客篇』ティザーPV③／Chainsaw Man –  Assassins Arc Official Trailer 3 (1,575,663)",
+  "ad-global": "갱신 10개 · 1위 The Legend of Zelda – Official Trailer (8,468,878)",
+  "society-kr": "갱신 10개 · 1위 김어준의 겸손은힘들다 뉴스공장 2026년 12월 22일 화요일 [김우석, 주식아가방, 홍사훈X주진우X노종면X이광철, 박태웅X김덕진X김예니, 겸손공장(파인라이너·롤러볼, 겹)] (1,115,081)",
+  "society-global": "갱신 10개 · 1위 🏏 Vaibhav Suryavanshi speaks about the legendary Sunil Gavaskar (2,146,555)",
+  "sports-kr": "갱신 10개 · 1위 괜히 두산이 산게 아님 ㄷㄷ 대기만성형 포수 박동원 (1,302,372)",
+  "sports-global": "갱신 10개 · 1위 Barcelona vs Real Sociedad. Vinicius, Jude & Mbappe can't enjoy a beer. Real Madrid (7,133,180)",
+  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (8,959,502)",
+  "kids-global": "갱신 10개 · 1위 Bodi بودي (132,481,671)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-23"
  },
  "tracked": {
-  "videos": 2396,
-  "withDaily": 2081,
-  "kidsChannels": 197
+  "videos": 2336,
+  "withDaily": 2049,
+  "kidsChannels": 198
  }
 }
