@@ -450,6 +450,11 @@
 "仅统计进入 YouTube 官方「热门」榜的视频,每2小时记录一次观看次数,按最近24小时的增量排名。不含 Instagram Reels 和 TikTok。第1名变化的原因：YouTube 频道「뜬뜬」于12月20日公开了约3小时的「第4届 핑계고 颁奖典礼」，大奖由演员尹京浩获得(来源：Star News、My Daily)。",
 "第1名变化的原因：制作方宣布，巴拉克里希纳主演的泰卢固语电影《Dada》(预定12月24日上映)的歌曲《Shivametthara Jangama》将于12月19日下午(印度时间)公开(来源：Telugu Rise)。",
 "第1名变化的原因：这是乌兹别克斯坦歌手 Xamdam Sobirov 的《Chupa Chupsim》音乐视频；当地媒体 Kursiv 于12月15日报道，他的两首乌兹别克语歌曲进入了 YouTube 全球前10名(来源：Kursiv Uzbekistan)。",
-"仅统计进入 YouTube 官方「热门」榜的视频,每2小时记录一次观看次数,按最近24小时的增量排名。不含 Instagram Reels 和 TikTok。第1名变化的原因：Netflix 印度的犯罪喜剧剧集《Pushpak Vimaan》预定于2027年1月6日上线，制作方已于12月14日公布上线日期和预告(来源：Outlook India、The Week)。"
+"仅统计进入 YouTube 官方「热门」榜的视频,每2小时记录一次观看次数,按最近24小时的增量排名。不含 Instagram Reels 和 TikTok。第1名变化的原因：Netflix 印度的犯罪喜剧剧集《Pushpak Vimaan》预定于2027年1月6日上线，制作方已于12月14日公布上线日期和预告(来源：Outlook India、The Week)。",
+"第1名变化的原因：罗希特·谢蒂执导的印度电影《Golmaal 5》(预定2027年1月8日上映)的主题曲于12月22日通过 T-Series 发布(来源：Sacnilk)。",
+"仅统计进入 YouTube 官方「热门」榜的视频,每2小时记录一次观看次数,按最近24小时的增量排名。不含 Instagram Reels 和 TikTok。第1名变化的原因：任天堂于12月22日在“任天堂直面会”上公开了真人电影《塞尔达传说》的正式预告和新增演员，影片预定2027年4月底上映(来源：任天堂新闻稿)。",
+"仅统计进入 YouTube 官方「热门」榜的视频,每2小时记录一次观看次数,按最近24小时的增量排名。不含 Instagram Reels 和 TikTok。第1名变化的原因：MAPPA 于12月19日公开了电视动画《电锯人 刺客篇》的第三支预告，宣布2027年夏季开播(来源：Anime News Network、AniTrendz)。",
+"仅统计进入 YouTube 官方「热门」榜的视频,每2小时记录一次观看次数,按最近24小时的增量排名。不含 Instagram Reels 和 TikTok。第1名变化的原因：巴塞罗那12月19日在西甲主场3-0击败皇家社会，第1名视频把这场结果和皇家马德里球员联系起来制作(来源：ESPN)。",
+"仅统计进入 YouTube 官方「热门」榜的视频,每2小时记录一次观看次数,按最近24小时的增量排名。不含 Instagram Reels 和 TikTok。第1名变化的原因：斗山熊队于12月21日与自由球员捕手朴东原签下4年最高50亿韩元的合同(来源：News1)。"
 ]
 };

@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-23",
+    title: "닌텐도 ‘젤다의 전설’ 예고편 790만 회·‘Golmaal 5’ 타이틀곡 528만 회: 12개 중 9개 목록 1위 교체",
+    summary: "12개 중 9개 목록 1위 교체: 닌텐도 실사 영화 ‘젤다의 전설’ 예고편 790만 회로 광고 전세계 1위, ‘Golmaal 5’ 타이틀곡 528만 회로 음악 전세계 1위, MrBeast ‘Guess The Flag’ 5,078만 회로 인플루언서 전세계 1위 복귀, 박동원 두산 이적 영상 127만 회로 스포츠 South Korea 1위.",
+    title_en: "Nintendo's ‘Legend of Zelda’ trailer hits 7.90M and ‘Golmaal 5’ title track 5.28M: new No. 1s in 9 of 12 lists",
+    summary_en: "New No. 1s in 9 of 12 lists: Nintendo's live-action ‘Legend of Zelda’ trailer leads ads worldwide with 7.90M, the ‘Golmaal 5’ title track leads music worldwide with 5.28M, MrBeast's ‘Guess The Flag’ is back on top of influencers worldwide with 50.78M, and a video on Park Dong-won's move to Doosan leads sports South Korea with 1.27M.",
+    url: "posts/2026-12-23.html"
+  },
+  {
     date: "2026-12-22",
     title: "Jasmin and James 쇼츠 3,581만 회·넷플릭스 ‘Pushpak Vimaan’ 예고편 281만 회: 12개 중 7개 목록 1위 교체",
     summary: "12개 중 7개 목록 1위 교체: Jasmin and James ‘FAIL!’ 쇼츠 3,581만 회로 인플루언서 전세계 1위, Ahmad.s. Alhaj 8,453만 회로 키즈 전세계 1위, 함담 소비로프 ‘Chupa Chupsim’ 482만 회로 음악 전세계 1위, 넷플릭스 ‘Pushpak Vimaan’ 예고편 281만 회로 광고 전세계 1위.",
