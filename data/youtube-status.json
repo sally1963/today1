@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-22T07:30:23.984Z",
+ "ran": "2026-12-22T09:06:07.598Z",
  "units": 56,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 제4회 핑계고 시상식ㅣEP.125 (4,953,308)",
-  "inf-global": "갱신 10개 · 1위 Guess The Flag (40,572,780)",
-  "ad-kr": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (2,780,761)",
-  "ad-global": "갱신 10개 · 1위 Dada Release Trailer | NBK | Kajal Aggarwal | Manchu Manoj | Gopichandh Malineni | Thaman (3,845,922)",
-  "society-kr": "갱신 10개 · 1위 김어준의 겸손은힘들다 뉴스공장 2026년 12월 22일 화요일 [김우석, 주식아가방, 홍사훈X주진우X노종면X이광철, 박태웅X김덕진X김예니, 겸손공장(파인라이너·롤러볼, 겹)] (979,057)",
-  "society-global": "갱신 10개 · 1위 Something Is WRONG With This Winter Storm... (925,765)",
-  "sports-kr": "갱신 10개 · 1위 호날두의 실패를 포착한 박지성!? (1,755,095)",
-  "sports-global": "갱신 10개 · 1위 do you make the team? 😭 #crosscountry #trackandfield #running #coach #highschoolsports (6,488,137)",
-  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (9,259,528)",
-  "kids-global": "갱신 10개 · 1위 Ahmad.s. Alhaj (74,528,853)"
+  "inf-kr": "갱신 10개 · 1위 [EN] 제4회 핑계고 시상식ㅣEP.125 (4,748,804)",
+  "inf-global": "갱신 10개 · 1위 Guess The Flag (42,034,741)",
+  "ad-kr": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (2,727,994)",
+  "ad-global": "갱신 10개 · 1위 Dada Release Trailer | NBK | Kajal Aggarwal | Manchu Manoj | Gopichandh Malineni | Thaman (4,154,966)",
+  "society-kr": "갱신 10개 · 1위 김어준의 겸손은힘들다 뉴스공장 2026년 12월 22일 화요일 [김우석, 주식아가방, 홍사훈X주진우X노종면X이광철, 박태웅X김덕진X김예니, 겸손공장(파인라이너·롤러볼, 겹)] (1,007,355)",
+  "society-global": "갱신 10개 · 1위 Something Is WRONG With This Winter Storm... (937,363)",
+  "sports-kr": "갱신 10개 · 1위 호날두의 실패를 포착한 박지성!? (1,936,179)",
+  "sports-global": "갱신 10개 · 1위 do you make the team? 😭 #crosscountry #trackandfield #running #coach #highschoolsports (6,084,131)",
+  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (9,270,069)",
+  "kids-global": "갱신 10개 · 1위 Ahmad.s. Alhaj (74,613,694)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-22"
  },
  "tracked": {
-  "videos": 2160,
-  "withDaily": 1871,
+  "videos": 2167,
+  "withDaily": 1854,
   "kidsChannels": 195
  }
 }
