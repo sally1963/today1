@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-22T05:08:19.259Z",
+ "ran": "2026-12-22T06:02:11.685Z",
  "units": 56,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 제4회 핑계고 시상식ㅣEP.125 (4,962,217)",
-  "inf-global": "갱신 10개 · 1위 Guess The Flag (36,583,036)",
-  "ad-kr": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (2,687,197)",
-  "ad-global": "갱신 10개 · 1위 Pushpak Vimaan | Official Trailer | Jaideep Ahlawat, Abhishek Banerjee, Barun Sobti | Netflix (3,491,721)",
-  "society-kr": "갱신 10개 · 1위 ●12월 21일 월요일 [LIVE] - 뉴스(곽수산,김준형,김희교,조용근,주진우,김대호,정필승,이택수),특집(장준영,태미),특집(박상인,김상조,조셉) (1,016,952)",
-  "society-global": "갱신 10개 · 1위 Something Is WRONG With This Winter Storm... (884,228)",
-  "sports-kr": "갱신 10개 · 1위 손흥민을 대하는 동료들의 남다른 태도 (522,490)",
-  "sports-global": "갱신 10개 · 1위 When Players Protect their Teammates 🤯 (7,534,539)",
-  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (8,839,761)",
-  "kids-global": "갱신 10개 · 1위 Ahmad.s. Alhaj (71,150,200)"
+  "inf-kr": "갱신 10개 · 1위 제4회 핑계고 시상식ㅣEP.125 (4,988,456)",
+  "inf-global": "갱신 10개 · 1위 Guess The Flag (39,845,457)",
+  "ad-kr": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (2,865,809)",
+  "ad-global": "갱신 10개 · 1위 Pushpak Vimaan | Official Trailer | Jaideep Ahlawat, Abhishek Banerjee, Barun Sobti | Netflix (3,595,376)",
+  "society-kr": "갱신 10개 · 1위 김어준의 겸손은힘들다 뉴스공장 2026년 12월 22일 화요일 [김우석, 주식아가방, 홍사훈X주진우X노종면X이광철, 박태웅X김덕진X김예니, 겸손공장(파인라이너·롤러볼, 겹)] (936,436)",
+  "society-global": "갱신 10개 · 1위 Something Is WRONG With This Winter Storm... (899,674)",
+  "sports-kr": "갱신 10개 · 1위 호날두의 실패를 포착한 박지성!? (1,573,414)",
+  "sports-global": "갱신 10개 · 1위 When Players Protect their Teammates 🤯 (7,573,398)",
+  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (9,869,855)",
+  "kids-global": "갱신 10개 · 1위 Ahmad.s. Alhaj (79,441,303)"
  },
  "errors": [],
  "meta": {
@@ -20,7 +20,7 @@
   "dataTo": "2026-12-22"
  },
  "tracked": {
-  "videos": 2145,
+  "videos": 2134,
   "withDaily": 1845,
   "kidsChannels": 195
  }
