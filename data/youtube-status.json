@@ -1,27 +1,27 @@
 {
- "ran": "2026-12-22T15:05:04.044Z",
- "units": 57,
+ "ran": "2026-12-22T16:03:28.030Z",
+ "units": 56,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 [EN] 제4회 핑계고 시상식ㅣEP.125 (3,613,345)",
-  "inf-global": "갱신 10개 · 1위 Guess The Flag (45,607,243)",
-  "ad-kr": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (1,802,378)",
-  "ad-global": "갱신 10개 · 1위 Pushpak Vimaan | Official Trailer | Jaideep Ahlawat, Abhishek Banerjee, Barun Sobti | Netflix (5,050,458)",
-  "society-kr": "갱신 10개 · 1위 김어준의 겸손은힘들다 뉴스공장 2026년 12월 22일 화요일 [김우석, 주식아가방, 홍사훈X주진우X노종면X이광철, 박태웅X김덕진X김예니, 겸손공장(파인라이너·롤러볼, 겹)] (1,081,263)",
-  "society-global": "갱신 10개 · 1위 Today Breaking News ! आज 22 दिसंबर 2026 के मुख्य समाचार बड़ी खबरें, PM Modi, UP, Bihar, Delhi, SBI (1,019,555)",
-  "sports-kr": "갱신 10개 · 1위 괜히 두산이 산게 아님 ㄷㄷ 대기만성형 포수 박동원 (721,245)",
-  "sports-global": "갱신 10개 · 1위 Cucurella Forgot Who Traoré Is 🫪💀 (7,123,344)",
-  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (9,325,792)",
-  "kids-global": "갱신 10개 · 1위 Ahmad.s. Alhaj (74,719,311)"
+  "inf-kr": "갱신 10개 · 1위 [EN] 제4회 핑계고 시상식ㅣEP.125 (3,732,989)",
+  "inf-global": "갱신 10개 · 1위 Guess The Flag (47,471,875)",
+  "ad-kr": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (1,850,166)",
+  "ad-global": "갱신 10개 · 1위 The Exorcist: Martyrs | Official Trailer 2 (5,686,196)",
+  "society-kr": "갱신 10개 · 1위 김어준의 겸손은힘들다 뉴스공장 2026년 12월 22일 화요일 [김우석, 주식아가방, 홍사훈X주진우X노종면X이광철, 박태웅X김덕진X김예니, 겸손공장(파인라이너·롤러볼, 겹)] (1,092,307)",
+  "society-global": "갱신 10개 · 1위 🏏 Vaibhav Suryavanshi speaks about the legendary Sunil Gavaskar (1,630,068)",
+  "sports-kr": "갱신 10개 · 1위 괜히 두산이 산게 아님 ㄷㄷ 대기만성형 포수 박동원 (906,771)",
+  "sports-global": "갱신 10개 · 1위 Cucurella Forgot Who Traoré Is 🫪💀 (8,029,358)",
+  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (8,961,654)",
+  "kids-global": "갱신 10개 · 1위 Ahmad.s. Alhaj (71,801,792)"
  },
  "errors": [],
  "meta": {
   "updated": "2026-12-23",
-  "dataFrom": "2026-12-21",
+  "dataFrom": "2026-12-22",
   "dataTo": "2026-12-23"
  },
  "tracked": {
-  "videos": 2183,
-  "withDaily": 1846,
+  "videos": 2145,
+  "withDaily": 1897,
   "kidsChannels": 196
  }
 }
