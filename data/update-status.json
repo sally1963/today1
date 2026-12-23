@@ -1,24 +1,24 @@
 {
- "ran": "2026-12-22T22:53:26.584Z",
+ "ran": "2026-12-23T16:00:34.219Z",
  "music": {
-  "chartDate": "2026-12-22",
+  "chartDate": "2026-12-23",
   "rows": 500,
   "prev": "2026-12-22",
   "top": [
-   "1. Golmaal 5 (Title Track) | Ajay, Akshay, Arshad, Tusshar, Kunal, Shreyas, Sharman | Rohit Shetty 12215497 SiHZmWLdsEw",
-   "2. श्री हनुमान चालीसा 🌺🙏| Shree Hanuman Chalisa Original Video 6B+Views🙏| GULSHAN KUMAR | HARIHARAN |8K 4777900 AETFvQonfV8",
-   "3. Parichay (Official Video) Amanraj Gill | Gauhar Dhillon | New Haryanvi Song 2026 | Nav Haryanvi 4448916 yU4rV7mDBu4"
+   "1. Golmaal 5 (Title Track) | Ajay, Akshay, Arshad, Tusshar, Kunal, Shreyas, Sharman | Rohit Shetty 11241440 SiHZmWLdsEw",
+   "2. Shakira, Burna Boy - Dai Dai (Official Video) 4643925 fcnDmrtj6Sk",
+   "3. Xamdam Sobirov - Chupa Chupsim  / Хамдам Собиров - Чупа Чупсим / Video Klip 4136066 lcaqeadPvOc"
   ],
-  "result": "기존보다 새 데이터 아님(그대로 둠)"
+  "result": "갱신: 전세계 1위 Golmaal 5 (Title Track) / K팝 15곡"
  },
  "playboard": {
-  "kr-videos": "453 294656B",
-  "kr-channels": "453 294668B"
+  "kr-videos": "453 294612B",
+  "kr-channels": "453 294624B"
  },
  "meta": {
-  "updated": "2026-12-23",
-  "dataFrom": "2026-12-22",
-  "dataTo": "2026-12-23"
+  "updated": "2026-12-24",
+  "dataFrom": "2026-12-23",
+  "dataTo": "2026-12-24"
  },
  "errors": []
 }
