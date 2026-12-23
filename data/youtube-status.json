@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-23T16:03:49.958Z",
- "units": 56,
+ "ran": "2026-12-23T17:05:16.097Z",
+ "units": 55,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 #komedi 😳👏 (8,457,129)",
-  "inf-global": "갱신 10개 · 1위 #funny #duet #comedy #christmas (31,228,650)",
-  "ad-kr": "갱신 10개 · 1위 Hollow Knight: Silksong - Steelslayer Teaser (2,855,568)",
-  "ad-global": "갱신 10개 · 1위 THE LEGEND OF ZELDA - Official Movie Trailer | In Theatres April 30, 2027 (4K) (9,692,264)",
-  "society-kr": "갱신 10개 · 1위 김어준의 겸손은힘들다 뉴스공장 2026년 12월 23일 수요일 [김태양, 백년위원회, 주진우X박주민X봉지욱X이광철, 청년위원회, 영화공장] (1,038,824)",
-  "society-global": "갱신 10개 · 1위 🏏 Vaibhav Suryavanshi speaks about the legendary Sunil Gavaskar (1,903,639)",
-  "sports-kr": "갱신 10개 · 1위 호날두의 실패를 포착한 박지성!? (1,166,220)",
-  "sports-global": "갱신 10개 · 1위 Human Tree⁉️🎄 (11,653,133)",
-  "kids-kr": "갱신 6개 · 1위 핑크퐁 (인기 동요・동화) (10,202,519)",
-  "kids-global": "갱신 10개 · 1위 Bodi بودي (124,333,830)"
+  "inf-kr": "갱신 10개 · 1위 #komedi 😳👏 (7,162,144)",
+  "inf-global": "갱신 10개 · 1위 #funny #duet #comedy #christmas (32,071,365)",
+  "ad-kr": "갱신 10개 · 1위 Hollow Knight: Silksong - Steelslayer Teaser (3,081,130)",
+  "ad-global": "갱신 10개 · 1위 THE LEGEND OF ZELDA - Official Movie Trailer | In Theatres April 30, 2027 (4K) (9,563,153)",
+  "society-kr": "갱신 10개 · 1위 김어준의 겸손은힘들다 뉴스공장 2026년 12월 23일 수요일 [김태양, 백년위원회, 주진우X박주민X봉지욱X이광철, 청년위원회, 영화공장] (1,048,838)",
+  "society-global": "갱신 10개 · 1위 🏏 Vaibhav Suryavanshi speaks about the legendary Sunil Gavaskar (1,829,105)",
+  "sports-kr": "갱신 10개 · 1위 호날두의 실패를 포착한 박지성!? (1,108,434)",
+  "sports-global": "갱신 10개 · 1위 Human Tree⁉️🎄 (11,911,411)",
+  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (10,622,968)",
+  "kids-global": "갱신 10개 · 1위 Bodi بودي (129,457,660)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-24"
  },
  "tracked": {
-  "videos": 2134,
-  "withDaily": 1958,
+  "videos": 2098,
+  "withDaily": 1926,
   "kidsChannels": 198
  }
 }
