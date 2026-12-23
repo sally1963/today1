@@ -1,18 +1,18 @@
 {
- "ran": "2026-12-23T16:00:34.219Z",
+ "ran": "2026-12-23T22:56:21.167Z",
  "music": {
   "chartDate": "2026-12-23",
   "rows": 500,
-  "prev": "2026-12-22",
+  "prev": "2026-12-23",
   "top": [
-   "1. Golmaal 5 (Title Track) | Ajay, Akshay, Arshad, Tusshar, Kunal, Shreyas, Sharman | Rohit Shetty 11241440 SiHZmWLdsEw",
-   "2. Shakira, Burna Boy - Dai Dai (Official Video) 4643925 fcnDmrtj6Sk",
-   "3. Xamdam Sobirov - Chupa Chupsim  / Хамдам Собиров - Чупа Чупсим / Video Klip 4136066 lcaqeadPvOc"
+   "1. Golmaal 5 (Title Track) | Ajay, Akshay, Arshad, Tusshar, Kunal, Shreyas, Sharman | Rohit Shetty 5262017 SiHZmWLdsEw",
+   "2. Shakira, Burna Boy - Dai Dai (Official Video) 4801999 fcnDmrtj6Sk",
+   "3. Mariah Carey - All I Want for Christmas Is You (Make My Wish Come True Edition) 4308160 aAkMkVFwAoo"
   ],
-  "result": "갱신: 전세계 1위 Golmaal 5 (Title Track) / K팝 15곡"
+  "result": "기존보다 새 데이터 아님(그대로 둠)"
  },
  "playboard": {
-  "kr-videos": "453 294612B",
+  "kr-videos": "453 294296B",
   "kr-channels": "453 294624B"
  },
  "meta": {
