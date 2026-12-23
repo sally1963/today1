@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-23T20:57:51.014Z",
- "units": 60,
+ "ran": "2026-12-23T21:55:02.168Z",
+ "units": 67,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 #komedi 😳👏 (4,934,725)",
-  "inf-global": "갱신 10개 · 1위 The ultimate superpower unlocked🔓 #haslebhayi (23,320,150)",
-  "ad-kr": "갱신 10개 · 1위 Hollow Knight: Silksong - Steelslayer Teaser (3,617,953)",
-  "ad-global": "갱신 10개 · 1위 THE LEGEND OF ZELDA - Official Movie Trailer | In Theatres April 30, 2027 (4K) (9,199,589)",
-  "society-kr": "갱신 10개 · 1위 김어준의 겸손은힘들다 뉴스공장 2026년 12월 23일 수요일 [김태양, 백년위원회, 주진우X박주민X봉지욱X이광철, 청년위원회, 영화공장] (1,065,020)",
-  "society-global": "갱신 10개 · 1위 BREAKING: Actor Clint Eastwood dies at 96 (3,017,076)",
-  "sports-kr": "갱신 10개 · 1위 이건 꿈이야.. 꿈일 거야 #엄상백 #배정대 (1,208,823)",
-  "sports-global": "갱신 10개 · 1위 Human Tree⁉️🎄 (11,880,422)",
-  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (10,628,612)",
-  "kids-global": "갱신 10개 · 1위 Bodi بودي (129,526,446)"
+  "inf-kr": "갱신 10개 · 1위 #komedi 😳👏 (5,090,598)",
+  "inf-global": "갱신 10개 · 1위 The ultimate superpower unlocked🔓 #haslebhayi (22,464,625)",
+  "ad-kr": "갱신 10개 · 1위 Hollow Knight: Silksong - Steelslayer Teaser (3,710,200)",
+  "ad-global": "갱신 10개 · 1위 THE LEGEND OF ZELDA - Official Movie Trailer | In Theatres April 30, 2027 (4K) (9,138,306)",
+  "society-kr": "갱신 10개 · 1위 김어준의 겸손은힘들다 뉴스공장 2026년 12월 23일 수요일 [김태양, 백년위원회, 주진우X박주민X봉지욱X이광철, 청년위원회, 영화공장] (1,067,758)",
+  "society-global": "갱신 10개 · 1위 BREAKING: Actor Clint Eastwood dies at 96 (3,029,587)",
+  "sports-kr": "갱신 10개 · 1위 이건 꿈이야.. 꿈일 거야 #엄상백 #배정대 (1,166,478)",
+  "sports-global": "갱신 10개 · 1위 Human Tree⁉️🎄 (11,706,066)",
+  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (10,222,288)",
+  "kids-global": "갱신 10개 · 1위 Bodi بودي (124,574,744)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-24"
  },
  "tracked": {
-  "videos": 2299,
-  "withDaily": 2054,
-  "kidsChannels": 202
+  "videos": 2326,
+  "withDaily": 2085,
+  "kidsChannels": 203
  }
 }
