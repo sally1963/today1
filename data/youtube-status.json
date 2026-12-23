@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-23T06:01:57.008Z",
- "units": 57,
+ "ran": "2026-12-23T07:30:17.580Z",
+ "units": 56,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 #komedi 😳👏 (20,577,030)",
-  "inf-global": "갱신 10개 · 1위 Guess The Flag (42,648,907)",
-  "ad-kr": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (1,502,198)",
-  "ad-global": "갱신 10개 · 1위 The Legend of Zelda – Official Trailer (10,763,630)",
-  "society-kr": "갱신 10개 · 1위 트럼프, 이재명에 손가락질하며 '이 양반' 굴욕 (367,515)",
-  "society-global": "갱신 10개 · 1위 🏏 Vaibhav Suryavanshi speaks about the legendary Sunil Gavaskar (2,183,878)",
-  "sports-kr": "갱신 10개 · 1위 호날두의 실패를 포착한 박지성!? (1,718,727)",
-  "sports-global": "갱신 10개 · 1위 Barcelona vs Real Sociedad. Vinicius, Jude & Mbappe can't enjoy a beer. Real Madrid (5,477,505)",
-  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (9,269,371)",
-  "kids-global": "갱신 10개 · 1위 Bodi بودي (120,706,854)"
+  "inf-kr": "갱신 10개 · 1위 #komedi 😳👏 (18,914,944)",
+  "inf-global": "갱신 10개 · 1위 Guess The Flag (42,190,267)",
+  "ad-kr": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (1,550,965)",
+  "ad-global": "갱신 10개 · 1위 The Legend of Zelda – Official Trailer (11,118,683)",
+  "society-kr": "갱신 10개 · 1위 [스팟Live] 웃으며 올라온 서울대생 순간 돌변 하더니...\"탄핵의 다른 사유 진짜 없습니까?\" 일침｜26.12.22 서울대학교 학생총회 (353,876)",
+  "society-global": "갱신 10개 · 1위 🏏 Vaibhav Suryavanshi speaks about the legendary Sunil Gavaskar (2,280,579)",
+  "sports-kr": "갱신 10개 · 1위 호날두의 실패를 포착한 박지성!? (1,677,262)",
+  "sports-global": "갱신 10개 · 1위 Barcelona vs Real Sociedad. Vinicius, Jude & Mbappe can't enjoy a beer. Real Madrid (5,361,204)",
+  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (9,615,298)",
+  "kids-global": "갱신 10개 · 1위 Bodi بودي (125,211,556)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-23"
  },
  "tracked": {
-  "videos": 2166,
-  "withDaily": 1889,
+  "videos": 2147,
+  "withDaily": 1882,
   "kidsChannels": 198
  }
 }
