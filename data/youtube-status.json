@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-23T11:00:31.324Z",
- "units": 56,
+ "ran": "2026-12-23T11:57:15.341Z",
+ "units": 57,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 #komedi 😳👏 (12,340,901)",
-  "inf-global": "갱신 10개 · 1위 Guess The Flag (33,623,842)",
-  "ad-kr": "갱신 10개 · 1위 Hollow Knight: Silksong - Steelslayer Teaser (1,636,959)",
-  "ad-global": "갱신 10개 · 1위 The Legend of Zelda – Official Trailer (11,832,850)",
-  "society-kr": "갱신 10개 · 1위 김어준의 겸손은힘들다 뉴스공장 2026년 12월 23일 수요일 [김태양, 백년위원회, 주진우X박주민X봉지욱X이광철, 청년위원회, 영화공장] (993,630)",
-  "society-global": "갱신 10개 · 1위 🏏 Vaibhav Suryavanshi speaks about the legendary Sunil Gavaskar (2,134,604)",
-  "sports-kr": "갱신 10개 · 1위 호날두의 실패를 포착한 박지성!? (1,436,980)",
-  "sports-global": "갱신 10개 · 1위 Did Mbappé just prove he’s the next leader? 😮🔥 #realmadrid #mbappe #shorts (6,325,267)",
-  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (9,612,219)",
-  "kids-global": "갱신 10개 · 1위 Bodi بودي (125,171,469)"
+  "inf-kr": "갱신 10개 · 1위 #komedi 😳👏 (12,065,117)",
+  "inf-global": "갱신 10개 · 1위 Guess The Flag (33,287,305)",
+  "ad-kr": "갱신 10개 · 1위 Hollow Knight: Silksong - Steelslayer Teaser (1,899,953)",
+  "ad-global": "갱신 10개 · 1위 The Legend of Zelda – Official Trailer (11,997,237)",
+  "society-kr": "갱신 10개 · 1위 김어준의 겸손은힘들다 뉴스공장 2026년 12월 23일 수요일 [김태양, 백년위원회, 주진우X박주민X봉지욱X이광철, 청년위원회, 영화공장] (1,005,913)",
+  "society-global": "갱신 10개 · 1위 🏏 Vaibhav Suryavanshi speaks about the legendary Sunil Gavaskar (2,131,346)",
+  "sports-kr": "갱신 10개 · 1위 호날두의 실패를 포착한 박지성!? (1,432,604)",
+  "sports-global": "갱신 10개 · 1위 Did Mbappé just prove he’s the next leader? 😮🔥 #realmadrid #mbappe #shorts (7,018,051)",
+  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (9,247,955)",
+  "kids-global": "갱신 10개 · 1위 Bodi بودي (120,427,974)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-23"
  },
  "tracked": {
-  "videos": 2144,
-  "withDaily": 1836,
+  "videos": 2163,
+  "withDaily": 1880,
   "kidsChannels": 198
  }
 }
