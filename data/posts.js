@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-24",
+    title: "클린트 이스트우드 별세 뉴스 304만 회·소니 ‘젤다의 전설’ 예고편 859만 회: 12개 중 10개 목록 1위 교체",
+    summary: "12개 중 10개 목록 1위 교체: 클린트 이스트우드 별세 속보 304만 회로 사회 전세계 1위, 소니 ‘젤다의 전설’ 예고편 859만 회로 광고 전세계 1위, ‘실크송’ 확장 ‘Steelslayer’ 티저 379만 회로 광고 South Korea 1위, 아일릿 ‘Pop (Holiday Ver.)’ 356만 회로 음악 K팝 1위.",
+    title_en: "Clint Eastwood death report hits 3.04M and Sony's ‘Legend of Zelda’ trailer 8.59M: new No. 1s in 10 of 12 lists",
+    summary_en: "New No. 1s in 10 of 12 lists: Fox News' report on Clint Eastwood's death leads society worldwide with 3.04M, Sony's ‘Legend of Zelda’ trailer leads ads worldwide with 8.59M, the Silksong ‘Steelslayer’ teaser leads ads South Korea with 3.79M, and ILLIT's ‘Pop (Holiday Ver.)’ leads music K-pop with 3.56M.",
+    url: "posts/2026-12-24.html"
+  },
+  {
     date: "2026-12-23",
     title: "닌텐도 ‘젤다의 전설’ 예고편 790만 회·‘Golmaal 5’ 타이틀곡 528만 회: 12개 중 9개 목록 1위 교체",
     summary: "12개 중 9개 목록 1위 교체: 닌텐도 실사 영화 ‘젤다의 전설’ 예고편 790만 회로 광고 전세계 1위, ‘Golmaal 5’ 타이틀곡 528만 회로 음악 전세계 1위, MrBeast ‘Guess The Flag’ 5,078만 회로 인플루언서 전세계 1위 복귀, 박동원 두산 이적 영상 127만 회로 스포츠 South Korea 1위.",
