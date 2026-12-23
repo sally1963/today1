@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-23T05:08:31.290Z",
+ "ran": "2026-12-23T06:01:57.008Z",
  "units": 57,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 #komedi 😳👏 (21,159,498)",
-  "inf-global": "갱신 10개 · 1위 Guess The Flag (43,476,209)",
-  "ad-kr": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (1,511,842)",
-  "ad-global": "갱신 10개 · 1위 The Legend of Zelda – Official Trailer (10,521,535)",
-  "society-kr": "갱신 10개 · 1위 트럼프, 이재명에 손가락질하며 '이 양반' 굴욕 (374,098)",
-  "society-global": "갱신 10개 · 1위 🏏 Vaibhav Suryavanshi speaks about the legendary Sunil Gavaskar (2,190,382)",
-  "sports-kr": "갱신 10개 · 1위 호날두의 실패를 포착한 박지성!? (1,740,127)",
-  "sports-global": "갱신 10개 · 1위 Barcelona vs Real Sociedad. Vinicius, Jude & Mbappe can't enjoy a beer. Real Madrid (5,651,525)",
-  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (9,613,246)",
-  "kids-global": "갱신 10개 · 1위 Bodi بودي (125,184,843)"
+  "inf-kr": "갱신 10개 · 1위 #komedi 😳👏 (20,577,030)",
+  "inf-global": "갱신 10개 · 1위 Guess The Flag (42,648,907)",
+  "ad-kr": "갱신 10개 · 1위 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 (1,502,198)",
+  "ad-global": "갱신 10개 · 1위 The Legend of Zelda – Official Trailer (10,763,630)",
+  "society-kr": "갱신 10개 · 1위 트럼프, 이재명에 손가락질하며 '이 양반' 굴욕 (367,515)",
+  "society-global": "갱신 10개 · 1위 🏏 Vaibhav Suryavanshi speaks about the legendary Sunil Gavaskar (2,183,878)",
+  "sports-kr": "갱신 10개 · 1위 호날두의 실패를 포착한 박지성!? (1,718,727)",
+  "sports-global": "갱신 10개 · 1위 Barcelona vs Real Sociedad. Vinicius, Jude & Mbappe can't enjoy a beer. Real Madrid (5,477,505)",
+  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (9,269,371)",
+  "kids-global": "갱신 10개 · 1위 Bodi بودي (120,706,854)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-23"
  },
  "tracked": {
-  "videos": 2197,
-  "withDaily": 1930,
+  "videos": 2166,
+  "withDaily": 1889,
   "kidsChannels": 198
  }
 }
