@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-25",
+    title: "샤룩 칸 ‘Daddy Cool’ 춤 쇼츠 7,543만 회·머라이어 캐리 캐럴 644만 회: 12개 중 9개 목록 1위 교체",
+    summary: "12개 중 9개 목록 1위 교체: 영화 ‘KING’ 개봉일 샤룩 칸 ‘Daddy Cool’ 춤 쇼츠 7,543만 회로 인플루언서 전세계 1위, 크리스마스 이브 머라이어 캐리 ‘All I Want for Christmas Is You’ 644만 회로 음악 전세계 1위, 넷플릭스 ‘천천히 강렬하게’ 쇼츠 138만 회로 광고 South Korea 1위, 라지 타크레이·BJP 현수막 공방 영상 166만 회로 사회 전세계 1위.",
+    title_en: "Shah Rukh Khan ‘Daddy Cool’ dance Short hits 75.43M and Mariah Carey's carol 6.44M: new No. 1s in 9 of 12 lists",
+    summary_en: "New No. 1s in 9 of 12 lists: on the day ‘KING’ opened, a Shah Rukh Khan ‘Daddy Cool’ dance Short leads influencers worldwide with 75.43M, Mariah Carey's ‘All I Want for Christmas Is You’ leads music worldwide with 6.44M on Christmas Eve, a ‘Slowly, Intensely’ Netflix Short leads ads South Korea with 1.38M, and a video on the Raj Thackeray–BJP banner row leads society worldwide with 1.66M.",
+    url: "posts/2026-12-25.html"
+  },
+  {
     date: "2026-12-24",
     title: "클린트 이스트우드 별세 뉴스 304만 회·소니 ‘젤다의 전설’ 예고편 859만 회: 12개 중 10개 목록 1위 교체",
     summary: "12개 중 10개 목록 1위 교체: 클린트 이스트우드 별세 속보 304만 회로 사회 전세계 1위, 소니 ‘젤다의 전설’ 예고편 859만 회로 광고 전세계 1위, ‘실크송’ 확장 ‘Steelslayer’ 티저 379만 회로 광고 South Korea 1위, 아일릿 ‘Pop (Holiday Ver.)’ 356만 회로 음악 K팝 1위.",
