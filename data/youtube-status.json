@@ -1,17 +1,17 @@
 {
- "ran": "2026-12-24T17:03:12.209Z",
- "units": 56,
+ "ran": "2026-12-24T17:56:08.339Z",
+ "units": 58,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 #funny ✌️🙏 (7,000,525)",
-  "inf-global": "갱신 10개 · 1위 The Grinch Picked the Wrong Toddler! 😭🎄 (72,095,950)",
-  "ad-kr": "갱신 10개 · 1위 Hollow Knight: Silksong - Steelslayer Teaser (1,515,781)",
-  "ad-global": "갱신 10개 · 1위 Pushpak Vimaan | Official Trailer | Jaideep Ahlawat, Abhishek Banerjee, Barun Sobti | Netflix (6,601,276)",
-  "society-kr": "갱신 10개 · 1위 [LIVE] '조희대 탄핵 규탄' 총궐기, 전국 24개 대학 결집·거리행진…이 시각 신촌 집회 현장/2026년 12월 23일(수)/KBS (1,149,951)",
-  "society-global": "갱신 10개 · 1위 'ওকে আমি ড্রাইভার বলব না, খু*নি বলব', পুলকার দুর্ঘটনায় বললেন Suvendu Adhikari (1,392,638)",
-  "sports-kr": "갱신 10개 · 1위 호날두의 실패를 포착한 박지성!? (936,039)",
-  "sports-global": "갱신 10개 · 1위 do you make the team? 😭 #crosscountry #trackandfield #running #coach #highschoolsports (4,435,222)",
-  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (8,374,761)",
-  "kids-global": "갱신 10개 · 1위 Bodi بودي (110,427,722)"
+  "inf-kr": "갱신 10개 · 1위 猫の上に着地したモモンガの運命は…!?🐱😱 (11,267,360)",
+  "inf-global": "갱신 10개 · 1위 ShahRukh Khan Cool Trending Dance performance | Daddy Cool Song #srk #king #shorts #viralvideo (72,130,338)",
+  "ad-kr": "갱신 10개 · 1위 Hollow Knight: Silksong - Steelslayer Teaser (1,499,762)",
+  "ad-global": "갱신 10개 · 1위 Pushpak Vimaan | Official Trailer | Jaideep Ahlawat, Abhishek Banerjee, Barun Sobti | Netflix (6,826,573)",
+  "society-kr": "갱신 10개 · 1위 [LIVE] '조희대 탄핵 규탄' 총궐기, 전국 24개 대학 결집·거리행진…이 시각 신촌 집회 현장/2026년 12월 23일(수)/KBS (1,150,727)",
+  "society-global": "갱신 10개 · 1위 'ওকে আমি ড্রাইভার বলব না, খু*নি বলব', পুলকার দুর্ঘটনায় বললেন Suvendu Adhikari (1,476,364)",
+  "sports-kr": "갱신 10개 · 1위 호날두의 실패를 포착한 박지성!? (938,465)",
+  "sports-global": "갱신 10개 · 1위 do you make the team? 😭 #crosscountry #trackandfield #running #coach #highschoolsports (4,531,661)",
+  "kids-kr": "갱신 7개 · 1위 핑크퐁 (인기 동요・동화) (8,077,404)",
+  "kids-global": "갱신 10개 · 1위 Bodi بودي (106,506,828)"
  },
  "errors": [],
  "meta": {
@@ -20,8 +20,8 @@
   "dataTo": "2026-12-25"
  },
  "tracked": {
-  "videos": 2075,
-  "withDaily": 1855,
+  "videos": 2185,
+  "withDaily": 1937,
   "kidsChannels": 206
  }
 }
