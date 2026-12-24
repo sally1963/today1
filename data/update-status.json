@@ -1,19 +1,19 @@
 {
- "ran": "2026-12-24T16:00:37.521Z",
+ "ran": "2026-12-24T22:59:03.490Z",
  "music": {
   "chartDate": "2026-12-24",
   "rows": 500,
-  "prev": "2026-12-23",
+  "prev": "2026-12-24",
   "top": [
-   "1. Mariah Carey - All I Want for Christmas Is You (Make My Wish Come True Edition) 6442208 aAkMkVFwAoo",
-   "2. Shakira, Burna Boy - Dai Dai (Official Video) 5203489 fcnDmrtj6Sk",
-   "3. Wham! - Last Christmas (Official Video) 4878904 E8gmARGvPlI"
+   "1. Mariah Carey - All I Want for Christmas Is You (Make My Wish Come True Edition) 9110421 aAkMkVFwAoo",
+   "2. Wham! - Last Christmas (Official Video) 6729948 E8gmARGvPlI",
+   "3. Shakira, Burna Boy - Dai Dai (Official Video) 5569532 fcnDmrtj6Sk"
   ],
-  "result": "갱신: 전세계 1위 Mariah Carey - All I Want for Christmas Is You (Make My Wish Come True Edition) / K팝 15곡"
+  "result": "기존보다 새 데이터 아님(그대로 둠)"
  },
  "playboard": {
-  "kr-videos": "200 419465B",
-  "kr-channels": "200 441851B"
+  "kr-videos": "453 294657B",
+  "kr-channels": "453 294669B"
  },
  "meta": {
   "updated": "2026-12-25",
