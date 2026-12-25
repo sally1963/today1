@@ -1,24 +1,24 @@
 {
- "ran": "2026-12-25T15:56:04.732Z",
+ "ran": "2026-12-25T22:53:35.202Z",
  "music": {
   "chartDate": "2026-12-25",
   "rows": 500,
-  "prev": "2026-12-24",
+  "prev": "2026-12-25",
   "top": [
-   "1. Mariah Carey - All I Want for Christmas Is You (Make My Wish Come True Edition) 14795320 aAkMkVFwAoo",
-   "2. Wham! - Last Christmas (Official Video) 9976930 E8gmARGvPlI",
-   "3. Shakira, Burna Boy - Dai Dai (Official Video) 6687431 fcnDmrtj6Sk"
+   "1. Golmaal 5: Satya Hai (Song) | Ajay, Akshay, Arshad, Tusshar, Kunal, Shreyas, Sharman | Rohit Shetty 15257809 2GHoD2XIyQs",
+   "2. Mariah Carey - All I Want for Christmas Is You (Make My Wish Come True Edition) 13264599 aAkMkVFwAoo",
+   "3. Wham! - Last Christmas (Official Video) 8993263 E8gmARGvPlI"
   ],
-  "result": "갱신: 전세계 1위 Mariah Carey - All I Want for Christmas Is You (Make My Wish Come True Edition) / K팝 15곡"
+  "result": "기존보다 새 데이터 아님(그대로 둠)"
  },
  "playboard": {
   "kr-videos": "453 294550B",
-  "kr-channels": "453 294672B"
+  "kr-channels": "453 294562B"
  },
  "meta": {
   "updated": "2026-12-26",
   "dataFrom": "2026-12-25",
-  "dataTo": "2026-12-25"
+  "dataTo": "2026-12-26"
  },
  "errors": []
 }
