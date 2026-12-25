@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-26",
+    title: "둠베, 제이크 폴 6라운드 TKO 하이라이트 718만 회·‘천천히 강렬하게’ 쇼츠 240만 회: 12개 중 6개 목록 1위 교체",
+    summary: "12개 중 6개 목록 1위 교체: 두바이에서 세드릭 둠베가 제이크 폴을 6라운드 TKO로 이긴 경기 하이라이트 718만 회로 스포츠 전세계 1위, 넷플릭스 ‘천천히 강렬하게’ 마지막 파트 공개일 드라마 쇼츠 240만 회로 광고 South Korea 1위, 뉴럴링크 ‘블라인드사이트’ 해설 쇼츠 354만 회로 사회 전세계 1위, 부산 시외버스 하차 사건 KNN 영상 62만 회로 사회 South Korea 1위.",
+    title_en: "Doumbé's 6th-round TKO of Jake Paul hits 7.18M and a ‘Slowly, Intensely’ Short 2.40M: new No. 1s in 6 of 12 lists",
+    summary_en: "New No. 1s in 6 of 12 lists: highlights of Cédric Doumbé's 6th-round TKO of Jake Paul in Dubai lead sports worldwide with 7.18M, a ‘Slowly, Intensely’ Short leads ads South Korea with 2.40M on the final part's release day, a Neuralink ‘Blindsight’ explainer Short leads society worldwide with 3.54M, and a KNN report on a Busan bus incident leads society South Korea with 0.62M.",
+    url: "posts/2026-12-26.html"
+  },
+  {
     date: "2026-12-25",
     title: "샤룩 칸 ‘Daddy Cool’ 춤 쇼츠 7,543만 회·머라이어 캐리 캐럴 644만 회: 12개 중 9개 목록 1위 교체",
     summary: "12개 중 9개 목록 1위 교체: 영화 ‘KING’ 개봉일 샤룩 칸 ‘Daddy Cool’ 춤 쇼츠 7,543만 회로 인플루언서 전세계 1위, 크리스마스 이브 머라이어 캐리 ‘All I Want for Christmas Is You’ 644만 회로 음악 전세계 1위, 넷플릭스 ‘천천히 강렬하게’ 쇼츠 138만 회로 광고 South Korea 1위, 라지 타크레이·BJP 현수막 공방 영상 166만 회로 사회 전세계 1위.",
