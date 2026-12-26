@@ -1,24 +1,24 @@
 {
- "ran": "2026-12-25T22:53:35.202Z",
+ "ran": "2026-12-26T19:26:27.331Z",
  "music": {
-  "chartDate": "2026-12-25",
+  "chartDate": "2026-12-26",
   "rows": 500,
   "prev": "2026-12-25",
   "top": [
-   "1. Golmaal 5: Satya Hai (Song) | Ajay, Akshay, Arshad, Tusshar, Kunal, Shreyas, Sharman | Rohit Shetty 15257809 2GHoD2XIyQs",
-   "2. Mariah Carey - All I Want for Christmas Is You (Make My Wish Come True Edition) 13264599 aAkMkVFwAoo",
-   "3. Wham! - Last Christmas (Official Video) 8993263 E8gmARGvPlI"
+   "1. Shakira, Burna Boy - Dai Dai (Official Video) 5748024 fcnDmrtj6Sk",
+   "2. Andama Chandama Lyrical - Dada | God Of Masses | Kajal Aggarwal | Thaman S |Mohit Chauhan & Anjana S 4925273 W45pVour10c",
+   "3. Xamdam Sobirov - Chupa Chupsim  / Хамдам Собиров - Чупа Чупсим / Video Klip 4508817 lcaqeadPvOc"
   ],
-  "result": "기존보다 새 데이터 아님(그대로 둠)"
+  "result": "갱신: 전세계 1위 Shakira, Burna Boy - Dai Dai (Official Video) / K팝 14곡"
  },
  "playboard": {
-  "kr-videos": "453 294550B",
-  "kr-channels": "453 294562B"
+  "kr-videos": "453 294272B",
+  "kr-channels": "453 294600B"
  },
  "meta": {
-  "updated": "2026-12-26",
-  "dataFrom": "2026-12-25",
-  "dataTo": "2026-12-26"
+  "updated": "2026-12-27",
+  "dataFrom": "2026-12-26",
+  "dataTo": "2026-12-27"
  },
  "errors": []
 }
