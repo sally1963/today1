@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-27",
+    title: "르브론·브로니 첫 부자 대결 쇼츠 461만 회·영화 ‘KING’ 예고편 2,906만 회: 12개 중 8개 목록 1위 교체",
+    summary: "12개 중 8개 목록 1위 교체: 크리스마스 NBA 경기에서 르브론·브로니 제임스 첫 부자 맞대결 쇼츠 461만 회로 스포츠 전세계 1위, 12월 24일 개봉한 영화 ‘KING’ 힌디어 예고편 2,906만 회로 광고 전세계 1위, 장흥 주택 화재로 삼 남매가 숨진 소식 SBS 쇼츠 46만 회로 사회 South Korea 1위, 크리스마스가 지나 음악 전세계 1위는 샤키라·버나 보이 ‘Dai Dai’.",
+    title_en: "LeBron vs. Bronny Short hits 4.61M and the ‘KING’ trailer 29.06M: new No. 1s in 8 of 12 lists",
+    summary_en: "New No. 1s in 8 of 12 lists: a Short of LeBron and Bronny James's first NBA father-son matchup on Christmas leads sports worldwide with 4.61M, the Hindi trailer of ‘KING’, released December 24, leads ads worldwide with 29.06M, an SBS Short on a Jangheung house fire that killed three siblings leads society South Korea with 0.46M, and with Christmas over, Shakira and Burna Boy's ‘Dai Dai’ leads music worldwide.",
+    url: "posts/2026-12-27.html"
+  },
+  {
     date: "2026-12-26",
     title: "둠베, 제이크 폴 6라운드 TKO 하이라이트 718만 회·‘천천히 강렬하게’ 쇼츠 240만 회: 12개 중 6개 목록 1위 교체",
     summary: "12개 중 6개 목록 1위 교체: 두바이에서 세드릭 둠베가 제이크 폴을 6라운드 TKO로 이긴 경기 하이라이트 718만 회로 스포츠 전세계 1위, 넷플릭스 ‘천천히 강렬하게’ 마지막 파트 공개일 드라마 쇼츠 240만 회로 광고 South Korea 1위, 뉴럴링크 ‘블라인드사이트’ 해설 쇼츠 354만 회로 사회 전세계 1위, 부산 시외버스 하차 사건 KNN 영상 62만 회로 사회 South Korea 1위.",
