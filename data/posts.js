@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-28",
+    title: "아스널 ‘팀 골’ 영상 1,056만 회·중고생 교복 행진 소식 215만 회: 12개 중 8개 목록 1위 교체",
+    summary: "12개 중 8개 목록 1위 교체: 아스널 ‘AMAZING ARSENAL TEAM GOAL!’ 1,056만 회로 스포츠 전세계 1위, 조희대 대법원장 탄핵소추에 반대하는 중고생 교복 행진 소식 속에 펜앤마이크TV 영상 215만 회로 사회 South Korea 1위, 인도 코임바토르 IT 직원 살인 사건 영상 184만 회로 사회 전세계 1위, 키즈 전세계 1위는 Pinki Prajapati.",
+    title_en: "Arsenal ‘team goal’ video hits 10.56M and a student uniform-march clip 2.15M: new No. 1s in 8 of 12 lists",
+    summary_en: "New No. 1s in 8 of 12 lists: Arsenal's ‘AMAZING ARSENAL TEAM GOAL!’ leads sports worldwide with 10.56M, a 펜앤마이크TV video on students marching against the chief justice's impeachment leads society South Korea with 2.15M, a video on the Coimbatore IT-employee murder case leads society worldwide with 1.84M, and Pinki Prajapati leads kids worldwide.",
+    url: "posts/2026-12-28.html"
+  },
+  {
     date: "2026-12-27",
     title: "르브론·브로니 첫 부자 대결 쇼츠 461만 회·영화 ‘KING’ 예고편 2,906만 회: 12개 중 8개 목록 1위 교체",
     summary: "12개 중 8개 목록 1위 교체: 크리스마스 NBA 경기에서 르브론·브로니 제임스 첫 부자 맞대결 쇼츠 461만 회로 스포츠 전세계 1위, 12월 24일 개봉한 영화 ‘KING’ 힌디어 예고편 2,906만 회로 광고 전세계 1위, 장흥 주택 화재로 삼 남매가 숨진 소식 SBS 쇼츠 46만 회로 사회 South Korea 1위, 크리스마스가 지나 음악 전세계 1위는 샤키라·버나 보이 ‘Dai Dai’.",
