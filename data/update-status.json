@@ -1,19 +1,19 @@
 {
- "ran": "2026-12-27T19:50:57.433Z",
+ "ran": "2026-12-28T02:13:21.950Z",
  "music": {
   "chartDate": "2026-12-27",
   "rows": 500,
-  "prev": "2026-12-26",
+  "prev": "2026-12-27",
   "top": [
-   "1. Shakira, Burna Boy - Dai Dai (Official Video) 4875157 fcnDmrtj6Sk",
-   "2. Xamdam Sobirov - Chupa Chupsim  / Хамдам Собиров - Чупа Чупсим / Video Klip 4710156 lcaqeadPvOc",
-   "3. DILRUBA DILNASHEEN - Dilfek - Rito Riba | Siddhant Kaushal | Arjun & Zahabiya | Anshul Garg 4332027 Ddm7VUgw5Vw"
+   "1. Xamdam Sobirov - Chupa Chupsim  / Хамдам Собиров - Чупа Чупсим / Video Klip 4700194 lcaqeadPvOc",
+   "2. Shakira, Burna Boy - Dai Dai (Official Video) 4668211 fcnDmrtj6Sk",
+   "3. DILRUBA DILNASHEEN - Dilfek - Rito Riba | Siddhant Kaushal | Arjun & Zahabiya | Anshul Garg 4262738 Ddm7VUgw5Vw"
   ],
-  "result": "갱신: 전세계 1위 Shakira, Burna Boy - Dai Dai (Official Video) / K팝 15곡"
+  "result": "기존보다 새 데이터 아님(그대로 둠)"
  },
  "playboard": {
-  "kr-videos": "200 421763B",
-  "kr-channels": "200 441668B"
+  "kr-videos": "453 294303B",
+  "kr-channels": "453 294631B"
  },
  "meta": {
   "updated": "2026-12-28",
