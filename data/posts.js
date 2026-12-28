@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-29",
+    title: "미국의 쿠바 타격 해설 127만 회·모디 총리와 아동상 수상자 대화 362만 회: 12개 중 5개 목록 1위 교체",
+    summary: "12개 중 5개 목록 1위 교체: 12월 28일 발표된 미국의 쿠바 정밀 타격을 다룬 작전본부 영상 127만 회로 사회 South Korea 1위, 모디 총리와 국가아동상 수상자의 대화 영상 362만 회로 사회 전세계 1위, Laughter YMH 아기 코끼리 쇼츠 3,628만 회로 인플루언서 전세계 1위, Bodi 채널 8,871만 회로 키즈 전세계 1위. 음악 차트는 갱신되지 않았습니다.",
+    title_en: "US strike on Cuba explainer hits 1.27M and Modi's chat with child-award winners 3.62M: new No. 1s in 5 of 12 lists",
+    summary_en: "New No. 1s in 5 of 12 lists: a 작전본부 video on the US precision strike on Cuba announced December 28 leads society South Korea with 1.27M, a video of PM Modi talking with a National Child Award winner leads society worldwide with 3.62M, Laughter YMH's baby-elephant Short leads influencers worldwide with 36.28M, and Bodi leads kids worldwide with 88.71M. The music chart was not updated.",
+    url: "posts/2026-12-29.html"
+  },
+  {
     date: "2026-12-28",
     title: "아스널 ‘팀 골’ 영상 1,056만 회·중고생 교복 행진 소식 215만 회: 12개 중 8개 목록 1위 교체",
     summary: "12개 중 8개 목록 1위 교체: 아스널 ‘AMAZING ARSENAL TEAM GOAL!’ 1,056만 회로 스포츠 전세계 1위, 조희대 대법원장 탄핵소추에 반대하는 중고생 교복 행진 소식 속에 펜앤마이크TV 영상 215만 회로 사회 South Korea 1위, 인도 코임바토르 IT 직원 살인 사건 영상 184만 회로 사회 전세계 1위, 키즈 전세계 1위는 Pinki Prajapati.",
