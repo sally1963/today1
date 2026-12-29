@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-30",
+    title: "클린트 이스트우드 추모 영상 324만 회·프라임 비디오 ‘Baawri’ 예고편 209만 회: 12개 중 8개 목록 1위 교체",
+    summary: "12개 중 8개 목록 1위 교체: 12월 23일 별세 소식이 전해진 클린트 이스트우드를 기리는 영상 324만 회로 사회 전세계 1위, 1월 8일 공개될 프라임 비디오 영화 ‘Baawri’ 공식 예고편 209만 회로 광고 전세계 1위, 음악 차트가 12월 29일 차트로 갱신돼 Satinder Sartaaj ‘Udaarian’ 542만 회로 음악 전세계 1위, 아일릿 ‘체포하겠어’ 166만 회로 음악 K팝 1위.",
+    title_en: "Clint Eastwood tribute hits 3.24M and Prime Video's ‘Baawri’ trailer 2.09M: new No. 1s in 8 of 12 lists",
+    summary_en: "New No. 1s in 8 of 12 lists: a tribute to Clint Eastwood, whose death was reported December 23, leads society worldwide with 3.24M, the official trailer for Prime Video's ‘Baawri’, out January 8, leads ads worldwide with 2.09M, and with the music chart updated to December 29, Satinder Sartaaj's ‘Udaarian’ leads music worldwide with 5.42M and ILLIT's ‘You’re Under Arrest’ leads music K-pop with 1.66M.",
+    url: "posts/2026-12-30.html"
+  },
+  {
     date: "2026-12-29",
     title: "미국의 쿠바 타격 해설 127만 회·모디 총리와 아동상 수상자 대화 362만 회: 12개 중 5개 목록 1위 교체",
     summary: "12개 중 5개 목록 1위 교체: 12월 28일 발표된 미국의 쿠바 정밀 타격을 다룬 작전본부 영상 127만 회로 사회 South Korea 1위, 모디 총리와 국가아동상 수상자의 대화 영상 362만 회로 사회 전세계 1위, Laughter YMH 아기 코끼리 쇼츠 3,628만 회로 인플루언서 전세계 1위, Bodi 채널 8,871만 회로 키즈 전세계 1위. 음악 차트는 갱신되지 않았습니다.",
