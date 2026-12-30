@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2026-12-31",
+    title: "아지트 쿠마르 ‘Gladiators’ 예고편 308만 회·치란지비 영화 ‘KAAKA’ 노래 787만 회: 12개 중 7개 목록 1위 교체",
+    summary: "12개 중 7개 목록 1위 교체: 2027년 1월 퐁갈 연휴 개봉 예정인 아지트 쿠마르 레이싱 다큐 ‘Gladiators’ 공식 예고편 308만 회로 광고 전세계 1위, 12월 29일 공개된 영화 ‘KAAKA’ 노래 ‘Bangaru Ravanamma’ 787만 회로 음악 전세계 1위, JTBC 드라마 ‘신의 구슬’ 쇼츠 89만 회로 광고 South Korea 1위, 뉴스공장 12월 30일 방송분 103만 회로 사회 South Korea 1위.",
+    title_en: "Ajith Kumar's ‘Gladiators’ trailer hits 3.08M and a song from Chiranjeevi's ‘KAAKA’ 7.87M: new No. 1s in 7 of 12 lists",
+    summary_en: "New No. 1s in 7 of 12 lists: the official trailer for Ajith Kumar's racing documentary ‘Gladiators’, due for Pongal in January 2027, leads ads worldwide with 3.08M; ‘Bangaru Ravanamma’ from the film ‘KAAKA’, released December 29, leads music worldwide with 7.87M; a Short from the JTBC drama ‘신의 구슬’ leads ads South Korea with 0.89M; and the December 30 episode of 뉴스공장 leads society South Korea with 1.03M.",
+    url: "posts/2026-12-31.html"
+  },
+  {
     date: "2026-12-30",
     title: "클린트 이스트우드 추모 영상 324만 회·프라임 비디오 ‘Baawri’ 예고편 209만 회: 12개 중 8개 목록 1위 교체",
     summary: "12개 중 8개 목록 1위 교체: 12월 23일 별세 소식이 전해진 클린트 이스트우드를 기리는 영상 324만 회로 사회 전세계 1위, 1월 8일 공개될 프라임 비디오 영화 ‘Baawri’ 공식 예고편 209만 회로 광고 전세계 1위, 음악 차트가 12월 29일 차트로 갱신돼 Satinder Sartaaj ‘Udaarian’ 542만 회로 음악 전세계 1위, 아일릿 ‘체포하겠어’ 166만 회로 음악 K팝 1위.",
