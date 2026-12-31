@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2027-01-01",
+    title: "영화 ‘골말 5’ 노래 1,216만 회·든든전세 쇼츠 50만 회: 12개 중 8개 목록 1위 교체",
+    summary: "12개 중 8개 목록 1위 교체: 1월 8일 개봉 예정인 로힛 셰티 감독 영화 ‘골말 5’의 노래 ‘Rehja Re 2.0’ 1,216만 회로 음악 전세계 1위, 소득·자산 요건 없는 HUG 든든전세 900가구 모집을 알린 굿뉴스 쇼츠 50만 회로 사회 South Korea 1위, 키즈 South Korea는 코코비가 핑크퐁을 앞섬.",
+    title_en: "A song from ‘Golmaal 5’ hits 12.16M and a housing-scheme Short 497K: new No. 1s in 8 of 12 lists",
+    summary_en: "New No. 1s in 8 of 12 lists: ‘Rehja Re 2.0’ from Rohit Shetty's ‘Golmaal 5’, due January 8, leads music worldwide with 12.16M; a 굿뉴스 Short on HUG's 900-home ‘든든전세’ rental call with no income or asset limits leads society South Korea with 497K; Cocobi overtakes Pinkfong in kids South Korea.",
+    url: "posts/2027-01-01.html"
+  },
+  {
     date: "2026-12-31",
     title: "아지트 쿠마르 ‘Gladiators’ 예고편 308만 회·치란지비 영화 ‘KAAKA’ 노래 787만 회: 12개 중 7개 목록 1위 교체",
     summary: "12개 중 7개 목록 1위 교체: 2027년 1월 퐁갈 연휴 개봉 예정인 아지트 쿠마르 레이싱 다큐 ‘Gladiators’ 공식 예고편 308만 회로 광고 전세계 1위, 12월 29일 공개된 영화 ‘KAAKA’ 노래 ‘Bangaru Ravanamma’ 787만 회로 음악 전세계 1위, JTBC 드라마 ‘신의 구슬’ 쇼츠 89만 회로 광고 South Korea 1위, 뉴스공장 12월 30일 방송분 103만 회로 사회 South Korea 1위.",
