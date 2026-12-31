@@ -1,24 +1,24 @@
 {
- "ran": "2026-12-31T02:49:58.678Z",
+ "ran": "2026-12-31T21:25:55.569Z",
  "music": {
-  "chartDate": "2026-12-30",
+  "chartDate": "2026-12-31",
   "rows": 500,
   "prev": "2026-12-30",
   "top": [
-   "1. BANGAARU RAVANAMMA Lyrical | KAAKA | Megastar Chiranjeevi | Bobby Kolli | Thaman S | Faria | KVN 8264149 RaxaMp9rBS0",
-   "2. Golmaal 5: Rehja Re 2.0 (Song) | Ajay,Akshay,Arshad,Tusshar,Kunal,Shreyas,Sharman | Rohit Shetty 5367863 Tc_PEJWuqr0",
-   "3. Xamdam Sobirov - Chupa Chupsim  / Хамдам Собиров - Чупа Чупсим / Video Klip 4765555 lcaqeadPvOc"
+   "1. Golmaal 5: Rehja Re 2.0 (Song) | Ajay,Akshay,Arshad,Tusshar,Kunal,Shreyas,Sharman | Rohit Shetty 12163381 Tc_PEJWuqr0",
+   "2. BANGAARU RAVANAMMA Lyrical | KAAKA | Megastar Chiranjeevi | Bobby Kolli | Thaman S | Faria | KVN 7083215 RaxaMp9rBS0",
+   "3. Xamdam Sobirov - Chupa Chupsim  / Хамдам Собиров - Чупа Чупсим / Video Klip 5732153 lcaqeadPvOc"
   ],
-  "result": "기존보다 새 데이터 아님(그대로 둠)"
+  "result": "갱신: 전세계 1위 Golmaal 5: Rehja Re 2.0 (Song) / K팝 15곡"
  },
  "playboard": {
-  "kr-videos": "453 294437B",
-  "kr-channels": "453 294764B"
+  "kr-videos": "453 294810B",
+  "kr-channels": "453 294822B"
  },
  "meta": {
-  "updated": "2026-12-31",
-  "dataFrom": "2026-12-30",
-  "dataTo": "2026-12-31"
+  "updated": "2027-01-01",
+  "dataFrom": "2026-12-31",
+  "dataTo": "2027-01-01"
  },
  "errors": []
 }
