@@ -1,6 +1,14 @@
 /* 해설 글 목록 — 새 글을 맨 위에 추가합니다. url은 사이트 맨 위 폴더 기준 경로입니다. */
 window.POSTS = [
   {
+    date: "2027-01-02",
+    title: "새해 카운트다운 1,640만 회·보신각 타종 44만 회: 12개 중 9개 목록 1위 교체",
+    summary: "12개 중 9개 목록 1위 교체: AP의 뉴욕 타임스스퀘어 새해 볼 드롭 생중계 1,640만 회로 사회 전세계 1위, SBS 보신각 제야의 종 생중계 44만 회로 사회 South Korea 1위, 브롤스타즈의 IShowSpeed 협업 영상 568만 회로 인플루언서 South Korea 1위, 음악은 샤키라·버나 보이 ‘Dai Dai’와 싸이 ‘강남스타일’이 1위.",
+    title_en: "New Year's countdown hits 16.4M and the Bosingak bell 437K: new No. 1s in 9 of 12 lists",
+    summary_en: "New No. 1s in 9 of 12 lists: AP's Times Square ball-drop stream leads society worldwide with 16.4M, SBS's Bosingak bell-ringing stream leads society South Korea with 437K, Brawl Stars' IShowSpeed collaboration video leads influencers South Korea with 5.68M, and Shakira & Burna Boy's ‘Dai Dai’ and PSY's ‘Gangnam Style’ top music.",
+    url: "posts/2027-01-02.html"
+  },
+  {
     date: "2027-01-01",
     title: "영화 ‘골말 5’ 노래 1,216만 회·든든전세 쇼츠 50만 회: 12개 중 8개 목록 1위 교체",
     summary: "12개 중 8개 목록 1위 교체: 1월 8일 개봉 예정인 로힛 셰티 감독 영화 ‘골말 5’의 노래 ‘Rehja Re 2.0’ 1,216만 회로 음악 전세계 1위, 소득·자산 요건 없는 HUG 든든전세 900가구 모집을 알린 굿뉴스 쇼츠 50만 회로 사회 South Korea 1위, 키즈 South Korea는 코코비가 핑크퐁을 앞섬.",
