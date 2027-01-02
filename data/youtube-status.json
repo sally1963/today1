@@ -1,27 +1,27 @@
 {
- "ran": "2027-01-02T07:52:47.811Z",
- "units": 56,
+ "ran": "2027-01-02T15:27:12.564Z",
+ "units": 54,
  "lists": {
-  "inf-kr": "갱신 10개 · 1위 주인 따라 달라지는 말라뮤트 온도 차이 (4,116,883)",
-  "inf-global": "갱신 10개 · 1위 Christmas Milk vs Water 🤩 (49,675,622)",
-  "ad-kr": "갱신 9개 · 1위 해돋이 보러 간다며 손주만 놓고 가려던 아들 부부의 최후 #가족드라마 #시니어사연 #시니어 #ai드라마 (746,870)",
-  "ad-global": "갱신 10개 · 1위 \"Define Pure Guardian Aura 🦉💫\" #auraedit #fyp #cinematic (32,634,300)",
-  "society-kr": "갱신 10개 · 1위 새벽 뚫고 'KF-21' 날았다..한반도 상공 새해 첫 '여명' #Shorts (MBC뉴스) (580,750)",
-  "society-global": "갱신 10개 · 1위 Иногда отсутствие маскировки - самая лучшая маскировка (3,062,817)",
-  "sports-kr": "갱신 10개 · 1위 이승우가 알려주는 골 결정력의 핵심 (1,951,024)",
-  "sports-global": "갱신 10개 · 1위 Your National Champion 🇮🇳 (3,695,148)",
-  "kids-kr": "갱신 7개 · 1위 코코비 - 인기 동요・동화 (10,386,485)",
-  "kids-global": "갱신 10개 · 1위 Bodi بودي (142,028,987)"
+  "inf-kr": "갱신 10개 · 1위 주인 따라 달라지는 말라뮤트 온도 차이 (3,778,074)",
+  "inf-global": "갱신 10개 · 1위 THE LAST ELEVATOR 😱 | SCARY GHOST GAME 🔴 | HORROR GAMEPLAY LIVE #TheLastElevator #Gaming #Stream (41,239,501)",
+  "ad-kr": "갱신 8개 · 1위 한겨울에 딸 쫓아낸 사돈집 뒤집어버린 아빠 #시니어드라마 #아빠와딸 #사이다 (279,041)",
+  "ad-global": "갱신 10개 · 1위 Baawri - Official Trailer | Taapsee Pannu | Prime Video India (6,725,438)",
+  "society-kr": "갱신 10개 · 1위 조희대 탄핵 반대 61%의 비밀 (424,863)",
+  "society-global": "갱신 10개 · 1위 Скидки от государства (2,923,734)",
+  "sports-kr": "갱신 10개 · 1위 이승우가 알려주는 골 결정력의 핵심 (1,674,599)",
+  "sports-global": "갱신 10개 · 1위 F1 Drivers Can Feel a 0.5 Second Difference! 🤯 (4,818,431)",
+  "kids-kr": "갱신 6개 · 1위 핑크퐁 (인기 동요・동화) (10,218,084)",
+  "kids-global": "갱신 10개 · 1위 Bodi بودي (103,757,871)"
  },
  "errors": [],
  "meta": {
-  "updated": "2027-01-02",
+  "updated": "2027-01-03",
   "dataFrom": "2027-01-01",
-  "dataTo": "2027-01-02"
+  "dataTo": "2027-01-03"
  },
  "tracked": {
-  "videos": 2067,
-  "withDaily": 1824,
+  "videos": 1995,
+  "withDaily": 1553,
   "kidsChannels": 249
  }
 }
